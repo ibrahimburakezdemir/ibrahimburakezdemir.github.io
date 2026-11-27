@@ -68,6 +68,7 @@ $Pages = @(
   @{ src = 'studio.html';    path = '/studio/';                  title = 'studio_title'; desc = 'studio_desc'; nav = 'studio' },
   @{ src = 'flicklane.html'; path = '/games/flicklane/';         title = 'fl_title';     desc = 'fl_desc';     nav = 'games' },
   @{ src = 'hourwell.html';  path = '/apps/hourwell/';           title = 'hw_title';     desc = 'hw_desc';     nav = 'apps' },
+  @{ src = 'game1899.html';  path = '/games/1899/';              title = 'g99_title';    desc = 'g99_desc';    nav = 'games' },
   @{ src = 'writing.html';   path = '/writing/';                 title = 'writing_title'; desc = 'writing_desc'; nav = 'writing'; tab = '' },
   @{ src = 'writing.html';   path = '/writing/news/';            title = 'writing_title'; desc = 'writing_desc'; nav = 'writing'; tab = 'news' },
   @{ src = 'writing.html';   path = '/writing/articles/';        title = 'writing_title'; desc = 'writing_desc'; nav = 'writing'; tab = 'article' },
