@@ -35,12 +35,15 @@
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/BricolageGrotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/stage-1899.css">
+  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('door-pending');</script>
+  <script src="/assets/stage-1899.js" defer></script>
 </head>
-<body>
+<body class="stage-1899">
   <a class="skip" href="#main">Vai al contenuto</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="logo" href="/it/"><img src="/assets/brand/hsi-logo.svg" alt="The Happy Smash Iron" width="238" height="57"></a>
+      <a class="logo" href="/it/"><img class="logo-light" src="/assets/brand/hsi-logo.svg" alt="The Happy Smash Iron" width="238" height="57"><img class="logo-dark" src="/assets/brand/hsi-logo-reverse.svg" alt="The Happy Smash Iron" width="238" height="57" loading="lazy"></a>
       <nav class="site-nav" aria-label="Principale">
         <a href="/it/games/" aria-current="page">Giochi</a>
         <a href="/it/apps/">App</a>
@@ -75,6 +78,8 @@
     </div>
   </header>
 
+  <div class="curtain curtain-l" aria-hidden="true"></div>
+  <div class="curtain curtain-r" aria-hidden="true"></div>
   <main id="main">
     <section class="product-hero">
       <div class="wrap">

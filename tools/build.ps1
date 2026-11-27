@@ -68,7 +68,8 @@ $Pages = @(
   @{ src = 'studio.html';    path = '/studio/';                  title = 'studio_title'; desc = 'studio_desc'; nav = 'studio' },
   @{ src = 'flicklane.html'; path = '/games/flicklane/';         title = 'fl_title';     desc = 'fl_desc';     nav = 'games' },
   @{ src = 'hourwell.html';  path = '/apps/hourwell/';           title = 'hw_title';     desc = 'hw_desc';     nav = 'apps' },
-  @{ src = 'game1899.html';  path = '/games/1899/';              title = 'g99_title';    desc = 'g99_desc';    nav = 'games' },
+  @{ src = 'game1899.html';  path = '/games/1899/';              title = 'g99_title';    desc = 'g99_desc';    nav = 'games'; bodyClass = 'stage-1899';
+     extraHead = "`n  <link rel=`"stylesheet`" href=`"/assets/stage-1899.css`">`n  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('door-pending');</script>`n  <script src=`"/assets/stage-1899.js`" defer></script>" },
   @{ src = 'writing.html';   path = '/writing/';                 title = 'writing_title'; desc = 'writing_desc'; nav = 'writing'; tab = '' },
   @{ src = 'writing.html';   path = '/writing/news/';            title = 'writing_title'; desc = 'writing_desc'; nav = 'writing'; tab = 'news' },
   @{ src = 'writing.html';   path = '/writing/articles/';        title = 'writing_title'; desc = 'writing_desc'; nav = 'writing'; tab = 'article' },
@@ -286,6 +287,9 @@ foreach ($page in $Pages) {
       en_only    = $(if ($l.code -eq 'en') { '' } else { ' <span class="en-tag" lang="en">EN</span>' })
       hw_privacy = "href=`"$(Prefix $hwp.code)/apps/hourwell/privacy/`" hreflang=`"$($hwp.tag)`""
       hw_privacy_tag = $(if ($hwp.code -eq $l.code) { '' } else { ' <span class="en-tag" lang="en">EN</span>' })
+      # Sayfaya özel görünüm: body sınıfı ve yalnız o sayfanın yüklediği stil/betik satırları.
+      body_class = $(if ($page.bodyClass) { " class=`"$($page.bodyClass)`"" } else { '' })
+      extra_head = $(if ($page.extraHead) { $page.extraHead } else { '' })
     }
     $external = $false  # yazının asıl adresi başka sitede mi (sitemap'e girmez)
     if ($page.src -eq 'home.html') { $vars.latest_writing = PostCards $l 3 'h3' '' }

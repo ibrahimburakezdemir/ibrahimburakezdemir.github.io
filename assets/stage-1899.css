@@ -1,0 +1,149 @@
+/* 1899: As Empires Unravel sayfası — sahne görünümü.
+   Katmanlar (arkadan öne): koyu zemin → iki antika harita (body::before/::after)
+   → alev, köz ve kül tuvali (stage-1899.js) → içerik → yan perdeler → açılış kapısı. */
+
+html:has(body.stage-1899) { background: #120d0b; }
+
+body.stage-1899 {
+  --cw: clamp(26px, 7vw, 124px);        /* perde genişliği */
+  --gold: #c9a25a;
+  --gold-soft: #e0b866;
+  --parch: #efe6d6;
+  --parch-2: #cdbfa8;
+  --wine: #6a1019;
+  background: transparent;
+  color: var(--parch);
+  padding-inline: var(--cw);            /* içerik perdelerin altında kalmasın */
+}
+
+/* ---- Arka plan haritaları ---- */
+body.stage-1899::before,
+body.stage-1899::after {
+  content: ""; position: fixed; inset: -6%; z-index: -2; pointer-events: none;
+  background: center / cover no-repeat;
+  -webkit-mask-image: radial-gradient(ellipse 72% 66% at 50% 46%, #000 38%, transparent 100%);
+          mask-image: radial-gradient(ellipse 72% 66% at 50% 46%, #000 38%, transparent 100%);
+}
+body.stage-1899::before { background-image: url("/games/1899/map-world.jpg"); opacity: 0.26; }
+body.stage-1899::after { background-image: url("/games/1899/map-1899.jpg"); opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  body.stage-1899::before { animation: map-a 36s ease-in-out infinite, map-drift 90s ease-in-out infinite alternate; }
+  body.stage-1899::after { animation: map-b 36s ease-in-out infinite, map-drift 90s ease-in-out -45s infinite alternate; }
+}
+@keyframes map-a { 0%, 40% { opacity: 0.26; } 50%, 90% { opacity: 0; } 100% { opacity: 0.26; } }
+@keyframes map-b { 0%, 40% { opacity: 0; } 50%, 90% { opacity: 0.3; } 100% { opacity: 0; } }
+@keyframes map-drift { from { transform: scale(1.02) translate(-1.2%, 0.6%); } to { transform: scale(1.1) translate(1.2%, -0.8%); } }
+
+/* ---- Yan perdeler (bordo kadife) ---- */
+.curtain {
+  position: fixed; top: -3vh; bottom: -3vh; width: var(--cw); z-index: 40; pointer-events: none;
+  transform-origin: 50% 0;
+  background:
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.45), transparent 18%, transparent 78%, rgba(0, 0, 0, 0.55)),
+    repeating-linear-gradient(90deg,
+      #3a070d 0, #6a1019 9%, #9b2433 16%, #b23040 19%, #7f1825 26%, #4d0a12 33%);
+  box-shadow: 0 0 40px 8px rgba(0, 0, 0, 0.55);
+}
+.curtain-l { left: 0; border-right: 2px solid rgba(201, 162, 90, 0.55); }
+.curtain-r { right: 0; border-left: 2px solid rgba(201, 162, 90, 0.55); }
+/* Altta altın püskül şeridi, ortada altın kordon. */
+.curtain::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 3vh; height: 22px;
+  background: repeating-linear-gradient(90deg, #c9a25a 0 3px, #8a6a32 3px 6px);
+  -webkit-mask-image: linear-gradient(#000 40%, transparent);
+          mask-image: linear-gradient(#000 40%, transparent);
+}
+.curtain::before {
+  content: ""; position: absolute; left: -6%; right: -6%; top: 58%; height: 10px; border-radius: 6px;
+  background: linear-gradient(#e0b866, #8a6a32); box-shadow: 0 3px 6px rgba(0, 0, 0, 0.5);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .curtain-l { animation: sway-l 7.5s ease-in-out infinite; }
+  .curtain-r { animation: sway-r 8.5s ease-in-out -2s infinite; }
+}
+@keyframes sway-l {
+  0%, 100% { transform: skewX(0deg) rotate(0deg); background-position: 0 0, 0 0; }
+  50% { transform: skewX(1.8deg) rotate(0.5deg); background-position: 0 0, 6px 0; }
+}
+@keyframes sway-r {
+  0%, 100% { transform: skewX(0deg) rotate(0deg); background-position: 0 0, 0 0; }
+  50% { transform: skewX(-1.8deg) rotate(-0.5deg); background-position: 0 0, -6px 0; }
+}
+
+/* ---- Açılış kapısı (stage-1899.js ekler) ---- */
+.door-intro { position: fixed; inset: 0; z-index: 100; perspective: 1600px; background: #070504; transition: background-color 0.6s ease 1.5s; cursor: pointer; }
+.door-intro.is-open { background-color: transparent; }
+.door-intro.is-gone { opacity: 0; transition: opacity 0.5s ease; }
+.door {
+  position: absolute; top: 0; bottom: 0; width: 50%; overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.35), transparent 30%, transparent 70%, rgba(0, 0, 0, 0.35)),
+    repeating-linear-gradient(90deg, #2a1810 0 26px, #331e14 26px 30px, #24150e 30px 58px);
+  box-shadow: inset 0 0 0 10px #1a0f0a, inset 0 0 0 13px rgba(201, 162, 90, 0.65);
+  transition: transform 1.7s cubic-bezier(0.62, 0.04, 0.28, 1) 0.35s;
+}
+.door-l { left: 0; transform-origin: 0 50%; }
+.door-r { right: 0; transform-origin: 100% 50%; }
+.door::before {  /* iki dolgu panel */
+  content: ""; position: absolute; left: 12%; right: 12%; top: 9%; bottom: 9%;
+  border: 2px solid rgba(201, 162, 90, 0.5); border-radius: 4px;
+  box-shadow: inset 0 0 0 10px rgba(0, 0, 0, 0.18), inset 0 0 0 12px rgba(201, 162, 90, 0.25);
+}
+.door-emblem {
+  position: absolute; top: 50%; width: min(46vmin, 300px); aspect-ratio: 1; margin-top: calc(min(46vmin, 300px) / -2);
+  background: url("/games/1899/emblem-320.jpg") center / cover; border-radius: 50%;
+  box-shadow: 0 0 0 4px #8a6a32, 0 12px 40px rgba(0, 0, 0, 0.7);
+}
+.door-l .door-emblem { right: calc(min(46vmin, 300px) / -2); }
+.door-r .door-emblem { left: calc(min(46vmin, 300px) / -2); }
+.door-light {
+  position: absolute; top: 0; bottom: 0; left: 50%; width: 4px; margin-left: -2px; z-index: -1;
+  background: #ffd98a; box-shadow: 0 0 60px 30px rgba(255, 190, 90, 0.55);
+  opacity: 0; transition: opacity 0.4s ease 0.3s, transform 1.6s ease 0.4s;
+}
+.door-intro.is-open .door-l { transform: rotateY(-104deg); }
+.door-intro.is-open .door-r { transform: rotateY(104deg); }
+.door-intro.is-open .door-light { opacity: 1; transform: scaleX(60); }
+
+/* ---- Köz ve kül tuvali ---- */
+.embers { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+
+/* ---- Koyu sahne teması ---- */
+.stage-1899 .logo .logo-light { display: none; }
+.stage-1899 .logo .logo-dark { display: block; }
+.stage-1899 a { color: var(--parch); }
+.stage-1899 .site-nav a:hover { background: rgba(201, 162, 90, 0.18); }
+.stage-1899 .site-nav a[aria-current="page"] { background: var(--gold); color: #1b1410; }
+.stage-1899 .lang-menu summary { background: #1e1612; color: var(--parch); border-color: var(--gold); }
+.stage-1899 .lang-menu ul { color: #1b1a18; }
+.stage-1899 .lang-menu ul a { color: #1b1a18; }
+.stage-1899 .site-nav .lang-menu a[aria-current="true"] { color: #f3f3f0; }
+.stage-1899 h1, .stage-1899 h2, .stage-1899 h3 { color: #f6ecd9; }
+.stage-1899 .lead, .stage-1899 .prose p { color: var(--parch-2); }
+.stage-1899 .muted, .stage-1899 .crumbs { color: #a8987e; }
+.stage-1899 .crumbs a { color: var(--parch-2); }
+.stage-1899 .label { color: #c9b48c; }
+.stage-1899 .tagline { color: var(--gold-soft); }
+.stage-1899 .game-name { text-shadow: 0 2px 18px rgba(0, 0, 0, 0.6); }
+.stage-1899 .emblem-stage { background: rgba(74, 18, 18, 0.88); border-color: var(--gold); box-shadow: 6px 6px 0 rgba(201, 162, 90, 0.35); }
+.stage-1899 .facts li {
+  background: rgba(28, 20, 16, 0.84); border: 1.5px solid #6d5230; color: var(--parch-2);
+  box-shadow: 4px 4px 0 rgba(201, 162, 90, 0.28);
+}
+.stage-1899 .facts b { color: #f6ecd9; }
+.stage-1899 .band-dark { background: rgba(10, 7, 6, 0.55); border-block: 1px solid rgba(201, 162, 90, 0.35); }
+.stage-1899 .note-card { background: rgba(28, 20, 16, 0.9); border-color: var(--gold); box-shadow: 4px 4px 0 rgba(201, 162, 90, 0.35); color: var(--parch); }
+.stage-1899 .note-card dt { color: #a8987e; }
+.stage-1899 .contact-card { box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.6); }
+.stage-1899 .contact-card h2, .stage-1899 .contact-card p { color: #1b1a18; }
+.stage-1899 .contact-card .btn { color: #1b1a18; }
+.stage-1899 .site-footer { background: rgba(8, 6, 5, 0.92); }
+
+@media (max-width: 640px) {
+  body.stage-1899 { --cw: 16px; }
+  .curtain::before { display: none; }
+}
+
+/* Kapı betiği gelene kadar sayfa kapalı görünür; betik yüklenmezse 3 sn sonra kendiliğinden açılır. */
+html.door-pending::after { content: ""; position: fixed; inset: 0; z-index: 99; background: #070504; animation: cover-out 0.4s ease 3s forwards; }
+@keyframes cover-out { to { opacity: 0; visibility: hidden; } }
