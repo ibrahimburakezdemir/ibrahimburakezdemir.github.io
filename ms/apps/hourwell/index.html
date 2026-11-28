@@ -35,8 +35,11 @@
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/BricolageGrotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/stage-hourwell.css">
+  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('hw-pending');</script>
+  <script src="/assets/stage-hourwell.js" defer></script>
 </head>
-<body>
+<body class="stage-hourwell">
   <a class="skip" href="#main">Langkau ke kandungan</a>
   <header class="site-header">
     <div class="wrap">
@@ -75,6 +78,38 @@
     </div>
   </header>
 
+  <div class="hw-scene" aria-hidden="true">
+    <div class="hw-moon"></div>
+    <svg class="hw-dunes" viewBox="0 0 1440 240" preserveAspectRatio="none">
+      <path class="d1" d="M0 120 C180 70 330 64 520 104 C700 142 860 72 1060 66 C1230 62 1340 96 1440 110 V240 H0 Z"/>
+      <path class="d2" d="M0 168 C160 128 340 120 540 150 C720 178 900 128 1100 124 C1260 122 1360 146 1440 156 V240 H0 Z"/>
+      <path class="d3" d="M0 206 C220 180 420 186 640 202 C860 218 1080 184 1280 188 C1360 190 1410 196 1440 200 V240 H0 Z"/>
+    </svg>
+    <div class="hw-camels">
+      <svg class="hw-camel" viewBox="0 0 60 40"><path d="M3 15 L8 12 L12 13 L14 19 L18 21 C21 8 35 7 41 17 L46 19 L48 25 L46 26 L44 24 L44 37 L42 37 L41 27 L39 27 L39 37 L37 37 L36 27 L24 27 L24 37 L22 37 L21 28 L19 28 L19 37 L17 37 L17 25 L14 22 L11 16 L8 16 L5 17 Z"/></svg>
+      <svg class="hw-camel" viewBox="0 0 60 40"><path d="M3 15 L8 12 L12 13 L14 19 L18 21 C21 8 35 7 41 17 L46 19 L48 25 L46 26 L44 24 L44 37 L42 37 L41 27 L39 27 L39 37 L37 37 L36 27 L24 27 L24 37 L22 37 L21 28 L19 28 L19 37 L17 37 L17 25 L14 22 L11 16 L8 16 L5 17 Z"/></svg>
+    </div>
+    <svg class="hw-oasis" viewBox="0 0 320 140">
+      <ellipse class="water" cx="150" cy="124" rx="118" ry="10"/>
+      <path class="glint" d="M92 123 h34 M150 126 h44 M210 122 h22"/>
+      <g class="palm palm-a" transform="translate(236 0)">
+        <path class="trunk" d="M0 128 Q-4 84 8 46"/>
+        <g transform="translate(8 46)"><g class="fronds">
+          <path d="M0 0 Q-24 -16 -50 4 Q-26 -6 0 0Z"/><path d="M0 0 Q-16 -26 -38 -22 Q-18 -16 0 0Z"/>
+          <path d="M0 0 Q4 -28 -6 -40 Q8 -24 0 0Z"/><path d="M0 0 Q20 -24 44 -16 Q22 -12 0 0Z"/>
+          <path d="M0 0 Q26 -10 48 10 Q24 0 0 0Z"/>
+        </g></g>
+      </g>
+      <g class="palm palm-b" transform="translate(276 30) scale(0.78)">
+        <path class="trunk" d="M0 128 Q6 90 -4 52"/>
+        <g transform="translate(-4 52)"><g class="fronds">
+          <path d="M0 0 Q-24 -16 -50 4 Q-26 -6 0 0Z"/><path d="M0 0 Q-16 -26 -38 -22 Q-18 -16 0 0Z"/>
+          <path d="M0 0 Q4 -28 -6 -40 Q8 -24 0 0Z"/><path d="M0 0 Q20 -24 44 -16 Q22 -12 0 0Z"/>
+          <path d="M0 0 Q26 -10 48 10 Q24 0 0 0Z"/>
+        </g></g>
+      </g>
+    </svg>
+  </div>
   <main id="main">
     <section class="product-hero">
       <div class="wrap">

@@ -1,0 +1,113 @@
+/* Flicklane sayfası — neon pist görünümü.
+   Katmanlar (arkadan öne): gece asfaltı → kayan şeritler, ışıklar, kıymıklar ve iki araba
+   (stage-flicklane.js tuvali) → cam kartlı içerik → açılış (pistten fırlayan arabalar).
+   Renkler oyunun kendi paletinden: lib/ui/design.dart. */
+
+html:has(body.stage-flicklane) { background: #060611; }
+
+body.stage-flicklane {
+  --fl-bg: #0a0a18;
+  --fl-deep: #060611;
+  --fl-cyan: #00e5ff;
+  --fl-pink: #ff2d87;
+  --fl-good: #b8ff5c;
+  --fl-bad: #ff3355;
+  --fl-heat: #ffb627;
+  --fl-text: #f4f4fa;
+  --fl-text-2: rgba(244, 244, 250, 0.72);
+  --fl-text-3: rgba(244, 244, 250, 0.5);
+  --fl-glass: rgba(10, 10, 24, 0.74);
+  --fl-stroke: rgba(255, 255, 255, 0.14);
+  background: radial-gradient(ellipse 90% 60% at 50% 0%, #12122a 0%, transparent 70%), transparent;
+  color: var(--fl-text);
+}
+
+/* ---- Pist tuvali ---- */
+.fl-track { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+
+/* ---- Koyu tema ---- */
+.stage-flicklane .logo .logo-light { display: none; }
+.stage-flicklane .logo .logo-dark { display: block; }
+.stage-flicklane a { color: var(--fl-text); }
+.stage-flicklane .site-nav a:hover { background: rgba(0, 229, 255, 0.14); }
+.stage-flicklane .site-nav a[aria-current="page"] {
+  background: linear-gradient(90deg, var(--fl-cyan), var(--fl-pink)); color: var(--fl-deep);
+}
+.stage-flicklane .lang-menu summary { background: var(--fl-bg); color: var(--fl-text); border-color: rgba(0, 229, 255, 0.6); }
+.stage-flicklane .lang-menu ul, .stage-flicklane .lang-menu ul a { color: #1b1a18; }
+.stage-flicklane .site-nav .lang-menu a[aria-current="true"] { color: #f3f3f0; }
+.stage-flicklane h1, .stage-flicklane h2, .stage-flicklane h3 { color: var(--fl-text); }
+.stage-flicklane .lead { color: var(--fl-text-2); }
+.stage-flicklane .muted, .stage-flicklane .crumbs { color: var(--fl-text-3); }
+.stage-flicklane .crumbs a { color: var(--fl-text-2); }
+.stage-flicklane .label { color: var(--fl-text-2); }
+.stage-flicklane .label::before { background: linear-gradient(90deg, var(--fl-cyan), var(--fl-pink)); }
+
+/* Oyun adı: oyundaki gibi camgöbeğinden pembeye geçen neon. */
+.stage-flicklane .product-hero h1 {
+  background: linear-gradient(90deg, var(--fl-cyan), var(--fl-pink));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 0 18px rgba(0, 229, 255, 0.35)) drop-shadow(0 0 28px rgba(255, 45, 135, 0.25));
+}
+.stage-flicklane .app-title img { border: 0; box-shadow: 0 0 0 1px var(--fl-stroke), 0 0 26px rgba(0, 229, 255, 0.35); }
+
+.stage-flicklane .sticker {
+  background: var(--fl-heat); color: var(--fl-deep); border-color: var(--fl-heat);
+  box-shadow: 0 0 18px rgba(255, 182, 39, 0.45);
+}
+
+.stage-flicklane .framed {
+  border: 1px solid rgba(0, 229, 255, 0.55);
+  box-shadow: 0 0 0 1px rgba(255, 45, 135, 0.25), 0 0 34px rgba(0, 229, 255, 0.3), 0 0 70px rgba(255, 45, 135, 0.2);
+}
+
+.stage-flicklane .facts li {
+  background: var(--fl-glass); border: 1px solid var(--fl-stroke); color: var(--fl-text-2);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.stage-flicklane .facts li:nth-child(odd):hover { border-color: rgba(0, 229, 255, 0.7); box-shadow: 0 0 24px rgba(0, 229, 255, 0.22); }
+.stage-flicklane .facts li:nth-child(even):hover { border-color: rgba(255, 45, 135, 0.7); box-shadow: 0 0 24px rgba(255, 45, 135, 0.22); }
+.stage-flicklane .facts b { color: var(--fl-text); }
+
+.stage-flicklane .contact-card {
+  background: var(--fl-glass); border: 1px solid rgba(184, 255, 92, 0.5); color: var(--fl-text);
+  box-shadow: 0 0 30px rgba(184, 255, 92, 0.16);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+}
+.stage-flicklane .contact-card p { color: var(--fl-text-2); }
+.stage-flicklane .contact-card .btn {
+  background: var(--fl-good); color: var(--fl-deep); border-color: var(--fl-good); box-shadow: 0 0 18px rgba(184, 255, 92, 0.4);
+}
+.stage-flicklane .contact-card .btn:hover { box-shadow: 0 0 26px rgba(184, 255, 92, 0.6); }
+.stage-flicklane .site-footer { background: rgba(6, 6, 17, 0.94); border-top: 1px solid var(--fl-stroke); }
+
+/* ---- Açılış: pist çizgisi iner, iki araba ışık izi bırakarak yukarı fırlar ---- */
+.fl-intro {
+  position: fixed; inset: 0; z-index: 100; background: #060611; overflow: hidden; cursor: pointer;
+  transition: opacity 0.45s ease;
+}
+.fl-intro.is-gone { opacity: 0; }
+.fl-intro .line {
+  position: absolute; left: 50%; top: 0; width: 2px; height: 100%; margin-left: -1px;
+  background: linear-gradient(var(--fl-cyan, #00e5ff), var(--fl-pink, #ff2d87));
+  box-shadow: 0 0 14px rgba(0, 229, 255, 0.7);
+  transform-origin: 50% 0; transform: scaleY(0);
+  animation: fl-line 0.5s cubic-bezier(0.3, 0.6, 0.2, 1) 0.1s forwards;
+}
+.fl-intro .car {
+  position: absolute; bottom: -160px; width: 34px; height: 58px; margin-left: -17px; border-radius: 10px;
+  animation: fl-launch 0.9s cubic-bezier(0.55, 0, 0.75, 0.2) 0.55s forwards;
+}
+.fl-intro .car::after {  /* ışık izi */
+  content: ""; position: absolute; left: 4px; right: 4px; top: 100%; height: 70vh; border-radius: 0 0 8px 8px;
+  background: linear-gradient(currentColor, transparent); opacity: 0.55;
+}
+.fl-intro .car-l { left: 25%; background: #00e5ff; color: #00e5ff; box-shadow: 0 0 26px 6px rgba(0, 229, 255, 0.7); }
+.fl-intro .car-r { left: 75%; background: #ff2d87; color: #ff2d87; box-shadow: 0 0 26px 6px rgba(255, 45, 135, 0.7); animation-delay: 0.62s; }
+@keyframes fl-line { to { transform: scaleY(1); } }
+@keyframes fl-launch { to { transform: translateY(calc(-100vh - 320px)); } }
+
+/* Betik gelene kadar sayfa kapalı görünür; betik yüklenmezse 3 sn sonra kendiliğinden açılır. */
+html.fl-pending::after { content: ""; position: fixed; inset: 0; z-index: 99; background: #060611; animation: fl-cover-out 0.4s ease 3s forwards; }
+@keyframes fl-cover-out { to { opacity: 0; visibility: hidden; } }

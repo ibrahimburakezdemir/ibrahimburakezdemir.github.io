@@ -66,8 +66,10 @@ $Pages = @(
   @{ src = 'games.html';     path = '/games/';                   title = 'games_title';  desc = 'games_desc';  nav = 'games' },
   @{ src = 'apps.html';      path = '/apps/';                    title = 'apps_title';   desc = 'apps_desc';   nav = 'apps' },
   @{ src = 'studio.html';    path = '/studio/';                  title = 'studio_title'; desc = 'studio_desc'; nav = 'studio' },
-  @{ src = 'flicklane.html'; path = '/games/flicklane/';         title = 'fl_title';     desc = 'fl_desc';     nav = 'games' },
-  @{ src = 'hourwell.html';  path = '/apps/hourwell/';           title = 'hw_title';     desc = 'hw_desc';     nav = 'apps' },
+  @{ src = 'flicklane.html'; path = '/games/flicklane/';         title = 'fl_title';     desc = 'fl_desc';     nav = 'games'; bodyClass = 'stage-flicklane';
+     extraHead = "`n  <link rel=`"stylesheet`" href=`"/assets/stage-flicklane.css`">`n  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('fl-pending');</script>`n  <script src=`"/assets/stage-flicklane.js`" defer></script>" },
+  @{ src = 'hourwell.html';  path = '/apps/hourwell/';           title = 'hw_title';     desc = 'hw_desc';     nav = 'apps'; bodyClass = 'stage-hourwell';
+     extraHead = "`n  <link rel=`"stylesheet`" href=`"/assets/stage-hourwell.css`">`n  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('hw-pending');</script>`n  <script src=`"/assets/stage-hourwell.js`" defer></script>" },
   @{ src = 'game1899.html';  path = '/games/1899/';              title = 'g99_title';    desc = 'g99_desc';    nav = 'games'; bodyClass = 'stage-1899';
      extraHead = "`n  <link rel=`"stylesheet`" href=`"/assets/stage-1899.css`">`n  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('door-pending');</script>`n  <script src=`"/assets/stage-1899.js`" defer></script>" },
   @{ src = 'writing.html';   path = '/writing/';                 title = 'writing_title'; desc = 'writing_desc'; nav = 'writing'; tab = '' },
