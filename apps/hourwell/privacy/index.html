@@ -61,12 +61,12 @@
   <main id="main" class="wrap doc">
     <p class="crumbs"><a href="/apps/">Apps</a> / <a href="/apps/hourwell/">Hourwell</a> / Privacy</p>
     <h1>Privacy policy</h1>
-    <p class="updated">Last updated: 2 November 2026</p>
+    <p class="updated">Last updated: 4 November 2026</p>
 
     <p>This Privacy Policy describes how the <strong>Hourwell</strong> time tracking app for iPhone and Android (“the App”, “we”, “us”), published by The Happy Smash Iron, handles your information.</p>
 
     <div class="summary">
-      <p><strong>Hourwell does not collect any data, does not send it to a server, and does not share it with third parties.</strong> The App contains no analytics, no advertising ID, no crash reporting service and no tracking. The records you keep stay on your phone.</p>
+      <p><strong>Hourwell does not collect any data, does not send it to a server, and does not share it with third parties.</strong> The App contains no analytics, no advertising ID, no crash reporting service and no tracking. The records you keep stay on your phone and, if you turn on automatic backup to iCloud Drive, in your own iCloud account.</p>
     </div>
 
     <h2>Where your data is stored</h2>
@@ -77,6 +77,8 @@
       <tbody>
         <tr><td>Activities, time entries and notes</td><td data-label="Stored">A database on your phone (<code>hourwell.sqlite</code>). On iPhone it sits in a storage area shared only with Hourwell’s own widgets, Live Activity and shortcuts.</td><td data-label="Visible to">Only you</td></tr>
         <tr><td>Preferences (theme, pet, language, goals, and your profile name if you set one)</td><td data-label="Stored">A settings file on your phone</td><td data-label="Visible to">Only you</td></tr>
+        <tr><td>Profile photo (if you add one)</td><td data-label="Stored">A small copy in the app’s own folder on your phone. It is not included in backup files.</td><td data-label="Visible to">Only you</td></tr>
+        <tr><td>Automatic backups (if you turn them on)</td><td data-label="Stored">Depending on your choice, in the app’s folder on your phone or in the Hourwell folder of your own iCloud Drive. The 7 newest backups and the largest backup are kept; older ones are deleted. The profile photo is not included.</td><td data-label="Visible to">Only you. We have no access to the files in your iCloud Drive.</td></tr>
         <tr><td>Pro membership status</td><td data-label="Stored">A separate settings file on your phone</td><td data-label="Visible to">Only you</td></tr>
         <tr><td>Error log (the last 40 errors)</td><td data-label="Stored">On your phone. It contains error codes and messages, never your activity names or notes.</td><td data-label="Visible to">Only you. It is shared only if you copy it yourself with <strong>Settings → About → Copy error log</strong> and send it to someone.</td></tr>
       </tbody>
@@ -88,6 +90,8 @@
     <ol>
       <li><strong>CSV export.</strong> You send the file to the app you choose.</li>
       <li><strong>Backup file.</strong> It is saved where you choose (for example the Files app).</li>
+      <li><strong>Automatic backup (iCloud Drive).</strong> It is off by default and turns on only if you agree. The files are written to iCloud Drive in your own iCloud account and are subject to <strong>Apple’s privacy policy</strong>. A backup is made when you open the App, if one is due. You can turn it off in <strong>Settings → Data</strong>.</li>
+      <li><strong>Support email.</strong> If you want to write to us, your email app opens and you send the message yourself. The error log is added only if you tick the box, and you can see it before sending. We use your message only to reply to you.</li>
       <li><strong>Cloud sync (Android).</strong> When you choose a folder, a single JSON file is written to it. If that folder belongs to a provider such as Google Drive, Dropbox or OneDrive, the file is stored on that provider’s servers and is subject to <strong>that provider’s privacy policy</strong>. Hourwell has no servers; we never have access to your data. You can stop syncing with <strong>Settings → Cloud sync → Disconnect</strong>. Cloud sync is not yet available on iPhone.</li>
       <li><strong>Siri and Shortcuts (iPhone).</strong> If you use Hourwell with Siri, Siri sees the activity names you say or pick and the answer it reads to you (for example today’s total). Siri requests are handled by Apple under <strong>Apple’s privacy policy</strong>. Nothing is sent to us.</li>
       <li><strong>iPhone backup.</strong> If iCloud Backup is on, or you back up your iPhone to a computer, the App’s data is included in that backup, managed by Apple; Hourwell cannot access it. You can turn it off in <strong>Settings → [your name] → iCloud → iCloud Backup</strong>.</li>
@@ -124,13 +128,13 @@
       </tbody>
     </table>
     <p>On Android the App does not ask for the exact alarm permission: the reminder and alerts use normal alarms, which may arrive a few minutes late.</p>
-    <p>On either platform the App does not ask for access to your location, contacts, photos, camera, microphone, health data or device identifiers.</p>
+    <p>On either platform the App does not ask for access to your location, contacts, photo library, camera, microphone, health data or device identifiers. If you add a profile photo you pick it in the system’s own picker; the App receives only that one photo.</p>
 
     <h2>Children</h2>
     <p>The App is not directed at children and does not knowingly collect data from children.</p>
 
     <h2>Deleting your data</h2>
-    <p>Deleting the App deletes all of its data on your phone, including the data its widgets use. You can delete the <code>hourwell-sync.json</code> file written to your cloud folder from that folder yourself.</p>
+    <p>Deleting the App deletes all of its data on your phone, including the data its widgets use. You can delete the <code>hourwell-sync.json</code> file written to your cloud folder from that folder yourself. Backups in iCloud Drive are not deleted with the App; you can delete them from the App’s backup list or from the <strong>Files → iCloud Drive → Hourwell</strong> folder.</p>
 
     <h2>Changes to this policy</h2>
     <p>If this policy changes, this page will be updated and the date at the top will change.</p>
