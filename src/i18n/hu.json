@@ -223,5 +223,9 @@
   "writing_min_read": "{n} perc olvasás",
   "writing_original": "Ez a cikk először itt jelent meg: {link}.",
   "home_writing_title": "A legfrissebbek a műhelyből.",
-  "writing_date_format": "yyyy. MMMM d."
+  "writing_date_format": "yyyy. MMMM d.",
+  "sw_card_text": "Hasonlítsd össze az elektromos autók töltési árait Törökországban: 117 szolgáltató, töltőtérkép és útvonaltervezés.",
+  "sw_card_alt": "ŞarjWatch: villámos töltőállomás-jelölő árcsíkok mellett",
+  "sw_soon": "Hamarosan · App Store",
+  "footer_privacy_sw": "ŞarjWatch adatvédelem"
 }

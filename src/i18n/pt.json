@@ -223,5 +223,9 @@
   "writing_min_read": "{n} min de leitura",
   "writing_original": "Este artigo foi publicado originalmente em {link}.",
   "home_writing_title": "O mais recente da oficina.",
-  "writing_date_format": "d 'de' MMMM 'de' yyyy"
+  "writing_date_format": "d 'de' MMMM 'de' yyyy",
+  "sw_card_text": "Compare os preços de carregamento de carros elétricos na Turquia: 117 operadores, um mapa de estações e planejamento de viagens.",
+  "sw_card_alt": "ŞarjWatch: um marcador de estação de carregamento com um raio ao lado de barras de preço",
+  "sw_soon": "Em breve · App Store",
+  "footer_privacy_sw": "Privacidade do ŞarjWatch"
 }

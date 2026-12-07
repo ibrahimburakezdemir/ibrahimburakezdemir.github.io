@@ -222,5 +222,9 @@
   "writing_min_read": "{n} min bacaan",
   "writing_original": "Artikel ini mula-mula diterbitkan di {link}.",
   "home_writing_title": "Terkini dari bengkel.",
-  "writing_date_format": "d MMMM yyyy"
+  "writing_date_format": "d MMMM yyyy",
+  "sw_card_text": "Bandingkan harga pengecasan kereta elektrik di Turki: 117 pengendali, peta stesen dan perancangan perjalanan.",
+  "sw_card_alt": "ŞarjWatch: pin stesen pengecasan dengan kilat di sebelah bar harga",
+  "sw_soon": "Akan datang · App Store",
+  "footer_privacy_sw": "Privasi ŞarjWatch"
 }

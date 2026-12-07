@@ -223,5 +223,9 @@
   "writing_min_read": "{n} мин чтения",
   "writing_original": "Эта статья впервые опубликована на {link}.",
   "home_writing_title": "Свежее из мастерской.",
-  "writing_date_format": "d MMMM yyyy 'г'."
+  "writing_date_format": "d MMMM yyyy 'г'.",
+  "sw_card_text": "Сравнивайте цены на зарядку электромобилей в Турции: 117 операторов, карта станций и планирование поездок.",
+  "sw_card_alt": "ŞarjWatch: метка зарядной станции с молнией рядом с полосами цен",
+  "sw_soon": "Скоро · App Store",
+  "footer_privacy_sw": "Конфиденциальность ŞarjWatch"
 }

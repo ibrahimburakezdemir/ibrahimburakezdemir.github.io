@@ -223,5 +223,9 @@
   "writing_min_read": "{n}分で読めます",
   "writing_original": "この記事は {link} で最初に公開されました。",
   "home_writing_title": "工房からの最新情報。",
-  "writing_date_format": "yyyy年M月d日"
+  "writing_date_format": "yyyy年M月d日",
+  "sw_card_text": "トルコの EV 充電料金を比較：117 の事業者、充電スタンドの地図、旅のプランニング。",
+  "sw_card_alt": "ŞarjWatch：料金バーの横にある稲妻マーク付きの充電スタンドのピン",
+  "sw_soon": "近日公開 · App Store",
+  "footer_privacy_sw": "ŞarjWatch プライバシー"
 }

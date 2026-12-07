@@ -222,5 +222,9 @@
   "writing_min_read": "{n} मिनट में पढ़ें",
   "writing_original": "यह लेख पहली बार {link} पर प्रकाशित हुआ था।",
   "home_writing_title": "वर्कशॉप की सबसे नई ख़बरें।",
-  "writing_date_format": "d MMMM yyyy"
+  "writing_date_format": "d MMMM yyyy",
+  "sw_card_text": "तुर्की में इलेक्ट्रिक कार चार्जिंग की कीमतों की तुलना करें: 117 ऑपरेटर, स्टेशनों का नक्शा और यात्रा योजना।",
+  "sw_card_alt": "ŞarjWatch: कीमतों की पट्टियों के पास बिजली के निशान वाला चार्जिंग स्टेशन पिन",
+  "sw_soon": "जल्द आ रहा है · App Store",
+  "footer_privacy_sw": "ŞarjWatch गोपनीयता"
 }

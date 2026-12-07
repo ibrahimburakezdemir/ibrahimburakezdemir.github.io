@@ -4194,6 +4194,26 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://thehappysmashiron.com/tr/apps/hourwell/privacy/"/>
   </url>
   <url>
+    <loc>https://thehappysmashiron.com/apps/sarjwatch/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thehappysmashiron.com/apps/sarjwatch/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://thehappysmashiron.com/tr/apps/sarjwatch/"/>
+  </url>
+  <url>
+    <loc>https://thehappysmashiron.com/tr/apps/sarjwatch/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thehappysmashiron.com/apps/sarjwatch/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://thehappysmashiron.com/tr/apps/sarjwatch/"/>
+  </url>
+  <url>
+    <loc>https://thehappysmashiron.com/apps/sarjwatch/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thehappysmashiron.com/apps/sarjwatch/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://thehappysmashiron.com/tr/apps/sarjwatch/privacy/"/>
+  </url>
+  <url>
+    <loc>https://thehappysmashiron.com/tr/apps/sarjwatch/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thehappysmashiron.com/apps/sarjwatch/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://thehappysmashiron.com/tr/apps/sarjwatch/privacy/"/>
+  </url>
+  <url>
     <loc>https://thehappysmashiron.com/writing/from-oscilloscope-to-app-store/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://thehappysmashiron.com/writing/from-oscilloscope-to-app-store/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://thehappysmashiron.com/tr/writing/from-oscilloscope-to-app-store/"/>

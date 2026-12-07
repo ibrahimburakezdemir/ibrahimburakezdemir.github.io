@@ -1,0 +1,81 @@
+/* ŞarjWatch sayfası — gece haritası görünümü (uygulamanın koyu teması gibi).
+   Katmanlar (arkadan öne): lacivert zemin → harita ızgarası, yollar, nabız atan şarj
+   istasyonları ve şarj duraklarıyla kendini çizen bir rota (stage-sarjwatch.js tuvali)
+   → cam kartlı içerik → açılış (dolan şarj iğnesi). Renkler: app/lib/app/theme/app_theme.dart. */
+
+html:has(body.stage-sarjwatch) { background: #0a0e1a; }
+
+body.stage-sarjwatch {
+  --sw-bg: #0a0e1a;
+  --sw-elev: #11172a;
+  --sw-glass: rgba(17, 23, 42, 0.8);
+  --sw-accent: #34d399;
+  --sw-accent-2: #10b981;
+  --sw-text: #e2e8f0;
+  --sw-text-2: #a3b0c2;
+  --sw-text-3: #74839a;
+  --sw-stroke: rgba(148, 163, 184, 0.2);
+  background: radial-gradient(ellipse 80% 55% at 70% 0%, rgba(52, 211, 153, 0.08), transparent 70%), transparent;
+  color: var(--sw-text);
+}
+
+.sw-map { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+
+/* ---- Koyu tema ---- */
+.stage-sarjwatch .logo .logo-light { display: none; }
+.stage-sarjwatch .logo .logo-dark { display: block; }
+.stage-sarjwatch a { color: var(--sw-text); }
+.stage-sarjwatch .site-nav a:hover { background: rgba(52, 211, 153, 0.14); }
+.stage-sarjwatch .site-nav a[aria-current="page"] { background: var(--sw-accent); color: #062018; }
+.stage-sarjwatch .lang-menu summary { background: var(--sw-elev); color: var(--sw-text); border-color: rgba(52, 211, 153, 0.6); }
+.stage-sarjwatch .lang-menu ul, .stage-sarjwatch .lang-menu ul a { color: #1b1a18; }
+.stage-sarjwatch .site-nav .lang-menu a[aria-current="true"] { color: #f3f3f0; }
+.stage-sarjwatch h1, .stage-sarjwatch h2, .stage-sarjwatch h3 { color: #f1f5f9; }
+.stage-sarjwatch .product-hero h1 { text-shadow: 0 0 30px rgba(52, 211, 153, 0.3); }
+.stage-sarjwatch .lead { color: var(--sw-text-2); }
+.stage-sarjwatch .muted, .stage-sarjwatch .crumbs { color: var(--sw-text-3); }
+.stage-sarjwatch .crumbs a { color: var(--sw-text-2); }
+.stage-sarjwatch .label { color: var(--sw-text-2); }
+.stage-sarjwatch .label::before { background: var(--sw-accent); }
+.stage-sarjwatch .app-title img { border: 0; box-shadow: 0 0 0 1px var(--sw-stroke), 0 0 26px rgba(52, 211, 153, 0.3); }
+.stage-sarjwatch .sticker { background: var(--sw-accent); color: #062018; border-color: var(--sw-accent); box-shadow: 0 0 18px rgba(52, 211, 153, 0.35); transform: rotate(-6deg); }
+.stage-sarjwatch .framed { border: 1px solid rgba(52, 211, 153, 0.45); box-shadow: 0 0 40px rgba(52, 211, 153, 0.15), 0 20px 46px rgba(0, 0, 0, 0.45); }
+
+.stage-sarjwatch .facts li,
+.stage-sarjwatch .plan {
+  background: var(--sw-glass); border: 1px solid var(--sw-stroke); border-radius: 16px; color: var(--sw-text-2);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.stage-sarjwatch .facts li:hover { border-color: rgba(52, 211, 153, 0.55); box-shadow: 0 0 24px rgba(52, 211, 153, 0.14); }
+.stage-sarjwatch .facts b, .stage-sarjwatch .checks b { color: #f1f5f9; }
+.stage-sarjwatch .band-dark { background: rgba(6, 9, 18, 0.5); border-block: 1px solid var(--sw-stroke); }
+.stage-sarjwatch .plan-pro { border-color: rgba(52, 211, 153, 0.6); box-shadow: 0 0 36px rgba(52, 211, 153, 0.16); }
+.stage-sarjwatch .plan-pro h3 { color: var(--sw-accent); }
+.stage-sarjwatch .plan-pro .checks li { color: var(--sw-text); }
+.stage-sarjwatch .plan-pro .checks li::before { filter: hue-rotate(95deg) saturate(0.9); }
+.stage-sarjwatch .plan-note { color: var(--sw-text-3); }
+.stage-sarjwatch .contact-card {
+  background: linear-gradient(150deg, #3ee0a6, var(--sw-accent-2)); border-color: var(--sw-accent); border-radius: 16px;
+  box-shadow: 0 0 40px rgba(52, 211, 153, 0.22);
+}
+.stage-sarjwatch .contact-card h2, .stage-sarjwatch .contact-card p, .stage-sarjwatch .contact-card .btn { color: #062018; }
+.stage-sarjwatch .contact-card h2 { overflow-wrap: anywhere; }
+.stage-sarjwatch .site-footer { background: rgba(6, 9, 18, 0.94); border-top: 1px solid var(--sw-stroke); }
+
+/* ---- Açılış: iğnenin içindeki şimşek dolar, yüzde sayar ---- */
+.sw-intro {
+  position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; align-content: center; gap: 14px;
+  background: radial-gradient(ellipse at 50% 50%, #11172a, #0a0e1a 70%); cursor: pointer;
+  transition: opacity 0.5s ease;
+}
+.sw-intro.is-gone { opacity: 0; }
+.sw-intro svg { width: min(26vmin, 140px); height: auto; overflow: visible; filter: drop-shadow(0 0 18px rgba(52, 211, 153, 0.45)); }
+.sw-intro .pin { fill: none; stroke: #34d399; stroke-width: 4; stroke-linejoin: round; }
+.sw-intro .bolt-outline { fill: none; stroke: rgba(52, 211, 153, 0.4); stroke-width: 3; stroke-linejoin: round; }
+.sw-intro .bolt-fill { fill: #34d399; }
+.sw-intro .pct { font: 700 16px/1 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: 0.08em; color: #34d399; }
+
+/* Betik gelene kadar sayfa kapalı görünür; betik yüklenmezse 3 sn sonra kendiliğinden açılır. */
+html.sw-pending::after { content: ""; position: fixed; inset: 0; z-index: 99; background: #0a0e1a; animation: sw-cover-out 0.4s ease 3s forwards; }
+@keyframes sw-cover-out { to { opacity: 0; visibility: hidden; } }

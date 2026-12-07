@@ -222,5 +222,9 @@
   "writing_min_read": "{n} min de lecture",
   "writing_original": "Cet article a d’abord été publié sur {link}.",
   "home_writing_title": "Les dernières nouvelles de l’atelier.",
-  "writing_date_format": "d MMMM yyyy"
+  "writing_date_format": "d MMMM yyyy",
+  "sw_card_text": "Comparez les prix de recharge des voitures électriques en Turquie : 117 opérateurs, une carte des bornes et un planificateur de trajets.",
+  "sw_card_alt": "ŞarjWatch : un repère de borne de recharge avec un éclair à côté de barres de prix",
+  "sw_soon": "Bientôt · App Store",
+  "footer_privacy_sw": "Confidentialité ŞarjWatch"
 }

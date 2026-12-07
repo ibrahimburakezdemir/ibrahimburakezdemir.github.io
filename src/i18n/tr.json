@@ -223,5 +223,9 @@
   "writing_min_read": "{n} dk okuma",
   "writing_original": "Bu yazı ilk olarak {link} üzerinde yayımlandı.",
   "home_writing_title": "Atölyeden son yazılar.",
-  "writing_date_format": "d MMMM yyyy"
+  "writing_date_format": "d MMMM yyyy",
+  "sw_card_text": "Türkiye’de elektrikli araç şarj fiyatlarını karşılaştır: 117 operatör, istasyon haritası ve seyahat planlayıcı.",
+  "sw_card_alt": "ŞarjWatch: fiyat çubuklarının yanında şimşekli bir şarj istasyonu iğnesi",
+  "sw_soon": "Yakında · App Store",
+  "footer_privacy_sw": "ŞarjWatch gizlilik politikası"
 }

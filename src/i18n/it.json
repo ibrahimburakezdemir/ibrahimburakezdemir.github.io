@@ -223,5 +223,9 @@
   "writing_min_read": "{n} min di lettura",
   "writing_original": "Questo articolo è stato pubblicato per la prima volta su {link}.",
   "home_writing_title": "Le ultime dalla bottega.",
-  "writing_date_format": "d MMMM yyyy"
+  "writing_date_format": "d MMMM yyyy",
+  "sw_card_text": "Confronta i prezzi di ricarica delle auto elettriche in Turchia: 117 operatori, una mappa delle stazioni e la pianificazione dei viaggi.",
+  "sw_card_alt": "ŞarjWatch: un segnaposto di stazione di ricarica con un fulmine accanto a barre di prezzo",
+  "sw_soon": "In arrivo · App Store",
+  "footer_privacy_sw": "Privacy di ŞarjWatch"
 }

@@ -80,6 +80,15 @@ $Pages = @(
   @{ src = 'hourwell-privacy-{code}.html'; path = '/apps/hourwell/privacy/'; nav = 'apps'; only = @('en', 'tr'); fallback = '/apps/hourwell/';
      titleText = @{ en = 'Hourwell Privacy Policy · The Happy Smash Iron'; tr = 'Hourwell Gizlilik Politikası · The Happy Smash Iron' };
      descText = @{ en = 'How the Hourwell time tracker handles your information.'; tr = 'Hourwell zaman takipçisinin bilgilerinizi nasıl ele aldığı.' } },
+  # ŞarjWatch yalnız Türkiye'de yayınlanıyor: sayfaları İngilizce ve Türkçe.
+  @{ src = 'sarjwatch-{code}.html'; path = '/apps/sarjwatch/'; nav = 'apps'; only = @('en', 'tr'); fallback = '/apps/'; bodyClass = 'stage-sarjwatch';
+     titleText = 'ŞarjWatch · The Happy Smash Iron';
+     descText = @{ en = 'ŞarjWatch: compare the charging tariffs of 117 EV charging operators in Turkey, see stations on a map and plan long trips with charging stops.';
+                   tr = 'ŞarjWatch: Türkiye''deki 117 şarj operatörünün tarifelerini karşılaştır, istasyonları haritada gör, uzun yolu şarj duraklarıyla planla.' };
+     extraHead = "`n  <link rel=`"stylesheet`" href=`"/assets/stage-sarjwatch.css`">`n  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('sw-pending');</script>`n  <script src=`"/assets/stage-sarjwatch.js`" defer></script>" },
+  @{ src = 'sarjwatch-privacy-{code}.html'; path = '/apps/sarjwatch/privacy/'; nav = 'apps'; only = @('en', 'tr'); fallback = '/apps/';
+     titleText = @{ en = 'ŞarjWatch Privacy Policy · The Happy Smash Iron'; tr = 'ŞarjWatch Gizlilik Politikası · The Happy Smash Iron' };
+     descText = @{ en = 'How the ŞarjWatch app handles your information.'; tr = 'ŞarjWatch uygulamasının bilgilerinizi nasıl işlediği.' } },
   @{ src = '404.html';      path = '/404.html';                 nav = ''; only = 'en'; fallback = '/'; noindex = $true;
      titleText = 'Page not found · The Happy Smash Iron'; descText = 'This page does not exist.' }
 )
@@ -239,6 +248,8 @@ function PerLang($v, $code) { if ($v -is [hashtable]) { $v[$code] } else { $v } 
 
 # Hourwell gizlilik politikası İngilizce ve Türkçe; diğer diller İngilizcesine gider.
 $HwPrivacyLangs = ($Pages | Where-Object { $_.path -eq '/apps/hourwell/privacy/' }).only
+# ŞarjWatch sayfaları da öyle: Türkçe sayfadan Türkçesine, diğerlerinden İngilizcesine.
+$SwLangs = ($Pages | Where-Object { $_.path -eq '/apps/sarjwatch/' }).only
 
 foreach ($page in $Pages) {
   $pageLangs = @(if ($page.only) { $Langs | Where-Object { $page.only -contains $_.code } } else { $Langs })
@@ -258,6 +269,8 @@ foreach ($page in $Pages) {
     $body = (Read-Text (Join-Path $Src "pages/$($page.src.Replace('{code}', $l.code))")).Replace('{{@rules}}', $Rules.TrimEnd("`n"))
     $tpl = $Head + "`n" + $body.TrimEnd("`n") + "`n`n" + $Footer
     $hwp = if ($HwPrivacyLangs -contains $l.code) { $l } else { @{ code = 'en'; tag = 'en' } }
+    $swl = if ($SwLangs -contains $l.code) { $l } else { @{ code = 'en'; tag = 'en' } }
+    $swTag = $(if ($swl.code -eq $l.code) { '' } else { ' <span class="en-tag" lang="en">EN</span>' })
 
     $items = foreach ($o in $Langs) {
       $target = if ($page.only -and $page.only -notcontains $o.code) { $page.fallback } else { $page.path }
@@ -289,6 +302,9 @@ foreach ($page in $Pages) {
       en_only    = $(if ($l.code -eq 'en') { '' } else { ' <span class="en-tag" lang="en">EN</span>' })
       hw_privacy = "href=`"$(Prefix $hwp.code)/apps/hourwell/privacy/`" hreflang=`"$($hwp.tag)`""
       hw_privacy_tag = $(if ($hwp.code -eq $l.code) { '' } else { ' <span class="en-tag" lang="en">EN</span>' })
+      sw_page    = "href=`"$(Prefix $swl.code)/apps/sarjwatch/`" hreflang=`"$($swl.tag)`""
+      sw_privacy = "href=`"$(Prefix $swl.code)/apps/sarjwatch/privacy/`" hreflang=`"$($swl.tag)`""
+      sw_tag     = $swTag
       # Sayfaya özel görünüm: body sınıfı ve yalnız o sayfanın yüklediği stil/betik satırları.
       body_class = $(if ($page.bodyClass) { " class=`"$($page.bodyClass)`"" } else { '' })
       extra_head = $(if ($page.extraHead) { $page.extraHead } else { '' })

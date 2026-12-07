@@ -223,5 +223,9 @@
   "writing_min_read": "{n} min lezen",
   "writing_original": "Dit artikel verscheen eerder op {link}.",
   "home_writing_title": "Het laatste uit de werkplaats.",
-  "writing_date_format": "d MMMM yyyy"
+  "writing_date_format": "d MMMM yyyy",
+  "sw_card_text": "Vergelijk laadprijzen voor elektrische auto’s in Turkije: 117 aanbieders, een kaart met laadpunten en een routeplanner.",
+  "sw_card_alt": "ŞarjWatch: een laadpaalspeld met een bliksemschicht naast prijsbalken",
+  "sw_soon": "Binnenkort · App Store",
+  "footer_privacy_sw": "Privacybeleid ŞarjWatch"
 }

@@ -223,5 +223,9 @@
   "writing_min_read": "阅读约 {n} 分钟",
   "writing_original": "本文最初发表于 {link}。",
   "home_writing_title": "工坊最新消息。",
-  "writing_date_format": "yyyy年M月d日"
+  "writing_date_format": "yyyy年M月d日",
+  "sw_card_text": "比较土耳其的电动车充电价格：117 家运营商、充电站地图和行程规划。",
+  "sw_card_alt": "ŞarjWatch：价格条旁带闪电标志的充电站图钉",
+  "sw_soon": "即将上线 · App Store",
+  "footer_privacy_sw": "ŞarjWatch 隐私政策"
 }

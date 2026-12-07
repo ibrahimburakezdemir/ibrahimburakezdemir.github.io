@@ -222,5 +222,9 @@
   "writing_min_read": "{n} Min. Lesezeit",
   "writing_original": "Dieser Artikel erschien zuerst auf {link}.",
   "home_writing_title": "Das Neueste aus der Werkstatt.",
-  "writing_date_format": "d. MMMM yyyy"
+  "writing_date_format": "d. MMMM yyyy",
+  "sw_card_text": "Vergleiche Ladepreise für E-Autos in der Türkei: 117 Anbieter, eine Stationskarte und Routenplanung.",
+  "sw_card_alt": "ŞarjWatch: eine Ladestationsnadel mit Blitz neben Preisbalken",
+  "sw_soon": "Bald erhältlich · App Store",
+  "footer_privacy_sw": "ŞarjWatch-Datenschutz"
 }

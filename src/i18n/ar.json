@@ -222,5 +222,9 @@
   "writing_min_read": "وقت القراءة: {n} د",
   "writing_original": "نُشر هذا المقال أولًا على {link}.",
   "home_writing_title": "أحدث ما في الورشة.",
-  "writing_date_format": "d MMMM yyyy"
+  "writing_date_format": "d MMMM yyyy",
+  "sw_card_text": "قارن أسعار شحن السيارات الكهربائية في تركيا: 117 مشغّلًا، وخريطة للمحطات، وتخطيط للرحلات.",
+  "sw_card_alt": "ŞarjWatch: دبوس محطة شحن عليه صاعقة بجانب أشرطة الأسعار",
+  "sw_soon": "قريبًا · App Store",
+  "footer_privacy_sw": "خصوصية ŞarjWatch"
 }

@@ -222,5 +222,9 @@
   "writing_min_read": "{n} min lukuaika",
   "writing_original": "Tämä artikkeli julkaistiin ensin palvelussa {link}.",
   "home_writing_title": "Tuoreimmat verstaalta.",
-  "writing_date_format": "d. MMMM yyyy"
+  "writing_date_format": "d. MMMM yyyy",
+  "sw_card_text": "Vertaa sähköautojen lataushintoja Turkissa: 117 operaattoria, asemakartta ja matkasuunnittelu.",
+  "sw_card_alt": "ŞarjWatch: latausaseman merkki salamalla hintapalkkien vieressä",
+  "sw_soon": "Tulossa pian · App Store",
+  "footer_privacy_sw": "ŞarjWatch-tietosuoja"
 }
