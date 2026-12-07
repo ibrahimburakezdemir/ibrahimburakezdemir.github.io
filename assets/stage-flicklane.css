@@ -56,6 +56,14 @@ body.stage-flicklane {
   box-shadow: 0 0 18px rgba(255, 182, 39, 0.45);
 }
 
+.stage-flicklane .btn-store {
+  background: var(--fl-cyan); color: var(--fl-deep); border-color: var(--fl-cyan);
+  box-shadow: 0 0 20px rgba(0, 229, 255, 0.45), 0 0 40px rgba(255, 45, 135, 0.2);
+}
+.stage-flicklane .btn-store:hover { transform: translateY(-1px); box-shadow: 0 0 28px rgba(0, 229, 255, 0.65), 0 0 50px rgba(255, 45, 135, 0.3); }
+.stage-flicklane .btn-store:active { transform: translateY(1px); box-shadow: 0 0 14px rgba(0, 229, 255, 0.4); }
+.stage-flicklane .store-note { color: var(--fl-text-2); }
+
 .stage-flicklane .framed {
   border: 1px solid rgba(0, 229, 255, 0.55);
   box-shadow: 0 0 0 1px rgba(255, 45, 135, 0.25), 0 0 34px rgba(0, 229, 255, 0.3), 0 0 70px rgba(255, 45, 135, 0.2);
@@ -90,7 +98,7 @@ body.stage-flicklane {
 .fl-intro.is-gone { opacity: 0; }
 .fl-intro .line {
   position: absolute; left: 50%; top: 0; width: 2px; height: 100%; margin-left: -1px;
-  background: linear-gradient(var(--fl-cyan, #00e5ff), var(--fl-pink, #ff2d87));
+  background: linear-gradient(var(--fl-cyan), var(--fl-pink, #ff2d87));
   box-shadow: 0 0 14px rgba(0, 229, 255, 0.7);
   transform-origin: 50% 0; transform: scaleY(0);
   animation: fl-line 0.5s cubic-bezier(0.3, 0.6, 0.2, 1) 0.1s forwards;

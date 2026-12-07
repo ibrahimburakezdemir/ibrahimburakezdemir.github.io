@@ -133,7 +133,7 @@
   "glance_make_dt": "Apa yang kami hasilkan",
   "glance_make_dd": "Permainan dan aplikasi mudah alih",
   "glance_bench_dt": "Di atas meja kerja",
-  "glance_bench_note": "Kedua-duanya akan datang ke Google Play dan App Store",
+  "glance_bench_note": "Flicklane sudah di App Store; Hourwell akan datang",
   "glance_hello_dt": "Tegur kami",
   "studio_hello_title": "Media, rakan kongsi, pemain: kami sedia mendengar.",
   "studio_hello_text": "Satu peti masuk untuk semuanya. Setiap mesej dibaca oleh orang sebenar.",
@@ -143,7 +143,7 @@
   "fl_genre": "Refleks / Arked · Android · iOS",
   "fl_icon_alt": "Ikon aplikasi Flicklane",
   "fl_lead": "Dua kereta, satu minda. Ketik separuh kiri atau kanan skrin untuk menukar lorong setiap kereta. Tangkap setiap cahaya, elak setiap serpihan merah, dan pastikan kedua-dua kereta terus hidup ketika kelajuan meningkat.",
-  "fl_soon_long": "Akan datang di Google Play dan App Store",
+  "fl_soon_long": "Akan datang di Google Play",
   "privacy_link": "Dasar privasi",
   "fl_feature_alt": "Flicklane: dua kereta neon di jalan gelap dua lorong",
   "facts_label": "Kenapa ia seronok dimainkan",
@@ -226,5 +226,8 @@
   "sw_card_text": "Bandingkan harga pengecasan kereta elektrik di Turki: 117 pengendali, peta stesen dan perancangan perjalanan.",
   "sw_card_alt": "ŞarjWatch: pin stesen pengecasan dengan kilat di sebelah bar harga",
   "sw_soon": "Akan datang · App Store",
-  "footer_privacy_sw": "Privasi ŞarjWatch"
+  "footer_privacy_sw": "Privasi ŞarjWatch",
+  "fl_appstore_btn": "Muat turun di App Store",
+  "fl_live_short": "Di App Store",
+  "fl_region_note": "Tersedia di 147 negara; belum di EU."
 }

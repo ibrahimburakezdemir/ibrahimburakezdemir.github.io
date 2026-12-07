@@ -112,6 +112,7 @@ p { margin: 0; }
 .btn-dark:active { box-shadow: 1px 1px 0 var(--spark); }
 .btn svg { flex: none; }
 .actions { display: flex; flex-wrap: wrap; gap: 16px; }
+.store-note { margin-top: 14px; font-size: 14px; }
 
 /* Yapışkan etiket: hafif eğik "çıkartma". */
 .sticker {

@@ -134,7 +134,7 @@
   "glance_make_dt": "What we make",
   "glance_make_dd": "Mobile games and apps",
   "glance_bench_dt": "On the bench",
-  "glance_bench_note": "Both coming soon to Google Play and the App Store",
+  "glance_bench_note": "Flicklane is on the App Store; Hourwell is coming soon",
   "glance_hello_dt": "Say hello",
   "studio_hello_title": "Press, partners, players: we’re all ears.",
   "studio_hello_text": "One inbox for everything. A real person reads every message.",
@@ -144,7 +144,7 @@
   "fl_genre": "Reflex / Arcade · Android · iOS",
   "fl_icon_alt": "Flicklane app icon",
   "fl_lead": "Two cars, one mind. Tap the left or right half of the screen to switch each car’s lane. Catch every light, dodge every red shard, and keep both cars alive as the speed climbs.",
-  "fl_soon_long": "Coming soon on Google Play and the App Store",
+  "fl_soon_long": "Coming soon on Google Play",
   "privacy_link": "Privacy policy",
   "fl_feature_alt": "Flicklane: two neon cars on a dark two-lane road",
   "facts_label": "Why it plays well",
@@ -227,5 +227,8 @@
   "sw_card_text": "Compare EV charging prices in Turkey: 117 operators, a station map and trip planning.",
   "sw_card_alt": "ŞarjWatch: a charging station pin with a lightning bolt next to price bars",
   "sw_soon": "Coming soon · App Store",
-  "footer_privacy_sw": "ŞarjWatch privacy"
+  "footer_privacy_sw": "ŞarjWatch privacy",
+  "fl_appstore_btn": "Download on the App Store",
+  "fl_live_short": "On the App Store",
+  "fl_region_note": "Available in 147 countries; not yet in the EU."
 }

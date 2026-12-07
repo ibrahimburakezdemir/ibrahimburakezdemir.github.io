@@ -133,7 +133,7 @@
   "glance_make_dt": "ما نصنعه",
   "glance_make_dd": "ألعاب وتطبيقات للجوال",
   "glance_bench_dt": "على طاولة العمل",
-  "glance_bench_note": "كلاهما قريبًا على Google Play و App Store",
+  "glance_bench_note": "Flicklane متوفرة على App Store، و Hourwell قريبًا",
   "glance_hello_dt": "قل مرحبًا",
   "studio_hello_title": "صحافة، شركاء، لاعبون: كلّنا آذان صاغية.",
   "studio_hello_text": "بريد واحد لكل شيء. شخص حقيقي يقرأ كل رسالة.",
@@ -143,7 +143,7 @@
   "fl_genre": "ردّ الفعل / أركيد · Android · iOS",
   "fl_icon_alt": "أيقونة تطبيق Flicklane",
   "fl_lead": "سيارتان وعقل واحد. المس النصف الأيسر أو الأيمن من الشاشة لتبديل مسار كل سيارة. التقط كل ضوء، وتفادَ كل شظية حمراء، وأبقِ السيارتين على قيد الحياة مع تصاعد السرعة.",
-  "fl_soon_long": "قريبًا على Google Play و App Store",
+  "fl_soon_long": "قريبًا على Google Play",
   "privacy_link": "سياسة الخصوصية",
   "fl_feature_alt": "Flicklane: سيارتان بألوان النيون على طريق مظلم بمسارين",
   "facts_label": "ما الذي يميّزها",
@@ -226,5 +226,8 @@
   "sw_card_text": "قارن أسعار شحن السيارات الكهربائية في تركيا: 117 مشغّلًا، وخريطة للمحطات، وتخطيط للرحلات.",
   "sw_card_alt": "ŞarjWatch: دبوس محطة شحن عليه صاعقة بجانب أشرطة الأسعار",
   "sw_soon": "قريبًا · App Store",
-  "footer_privacy_sw": "خصوصية ŞarjWatch"
+  "footer_privacy_sw": "خصوصية ŞarjWatch",
+  "fl_appstore_btn": "حمّله من App Store",
+  "fl_live_short": "متوفرة على App Store",
+  "fl_region_note": "متوفرة في 147 دولة، وليست متوفرة بعد في الاتحاد الأوروبي."
 }

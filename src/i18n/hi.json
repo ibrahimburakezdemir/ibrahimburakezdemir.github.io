@@ -133,7 +133,7 @@
   "glance_make_dt": "हम क्या बनाते हैं",
   "glance_make_dd": "मोबाइल गेम और ऐप",
   "glance_bench_dt": "वर्कबेंच पर",
-  "glance_bench_note": "दोनों जल्द ही Google Play और App Store पर",
+  "glance_bench_note": "Flicklane App Store पर है; Hourwell जल्द आ रहा है",
   "glance_hello_dt": "हैलो कहें",
   "studio_hello_title": "प्रेस, पार्टनर, खिलाड़ी: हम सबकी सुनते हैं।",
   "studio_hello_text": "हर बात के लिए एक ही इनबॉक्स। हर संदेश एक असली इंसान पढ़ता है।",
@@ -143,7 +143,7 @@
   "fl_genre": "रिफ़्लेक्स / आर्केड · Android · iOS",
   "fl_icon_alt": "Flicklane ऐप आइकन",
   "fl_lead": "दो कारें, एक दिमाग़। हर कार की लेन बदलने के लिए स्क्रीन के बाएँ या दाएँ आधे हिस्से पर टैप करें। हर रोशनी पकड़ें, हर लाल टुकड़े से बचें, और रफ़्तार बढ़ने के साथ दोनों कारों को ज़िंदा रखें।",
-  "fl_soon_long": "जल्द ही Google Play और App Store पर",
+  "fl_soon_long": "जल्द ही Google Play पर",
   "privacy_link": "गोपनीयता नीति",
   "fl_feature_alt": "Flicklane: अँधेरी दो-लेन सड़क पर दो नियॉन कारें",
   "facts_label": "इसमें मज़ा क्यों आता है",
@@ -226,5 +226,8 @@
   "sw_card_text": "तुर्की में इलेक्ट्रिक कार चार्जिंग की कीमतों की तुलना करें: 117 ऑपरेटर, स्टेशनों का नक्शा और यात्रा योजना।",
   "sw_card_alt": "ŞarjWatch: कीमतों की पट्टियों के पास बिजली के निशान वाला चार्जिंग स्टेशन पिन",
   "sw_soon": "जल्द आ रहा है · App Store",
-  "footer_privacy_sw": "ŞarjWatch गोपनीयता"
+  "footer_privacy_sw": "ŞarjWatch गोपनीयता",
+  "fl_appstore_btn": "App Store से डाउनलोड करें",
+  "fl_live_short": "App Store पर उपलब्ध",
+  "fl_region_note": "147 देशों में उपलब्ध; यूरोपीय संघ में अभी नहीं।"
 }

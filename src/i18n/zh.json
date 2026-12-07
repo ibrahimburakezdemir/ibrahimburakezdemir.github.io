@@ -134,7 +134,7 @@
   "glance_make_dt": "我们做什么",
   "glance_make_dd": "手机游戏和应用",
   "glance_bench_dt": "工作台上",
-  "glance_bench_note": "两款都即将登陆 Google Play 和 App Store",
+  "glance_bench_note": "Flicklane 已登陆 App Store，Hourwell 即将推出",
   "glance_hello_dt": "打个招呼",
   "studio_hello_title": "媒体、合作伙伴、玩家：我们洗耳恭听。",
   "studio_hello_text": "所有事情都发到同一个邮箱。每条消息都有真人阅读。",
@@ -144,7 +144,7 @@
   "fl_genre": "反应 / 街机 · Android · iOS",
   "fl_icon_alt": "Flicklane 应用图标",
   "fl_lead": "两辆车，一心二用。点击屏幕左半边或右半边，切换对应赛车的车道。接住每一道光，躲开每一块红色碎片，在速度不断攀升时让两辆车都活下来。",
-  "fl_soon_long": "即将登陆 Google Play 和 App Store",
+  "fl_soon_long": "即将登陆 Google Play",
   "privacy_link": "隐私政策",
   "fl_feature_alt": "Flicklane：昏暗双车道上的两辆霓虹赛车",
   "facts_label": "为什么好玩",
@@ -227,5 +227,8 @@
   "sw_card_text": "比较土耳其的电动车充电价格：117 家运营商、充电站地图和行程规划。",
   "sw_card_alt": "ŞarjWatch：价格条旁带闪电标志的充电站图钉",
   "sw_soon": "即将上线 · App Store",
-  "footer_privacy_sw": "ŞarjWatch 隐私政策"
+  "footer_privacy_sw": "ŞarjWatch 隐私政策",
+  "fl_appstore_btn": "在 App Store 下载",
+  "fl_live_short": "已登陆 App Store",
+  "fl_region_note": "已在 147 个国家和地区上线，欧盟地区暂未上线。"
 }

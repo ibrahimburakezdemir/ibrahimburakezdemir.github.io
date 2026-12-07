@@ -134,7 +134,7 @@
   "glance_make_dt": "Amit készítünk",
   "glance_make_dd": "Mobiljátékok és appok",
   "glance_bench_dt": "A munkapadon",
-  "glance_bench_note": "Mindkettő hamarosan a Google Playen és az App Store-ban",
+  "glance_bench_note": "A Flicklane már az App Store-ban, a Hourwell hamarosan érkezik",
   "glance_hello_dt": "Köszönj be",
   "studio_hello_title": "Sajtó, partnerek, játékosok: csupa fül vagyunk.",
   "studio_hello_text": "Egy postafiók mindenre. Minden üzenetet egy valódi ember olvas el.",
@@ -144,7 +144,7 @@
   "fl_genre": "Reflex / Arcade · Android · iOS",
   "fl_icon_alt": "A Flicklane app ikonja",
   "fl_lead": "Két autó, egy elme. Koppints a képernyő bal vagy jobb felére, és az adott autó sávot vált. Kapd el az összes fényt, kerüld ki az összes piros szilánkot, és tartsd életben mindkét autót, ahogy nő a sebesség.",
-  "fl_soon_long": "Hamarosan a Google Playen és az App Store-ban",
+  "fl_soon_long": "Hamarosan a Google Playen",
   "privacy_link": "Adatvédelmi irányelvek",
   "fl_feature_alt": "Flicklane: két neonautó egy sötét, kétsávos úton",
   "facts_label": "Miért jó játszani",
@@ -227,5 +227,8 @@
   "sw_card_text": "Hasonlítsd össze az elektromos autók töltési árait Törökországban: 117 szolgáltató, töltőtérkép és útvonaltervezés.",
   "sw_card_alt": "ŞarjWatch: villámos töltőállomás-jelölő árcsíkok mellett",
   "sw_soon": "Hamarosan · App Store",
-  "footer_privacy_sw": "ŞarjWatch adatvédelem"
+  "footer_privacy_sw": "ŞarjWatch adatvédelem",
+  "fl_appstore_btn": "Letöltés az App Store-ból",
+  "fl_live_short": "Az App Store-ban",
+  "fl_region_note": "147 országban érhető el, az EU-ban még nem."
 }

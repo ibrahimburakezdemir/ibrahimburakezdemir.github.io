@@ -134,7 +134,7 @@
   "glance_make_dt": "Co tvoříme",
   "glance_make_dd": "Mobilní hry a aplikace",
   "glance_bench_dt": "Na ponku",
-  "glance_bench_note": "Obojí již brzy na Google Play a App Store",
+  "glance_bench_note": "Flicklane je v App Store, Hourwell již brzy",
   "glance_hello_dt": "Pozdrav nás",
   "studio_hello_title": "Média, partneři, hráči: jsme jedno ucho.",
   "studio_hello_text": "Jedna schránka na všechno. Každou zprávu čte skutečný člověk.",
@@ -144,7 +144,7 @@
   "fl_genre": "Reflexy / Arkáda · Android · iOS",
   "fl_icon_alt": "Ikona aplikace Flicklane",
   "fl_lead": "Dvě auta, jedna mysl. Ťukni na levou nebo pravou polovinu obrazovky a příslušné auto přejede do druhého pruhu. Chytej každé světlo, vyhýbej se každému rudému střepu a udrž obě auta naživu, zatímco rychlost roste.",
-  "fl_soon_long": "Již brzy na Google Play a App Store",
+  "fl_soon_long": "Již brzy na Google Play",
   "privacy_link": "Zásady ochrany soukromí",
   "fl_feature_alt": "Flicklane: dvě neonová auta na tmavé dvouproudé silnici",
   "facts_label": "Proč to baví",
@@ -227,5 +227,8 @@
   "sw_card_text": "Porovnejte ceny nabíjení elektromobilů v Turecku: 117 operátorů, mapa stanic a plánování cest.",
   "sw_card_alt": "ŞarjWatch: špendlík nabíjecí stanice s bleskem vedle cenových pruhů",
   "sw_soon": "Již brzy · App Store",
-  "footer_privacy_sw": "ŞarjWatch – soukromí"
+  "footer_privacy_sw": "ŞarjWatch – soukromí",
+  "fl_appstore_btn": "Stáhnout v App Store",
+  "fl_live_short": "V App Store",
+  "fl_region_note": "Dostupné ve 147 zemích, v EU zatím ne."
 }

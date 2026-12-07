@@ -133,7 +133,7 @@
   "glance_make_dt": "Det vi gör",
   "glance_make_dd": "Mobilspel och appar",
   "glance_bench_dt": "På arbetsbänken",
-  "glance_bench_note": "Båda kommer snart till Google Play och App Store",
+  "glance_bench_note": "Flicklane finns på App Store, Hourwell kommer snart",
   "glance_hello_dt": "Säg hej",
   "studio_hello_title": "Press, partner, spelare: vi är idel öra.",
   "studio_hello_text": "En inkorg för allt. En riktig människa läser varje meddelande.",
@@ -143,7 +143,7 @@
   "fl_genre": "Reflex / Arkad · Android · iOS",
   "fl_icon_alt": "Flicklanes appikon",
   "fl_lead": "Två bilar, ett huvud. Tryck på vänster eller höger halva av skärmen för att byta fil med respektive bil. Fånga varje ljus, undvik varje röd skärva och håll båda bilarna vid liv medan farten ökar.",
-  "fl_soon_long": "Kommer snart på Google Play och App Store",
+  "fl_soon_long": "Kommer snart på Google Play",
   "privacy_link": "Integritetspolicy",
   "fl_feature_alt": "Flicklane: två neonbilar på en mörk tvåfilig väg",
   "facts_label": "Därför fastnar man",
@@ -226,5 +226,8 @@
   "sw_card_text": "Jämför laddpriser för elbilar i Turkiet: 117 operatörer, en karta över laddstationer och reseplanering.",
   "sw_card_alt": "ŞarjWatch: en laddstationsnål med en blixt bredvid prisstaplar",
   "sw_soon": "Kommer snart · App Store",
-  "footer_privacy_sw": "ŞarjWatchs integritetspolicy"
+  "footer_privacy_sw": "ŞarjWatchs integritetspolicy",
+  "fl_appstore_btn": "Hämta i App Store",
+  "fl_live_short": "På App Store",
+  "fl_region_note": "Finns i 147 länder, ännu inte i EU."
 }

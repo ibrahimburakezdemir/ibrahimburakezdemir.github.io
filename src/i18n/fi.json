@@ -133,7 +133,7 @@
   "glance_make_dt": "Mitä teemme",
   "glance_make_dd": "Mobiilipelejä ja sovelluksia",
   "glance_bench_dt": "Työpenkillä",
-  "glance_bench_note": "Molemmat tulossa pian Google Playhin ja App Storeen",
+  "glance_bench_note": "Flicklane on App Storessa, Hourwell tulossa pian",
   "glance_hello_dt": "Sano moi",
   "studio_hello_title": "Media, kumppanit, pelaajat: olemme pelkkänä korvana.",
   "studio_hello_text": "Yksi postilaatikko kaikelle. Jokaisen viestin lukee oikea ihminen.",
@@ -143,7 +143,7 @@
   "fl_genre": "Refleksi / Arcade · Android · iOS",
   "fl_icon_alt": "Flicklane-sovelluskuvake",
   "fl_lead": "Kaksi autoa, yksi mieli. Napauta näytön vasenta tai oikeaa puoliskoa vaihtaaksesi kunkin auton kaistaa. Nappaa jokainen valo, väistä jokainen punainen sirpale ja pidä molemmat autot hengissä vauhdin kiihtyessä.",
-  "fl_soon_long": "Tulossa pian Google Playhin ja App Storeen",
+  "fl_soon_long": "Tulossa pian Google Playhin",
   "privacy_link": "Tietosuojakäytäntö",
   "fl_feature_alt": "Flicklane: kaksi neonautoa pimeällä kaksikaistaisella tiellä",
   "facts_label": "Miksi se toimii",
@@ -226,5 +226,8 @@
   "sw_card_text": "Vertaa sähköautojen lataushintoja Turkissa: 117 operaattoria, asemakartta ja matkasuunnittelu.",
   "sw_card_alt": "ŞarjWatch: latausaseman merkki salamalla hintapalkkien vieressä",
   "sw_soon": "Tulossa pian · App Store",
-  "footer_privacy_sw": "ŞarjWatch-tietosuoja"
+  "footer_privacy_sw": "ŞarjWatch-tietosuoja",
+  "fl_appstore_btn": "Lataa App Storesta",
+  "fl_live_short": "App Storessa",
+  "fl_region_note": "Saatavilla 147 maassa, EU:ssa ei vielä."
 }

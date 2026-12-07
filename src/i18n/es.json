@@ -133,7 +133,7 @@
   "glance_make_dt": "Lo que hacemos",
   "glance_make_dd": "Juegos y apps móviles",
   "glance_bench_dt": "En el taller",
-  "glance_bench_note": "Los dos llegan pronto a Google Play y App Store",
+  "glance_bench_note": "Flicklane ya está en el App Store; Hourwell llega pronto",
   "glance_hello_dt": "Saluda",
   "studio_hello_title": "Prensa, socios, jugadores: somos todo oídos.",
   "studio_hello_text": "Un solo buzón para todo. Una persona de verdad lee cada mensaje.",
@@ -143,7 +143,7 @@
   "fl_genre": "Reflejos / Arcade · Android · iOS",
   "fl_icon_alt": "Icono de la app Flicklane",
   "fl_lead": "Dos autos, una mente. Toca la mitad izquierda o derecha de la pantalla para cambiar de carril cada auto. Atrapa cada luz, esquiva cada esquirla roja y mantén vivos ambos autos mientras sube la velocidad.",
-  "fl_soon_long": "Próximamente en Google Play y App Store",
+  "fl_soon_long": "Próximamente en Google Play",
   "privacy_link": "Política de privacidad",
   "fl_feature_alt": "Flicklane: dos autos de neón en una carretera oscura de dos carriles",
   "facts_label": "Por qué engancha",
@@ -226,5 +226,8 @@
   "sw_card_text": "Compara los precios de carga de coches eléctricos en Turquía: 117 operadores, un mapa de estaciones y planificador de viajes.",
   "sw_card_alt": "ŞarjWatch: un marcador de estación de carga con un rayo junto a barras de precios",
   "sw_soon": "Próximamente · App Store",
-  "footer_privacy_sw": "Privacidad de ŞarjWatch"
+  "footer_privacy_sw": "Privacidad de ŞarjWatch",
+  "fl_appstore_btn": "Descárgalo en el App Store",
+  "fl_live_short": "En el App Store",
+  "fl_region_note": "Disponible en 147 países; todavía no en la UE."
 }

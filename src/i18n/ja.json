@@ -134,7 +134,7 @@
   "glance_make_dt": "つくるもの",
   "glance_make_dd": "モバイルゲームとアプリ",
   "glance_bench_dt": "作業台の上",
-  "glance_bench_note": "どちらも Google Play と App Store で近日公開",
+  "glance_bench_note": "Flicklane は App Store で配信中、Hourwell は近日公開",
   "glance_hello_dt": "ご連絡はこちら",
   "studio_hello_title": "メディア、パートナー、プレイヤーの皆さん。お話、聞かせてください。",
   "studio_hello_text": "窓口はひとつだけ。どのメッセージも、ちゃんと人が読んでいます。",
@@ -144,7 +144,7 @@
   "fl_genre": "反射神経 / アーケード · Android · iOS",
   "fl_icon_alt": "Flicklane のアプリアイコン",
   "fl_lead": "2台の車を、ひとつの頭で。画面の左半分か右半分をタップして、それぞれの車のレーンを切り替えます。光をすべてキャッチし、赤い破片をすべてかわして、スピードが上がる中で2台とも走り抜けましょう。",
-  "fl_soon_long": "Google Play と App Store で近日公開",
+  "fl_soon_long": "Google Play で近日公開",
   "privacy_link": "プライバシーポリシー",
   "fl_feature_alt": "Flicklane：暗い2車線の道を走る2台のネオンカー",
   "facts_label": "遊びやすさの理由",
@@ -227,5 +227,8 @@
   "sw_card_text": "トルコの EV 充電料金を比較：117 の事業者、充電スタンドの地図、旅のプランニング。",
   "sw_card_alt": "ŞarjWatch：料金バーの横にある稲妻マーク付きの充電スタンドのピン",
   "sw_soon": "近日公開 · App Store",
-  "footer_privacy_sw": "ŞarjWatch プライバシー"
+  "footer_privacy_sw": "ŞarjWatch プライバシー",
+  "fl_appstore_btn": "App Store でダウンロード",
+  "fl_live_short": "App Store で配信中",
+  "fl_region_note": "147 の国と地域で配信中。EU ではまだ配信していません。"
 }
