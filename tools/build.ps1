@@ -30,6 +30,18 @@
 param([switch]$AllowMissing, [string[]]$Only)
 $ErrorActionPreference = 'Stop'
 $Root = Split-Path -Parent $PSScriptRoot
+
+# Stil ve betik dosyalarına içerik özeti eklenir (/assets/site.css?v=1a2b3c4d). Dosya değişince adres de
+# değişir; tarayıcı önbellekteki eski stili yeni sayfayla birlikte kullanmaz (GitHub Pages 10 dk önbellekler).
+$AssetVer = @{}
+Get-ChildItem (Join-Path $Root 'assets') -File | Where-Object { $_.Extension -in '.css', '.js' } | ForEach-Object {
+  $AssetVer["/assets/$($_.Name)"] = (Get-FileHash $_.FullName -Algorithm SHA256).Hash.Substring(0, 8).ToLowerInvariant()
+}
+function Versioned([string]$html) {
+  [regex]::Replace($html, '(?<=(?:href|src)=")/assets/[\w.-]+\.(?:css|js)(?=")', {
+    param($m) if ($AssetVer.ContainsKey($m.Value)) { "$($m.Value)?v=$($AssetVer[$m.Value])" } else { $m.Value }
+  })
+}
 $Src = Join-Path $Root 'src'
 $Site = 'https://thehappysmashiron.com'
 $Utf8 = New-Object System.Text.UTF8Encoding $false
@@ -339,7 +351,7 @@ foreach ($page in $Pages) {
       }
     }
 
-    $html = Render $tpl $d $vars
+    $html = Versioned (Render $tpl $d $vars)
     $rel = if ($page.path.EndsWith('/')) { "$prefix$($page.path)index.html" } else { $page.path }
     $out = Join-Path $Root $rel.TrimStart('/')
     New-Item -ItemType Directory -Force (Split-Path $out) | Out-Null
