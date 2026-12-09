@@ -229,5 +229,12 @@
   "footer_privacy_sw": "ŞarjWatch-tietosuoja",
   "fl_appstore_btn": "Lataa App Storesta",
   "fl_live_short": "App Storessa",
-  "fl_region_note": "Saatavilla 147 maassa, EU:ssa ei vielä."
+  "fl_region_note": "Saatavilla 147 maassa, EU:ssa ei vielä.",
+  "fl_shots_label": "Kuvakaappaukset",
+  "fl_shots_title": "Kurkistus peliin",
+  "fl_shot1": "Valikko",
+  "fl_shot2": "Pelinäkymä",
+  "fl_shot3": "Kierros ohi",
+  "fl_shot4": "Näin pelaat",
+  "fl_shot5": "Autojen värit"
 }

@@ -229,5 +229,12 @@
   "footer_privacy_sw": "ŞarjWatch गोपनीयता",
   "fl_appstore_btn": "App Store से डाउनलोड करें",
   "fl_live_short": "App Store पर उपलब्ध",
-  "fl_region_note": "147 देशों में उपलब्ध; यूरोपीय संघ में अभी नहीं।"
+  "fl_region_note": "147 देशों में उपलब्ध; यूरोपीय संघ में अभी नहीं।",
+  "fl_shots_label": "स्क्रीनशॉट",
+  "fl_shots_title": "खेल की एक झलक",
+  "fl_shot1": "मेन्यू",
+  "fl_shot2": "खेलते हुए",
+  "fl_shot3": "राउंड खत्म",
+  "fl_shot4": "कैसे खेलें",
+  "fl_shot5": "कारों के रंग"
 }

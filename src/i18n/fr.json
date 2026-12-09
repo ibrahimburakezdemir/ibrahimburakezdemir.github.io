@@ -229,5 +229,12 @@
   "footer_privacy_sw": "Confidentialité ŞarjWatch",
   "fl_appstore_btn": "Télécharger dans l’App Store",
   "fl_live_short": "Sur l’App Store",
-  "fl_region_note": "Disponible dans 147 pays, pas encore dans l’UE."
+  "fl_region_note": "Disponible dans 147 pays, pas encore dans l’UE.",
+  "fl_shots_label": "Captures d’écran",
+  "fl_shots_title": "Un aperçu du jeu",
+  "fl_shot1": "Menu",
+  "fl_shot2": "En jeu",
+  "fl_shot3": "Fin de partie",
+  "fl_shot4": "Comment jouer",
+  "fl_shot5": "Couleurs des voitures"
 }

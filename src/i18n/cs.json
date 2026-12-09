@@ -230,5 +230,12 @@
   "footer_privacy_sw": "ŞarjWatch – soukromí",
   "fl_appstore_btn": "Stáhnout v App Store",
   "fl_live_short": "V App Store",
-  "fl_region_note": "Dostupné ve 147 zemích, v EU zatím ne."
+  "fl_region_note": "Dostupné ve 147 zemích, v EU zatím ne.",
+  "fl_shots_label": "Snímky obrazovky",
+  "fl_shots_title": "Ukázka ze hry",
+  "fl_shot1": "Menu",
+  "fl_shot2": "Hra",
+  "fl_shot3": "Konec kola",
+  "fl_shot4": "Jak hrát",
+  "fl_shot5": "Barvy aut"
 }

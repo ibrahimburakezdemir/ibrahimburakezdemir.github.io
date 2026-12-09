@@ -230,5 +230,12 @@
   "footer_privacy_sw": "ŞarjWatch 隐私政策",
   "fl_appstore_btn": "在 App Store 下载",
   "fl_live_short": "已登陆 App Store",
-  "fl_region_note": "已在 147 个国家和地区上线，欧盟地区暂未上线。"
+  "fl_region_note": "已在 147 个国家和地区上线，欧盟地区暂未上线。",
+  "fl_shots_label": "截图",
+  "fl_shots_title": "游戏一瞥",
+  "fl_shot1": "菜单",
+  "fl_shot2": "游戏中",
+  "fl_shot3": "本局结束",
+  "fl_shot4": "玩法说明",
+  "fl_shot5": "车辆颜色"
 }

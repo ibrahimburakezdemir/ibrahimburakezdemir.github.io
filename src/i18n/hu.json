@@ -230,5 +230,12 @@
   "footer_privacy_sw": "ŞarjWatch adatvédelem",
   "fl_appstore_btn": "Letöltés az App Store-ból",
   "fl_live_short": "Az App Store-ban",
-  "fl_region_note": "147 országban érhető el, az EU-ban még nem."
+  "fl_region_note": "147 országban érhető el, az EU-ban még nem.",
+  "fl_shots_label": "Képernyőképek",
+  "fl_shots_title": "Betekintés a játékba",
+  "fl_shot1": "Menü",
+  "fl_shot2": "Játék közben",
+  "fl_shot3": "A kör vége",
+  "fl_shot4": "Hogyan játssz",
+  "fl_shot5": "Autószínek"
 }

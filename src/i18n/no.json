@@ -229,5 +229,12 @@
   "footer_privacy_sw": "Personvern i ŞarjWatch",
   "fl_appstore_btn": "Last ned fra App Store",
   "fl_live_short": "På App Store",
-  "fl_region_note": "Tilgjengelig i 147 land, ennå ikke i EU."
+  "fl_region_note": "Tilgjengelig i 147 land, ennå ikke i EU.",
+  "fl_shots_label": "Skjermbilder",
+  "fl_shots_title": "Et glimt av spillet",
+  "fl_shot1": "Meny",
+  "fl_shot2": "I spillet",
+  "fl_shot3": "Runden er over",
+  "fl_shot4": "Slik spiller du",
+  "fl_shot5": "Bilfarger"
 }

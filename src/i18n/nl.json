@@ -230,5 +230,12 @@
   "footer_privacy_sw": "Privacybeleid ŞarjWatch",
   "fl_appstore_btn": "Download in de App Store",
   "fl_live_short": "In de App Store",
-  "fl_region_note": "Beschikbaar in 147 landen, nog niet in de EU."
+  "fl_region_note": "Beschikbaar in 147 landen, nog niet in de EU.",
+  "fl_shots_label": "Schermafbeeldingen",
+  "fl_shots_title": "Een kijkje in het spel",
+  "fl_shot1": "Menu",
+  "fl_shot2": "Tijdens het spel",
+  "fl_shot3": "Einde ronde",
+  "fl_shot4": "Zo speel je",
+  "fl_shot5": "Autokleuren"
 }

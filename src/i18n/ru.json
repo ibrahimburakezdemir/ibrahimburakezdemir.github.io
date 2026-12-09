@@ -230,5 +230,12 @@
   "footer_privacy_sw": "Конфиденциальность ŞarjWatch",
   "fl_appstore_btn": "Загрузите в App Store",
   "fl_live_short": "В App Store",
-  "fl_region_note": "Доступно в 147 странах, в ЕС пока нет."
+  "fl_region_note": "Доступно в 147 странах, в ЕС пока нет.",
+  "fl_shots_label": "Скриншоты",
+  "fl_shots_title": "Взгляд на игру",
+  "fl_shot1": "Меню",
+  "fl_shot2": "Игра",
+  "fl_shot3": "Конец заезда",
+  "fl_shot4": "Как играть",
+  "fl_shot5": "Цвета машин"
 }

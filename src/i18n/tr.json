@@ -230,5 +230,12 @@
   "footer_privacy_sw": "ŞarjWatch gizlilik politikası",
   "fl_appstore_btn": "App Store’dan indir",
   "fl_live_short": "App Store’da",
-  "fl_region_note": "147 ülkede indirilebilir; AB’de henüz yok."
+  "fl_region_note": "147 ülkede indirilebilir; AB’de henüz yok.",
+  "fl_shots_label": "Ekran görüntüleri",
+  "fl_shots_title": "Oyundan kareler",
+  "fl_shot1": "Menü",
+  "fl_shot2": "Oyun sırasında",
+  "fl_shot3": "Tur sonu",
+  "fl_shot4": "Nasıl oynanır",
+  "fl_shot5": "Araba renkleri"
 }

@@ -230,5 +230,12 @@
   "footer_privacy_sw": "ŞarjWatch privacy",
   "fl_appstore_btn": "Download on the App Store",
   "fl_live_short": "On the App Store",
-  "fl_region_note": "Available in 147 countries; not yet in the EU."
+  "fl_region_note": "Available in 147 countries; not yet in the EU.",
+  "fl_shots_label": "Screenshots",
+  "fl_shots_title": "A look at the game",
+  "fl_shot1": "Menu",
+  "fl_shot2": "Gameplay",
+  "fl_shot3": "Game over",
+  "fl_shot4": "How to play",
+  "fl_shot5": "Car colours"
 }

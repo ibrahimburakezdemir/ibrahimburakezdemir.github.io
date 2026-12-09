@@ -229,5 +229,12 @@
   "footer_privacy_sw": "ŞarjWatch-Datenschutz",
   "fl_appstore_btn": "Laden im App Store",
   "fl_live_short": "Im App Store",
-  "fl_region_note": "In 147 Ländern erhältlich, in der EU noch nicht."
+  "fl_region_note": "In 147 Ländern erhältlich, in der EU noch nicht.",
+  "fl_shots_label": "Screenshots",
+  "fl_shots_title": "Ein Blick ins Spiel",
+  "fl_shot1": "Menü",
+  "fl_shot2": "Im Spiel",
+  "fl_shot3": "Rundenende",
+  "fl_shot4": "So wird gespielt",
+  "fl_shot5": "Autofarben"
 }

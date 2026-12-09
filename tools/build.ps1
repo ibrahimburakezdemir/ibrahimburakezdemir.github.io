@@ -66,7 +66,7 @@ $Pages = @(
   @{ src = 'games.html';     path = '/games/';                   title = 'games_title';  desc = 'games_desc';  nav = 'games' },
   @{ src = 'apps.html';      path = '/apps/';                    title = 'apps_title';   desc = 'apps_desc';   nav = 'apps' },
   @{ src = 'studio.html';    path = '/studio/';                  title = 'studio_title'; desc = 'studio_desc'; nav = 'studio' },
-  @{ src = 'flicklane.html'; path = '/games/flicklane/';         title = 'fl_title';     desc = 'fl_desc';     nav = 'games'; bodyClass = 'stage-flicklane';
+  @{ src = 'flicklane.html'; path = '/games/flicklane/';         title = 'fl_title';     desc = 'fl_desc';     nav = 'games'; image = '/games/flicklane/og.jpg'; bodyClass = 'stage-flicklane';
      extraHead = "`n  <link rel=`"stylesheet`" href=`"/assets/stage-flicklane.css`">`n  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('fl-pending');</script>`n  <script src=`"/assets/stage-flicklane.js`" defer></script>" },
   @{ src = 'hourwell.html';  path = '/apps/hourwell/';           title = 'hw_title';     desc = 'hw_desc';     nav = 'apps'; bodyClass = 'stage-hourwell';
      extraHead = "`n  <link rel=`"stylesheet`" href=`"/assets/stage-hourwell.css`">`n  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('hw-pending');</script>`n  <script src=`"/assets/stage-hourwell.js`" defer></script>" },
@@ -298,7 +298,7 @@ foreach ($page in $Pages) {
       cur_studio = $(if ($page.nav -eq 'studio') { ' aria-current="page"' } else { '' })
       cur_writing = $(if ($page.nav -eq 'writing') { ' aria-current="page"' } else { '' })
       canonical  = "$Site$prefix$($page.path)"
-      og_image   = "$Site/assets/brand/icon-512.png"
+      og_image   = $(if ($page.image) { "$Site$($page.image)" } else { "$Site/assets/brand/icon-512.png" })  # sayfaya özel paylaşım görseli
       en_only    = $(if ($l.code -eq 'en') { '' } else { ' <span class="en-tag" lang="en">EN</span>' })
       hw_privacy = "href=`"$(Prefix $hwp.code)/apps/hourwell/privacy/`" hreflang=`"$($hwp.tag)`""
       hw_privacy_tag = $(if ($hwp.code -eq $l.code) { '' } else { ' <span class="en-tag" lang="en">EN</span>' })

@@ -230,5 +230,12 @@
   "footer_privacy_sw": "ŞarjWatch プライバシー",
   "fl_appstore_btn": "App Store でダウンロード",
   "fl_live_short": "App Store で配信中",
-  "fl_region_note": "147 の国と地域で配信中。EU ではまだ配信していません。"
+  "fl_region_note": "147 の国と地域で配信中。EU ではまだ配信していません。",
+  "fl_shots_label": "スクリーンショット",
+  "fl_shots_title": "ゲームの様子",
+  "fl_shot1": "メニュー",
+  "fl_shot2": "プレイ中",
+  "fl_shot3": "ゲームオーバー",
+  "fl_shot4": "遊び方",
+  "fl_shot5": "車の色"
 }

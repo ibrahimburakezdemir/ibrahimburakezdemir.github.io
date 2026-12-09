@@ -229,5 +229,12 @@
   "footer_privacy_sw": "ŞarjWatchs integritetspolicy",
   "fl_appstore_btn": "Hämta i App Store",
   "fl_live_short": "På App Store",
-  "fl_region_note": "Finns i 147 länder, ännu inte i EU."
+  "fl_region_note": "Finns i 147 länder, ännu inte i EU.",
+  "fl_shots_label": "Skärmbilder",
+  "fl_shots_title": "En titt på spelet",
+  "fl_shot1": "Meny",
+  "fl_shot2": "I spelet",
+  "fl_shot3": "Rundan är slut",
+  "fl_shot4": "Så spelar du",
+  "fl_shot5": "Bilfärger"
 }
