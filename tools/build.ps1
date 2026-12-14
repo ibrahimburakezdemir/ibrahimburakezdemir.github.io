@@ -101,6 +101,13 @@ $Pages = @(
   @{ src = 'sarjwatch-privacy-{code}.html'; path = '/apps/sarjwatch/privacy/'; nav = 'apps'; only = @('en', 'tr'); fallback = '/apps/';
      titleText = @{ en = 'ŞarjWatch Privacy Policy · The Happy Smash Iron'; tr = 'ŞarjWatch Gizlilik Politikası · The Happy Smash Iron' };
      descText = @{ en = 'How the ŞarjWatch app handles your information.'; tr = 'ŞarjWatch uygulamasının bilgilerinizi nasıl işlediği.' } },
+  # Kanıt Zinciri: oyun 11 dilde, sayfası 19 dilde. Gizlilik politikası İngilizce ve Türkçe; diğer diller İngilizcesine EN etiketiyle bağlanır.
+  @{ src = 'kanit-zinciri.html'; path = '/games/kanit-zinciri/'; title = 'kz_title'; desc = 'kz_desc'; nav = 'games'; bodyClass = 'stage-kanit';
+     image = '/games/kanit-zinciri/og.jpg';
+     extraHead = "`n  <link rel=`"stylesheet`" href=`"/assets/stage-kanit.css`">`n  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('kz-pending');</script>`n  <script src=`"/assets/stage-kanit.js`" defer></script>" },
+  @{ src = 'kanit-zinciri-privacy-{code}.html'; path = '/games/kanit-zinciri/privacy/'; nav = 'games'; only = @('en', 'tr'); fallback = '/games/kanit-zinciri/';
+     titleText = @{ en = 'Chain of Evidence Privacy Policy · The Happy Smash Iron'; tr = 'Kanıt Zinciri Gizlilik Politikası · The Happy Smash Iron' };
+     descText = @{ en = 'How the Chain of Evidence: Black Port game handles your information.'; tr = 'Kanıt Zinciri: Karaliman oyununun bilgilerinizi nasıl ele aldığı.' } },
   @{ src = '404.html';      path = '/404.html';                 nav = ''; only = 'en'; fallback = '/'; noindex = $true;
      titleText = 'Page not found · The Happy Smash Iron'; descText = 'This page does not exist.' }
 )
@@ -262,6 +269,7 @@ function PerLang($v, $code) { if ($v -is [hashtable]) { $v[$code] } else { $v } 
 $HwPrivacyLangs = ($Pages | Where-Object { $_.path -eq '/apps/hourwell/privacy/' }).only
 # ŞarjWatch sayfaları da öyle: Türkçe sayfadan Türkçesine, diğerlerinden İngilizcesine.
 $SwLangs = ($Pages | Where-Object { $_.path -eq '/apps/sarjwatch/' }).only
+$KzPrivacyLangs = ($Pages | Where-Object { $_.path -eq '/games/kanit-zinciri/privacy/' }).only
 
 foreach ($page in $Pages) {
   $pageLangs = @(if ($page.only) { $Langs | Where-Object { $page.only -contains $_.code } } else { $Langs })
@@ -283,6 +291,7 @@ foreach ($page in $Pages) {
     $hwp = if ($HwPrivacyLangs -contains $l.code) { $l } else { @{ code = 'en'; tag = 'en' } }
     $swl = if ($SwLangs -contains $l.code) { $l } else { @{ code = 'en'; tag = 'en' } }
     $swTag = $(if ($swl.code -eq $l.code) { '' } else { ' <span class="en-tag" lang="en">EN</span>' })
+    $kzp = if ($KzPrivacyLangs -contains $l.code) { $l } else { @{ code = 'en'; tag = 'en' } }
 
     $items = foreach ($o in $Langs) {
       $target = if ($page.only -and $page.only -notcontains $o.code) { $page.fallback } else { $page.path }
@@ -317,6 +326,9 @@ foreach ($page in $Pages) {
       sw_page    = "href=`"$(Prefix $swl.code)/apps/sarjwatch/`" hreflang=`"$($swl.tag)`""
       sw_privacy = "href=`"$(Prefix $swl.code)/apps/sarjwatch/privacy/`" hreflang=`"$($swl.tag)`""
       sw_tag     = $swTag
+      kz_page    = "href=`"$prefix/games/kanit-zinciri/`" hreflang=`"$($l.tag)`""
+      kz_privacy = "href=`"$(Prefix $kzp.code)/games/kanit-zinciri/privacy/`" hreflang=`"$($kzp.tag)`""
+      kz_privacy_tag = $(if ($kzp.code -eq $l.code) { '' } else { ' <span class="en-tag" lang="en">EN</span>' })
       # Sayfaya özel görünüm: body sınıfı ve yalnız o sayfanın yüklediği stil/betik satırları.
       body_class = $(if ($page.bodyClass) { " class=`"$($page.bodyClass)`"" } else { '' })
       extra_head = $(if ($page.extraHead) { $page.extraHead } else { '' })
