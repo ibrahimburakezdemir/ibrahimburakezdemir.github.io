@@ -108,6 +108,8 @@ $Pages = @(
   @{ src = 'kanit-zinciri-privacy-{code}.html'; path = '/games/kanit-zinciri/privacy/'; nav = 'games'; only = @('en', 'tr'); fallback = '/games/kanit-zinciri/';
      titleText = @{ en = 'Chain of Evidence Privacy Policy · The Happy Smash Iron'; tr = 'Kanıt Zinciri Gizlilik Politikası · The Happy Smash Iron' };
      descText = @{ en = 'How the Chain of Evidence: Black Port game handles your information.'; tr = 'Kanıt Zinciri: Karaliman oyununun bilgilerinizi nasıl ele aldığı.' } },
+  # Gizlilik merkezi: sitenin kendi gizliliği ve tüm ürünlerin gizlilik politikalarının listesi (19 dil).
+  @{ src = 'privacy-center.html'; path = '/privacy/'; title = 'pv_title'; desc = 'pv_desc'; nav = '' },
   @{ src = '404.html';      path = '/404.html';                 nav = ''; only = 'en'; fallback = '/'; noindex = $true;
      titleText = 'Page not found · The Happy Smash Iron'; descText = 'This page does not exist.' }
 )
