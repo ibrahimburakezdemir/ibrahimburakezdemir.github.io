@@ -307,6 +307,7 @@ p { margin: 0; }
 .site-footer a:hover { text-decoration-color: var(--spark); }
 .site-footer p { margin-top: 16px; max-width: 24em; }
 .site-footer .base { grid-column: 1 / -1; border-top: 1px solid #3A3833; padding-top: 22px; font-size: 15px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+.site-footer .stats-note { grid-column: 1 / -1; margin-top: -28px; max-width: none; font-size: 13px; color: #8E8A82; }
 
 /* ---- Duyarlı düzen ---- */
 @media (max-width: 900px) {
