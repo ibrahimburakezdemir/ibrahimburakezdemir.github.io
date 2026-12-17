@@ -1,26 +1,37 @@
 ---
-title: Flicklane iPhone’a geliyor
+title: Flicklane artık iPhone’da
 type: news
 date: 2026-10-31
-summary: Flicklane’in iPhone sürümü App Store incelemesinde. Android sürümü de Google Play yolunda.
-image: /games/flicklane/feature.png
+summary: Flicklane App Store’da. 1.1.0 güncellemesiyle güçlendiriciler, üç can, yeni araba gövdeleri ve özgün lofi müzik geldi.
+image: /games/flicklane/news-cover.jpg
 ---
-[Flicklane](/tr/games/flicklane/) bugüne kadar yalnızca Android için geliştiriliyordu. Artık iPhone’a da geliyor: ilk iOS sürümünü (1.0.0) Apple’ın incelemesine gönderdik.
+[Flicklane](/tr/games/flicklane/) artık iPhone’da: [App Store’dan indirebilirsin](https://apps.apple.com/app/flicklane/id6828988521). İlk iOS sürümünü (1.0.0) 31 Ekim’de Apple’ın incelemesine göndermiştik; oyun 7 Aralık’ta App Store’a çıktı. Şu anki sürüm 1.1.0.
 
-## iPhone’da neler var
+*Bu haber 17 Aralık 2026’da güncellendi.*
 
-Oyun Android’deki oyunun aynısı. İki araba, her biri için tek dokunuş, zincirlenen son anda kaçışlar ve hız sınırını aşan Overdrive.
+## 1.1.0 ile gelenler
 
-- Üstte bir banner ve isteğe bağlı bir ödüllü video var. Videoyu izlersen aynı koşuya bir kez devam edebiliyorsun.
-- Oyun ilk açılışta Apple’ın takip izni penceresini gösteriyor. “Uygulamaya İzlememesini Sor” dersen de oyunun tamamı açık kalıyor, ödüllü devam dahil.
-- Reklamları kaldırma ve ışık paketleri iPhone’a sonraki bir güncellemeyle gelecek.
+Bugüne kadarki en büyük Flicklane güncellemesi:
 
-İlk sürüm 147 ülkede yayınlanacak; Avrupa Birliği ülkeleri şimdilik bu listede yok, onlara sonra geleceğiz.
+- Güçlendiriciler: Slow, Shield, Double ve Magnet.
+- İkinci dakikadan sonra sürprizler: Flip, Rush ve Fog, üstüne bonus çarpan.
+- Her koşuda üç can; ilk iki dakika artık daha yumuşak ve keyifli.
+- Yeni araba gövdeleri ve izleri, kilometre taşı efektleri ve renkli yol bölgeleri.
+- Özgün lofi müzik, yeni ses efektleri ve bir Ses ayarları sayfası.
+
+Bir de küçük düzeltme (1.0.1): koşu artık yalnızca Begin’e dokununca başlıyor, ana menüdeki yanlışlıkla bir dokunuş oyunu başlatmıyor.
+
+## Oyun nasıl
+
+İki araba, her biri için tek dokunuş. Son anda kaçışları ve aynı anda yakalamaları zincirleyip puanını ×10’a kadar katla; hayatta kaldıkça Overdrive seni hız sınırının da ötesine taşır. En iyi skorun yükseldikçe 12 araba rengi açılıyor.
+
+- Oyun çevrimdışı oynanıyor, hesap gerekmiyor. Skorun, renklerin, ışıkların ve ayarların yalnız cihazında duruyor.
+- Oyunda bir banner ve isteğe bağlı bir ödüllü video var. Koşunu kaybedersen kısa bir video izleyerek ya da oynayarak kazandığın ışıkları harcayarak bir kez devam edebilirsin.
+- Oyun ilk açılışta Apple’ın takip izni penceresini gösteriyor. “Uygulamaya İzlememesini Sor” dersen de oyunun tamamı açık kalıyor.
+- Oyunun arayüzü şimdilik İngilizce.
+
+Flicklane 147 ülkede indirilebiliyor; Avrupa Birliği ülkeleri şimdilik bu listede yok.
 
 ## Gizlilik
 
-[Gizlilik politikamızı](/games/flicklane/privacy/) iPhone’u da kapsayacak şekilde güncelledik. Oyunun kendisi hâlâ hiçbir kişisel veri toplamıyor; reklamları Google AdMob gösteriyor.
-
-## Sırada ne var
-
-Apple’ın incelemesi genelde bir iki gün sürüyor. Oyun App Store’a ve Google Play’e çıktığında indirme bağlantılarını burada paylaşacağız.
+Oyunun kendisi hiçbir kişisel veri toplamıyor; reklamları Google AdMob gösteriyor. Ayrıntılar [Flicklane gizlilik politikasında](/games/flicklane/privacy/), tüm ürünlerimizin özeti [gizlilik sayfamızda](/tr/privacy/).
