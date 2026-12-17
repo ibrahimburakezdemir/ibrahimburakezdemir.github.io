@@ -2,12 +2,11 @@
 title: Flicklane is now on iPhone
 type: news
 date: 2026-10-31
+updated: 2026-12-17
 summary: Flicklane is on the App Store. Version 1.1.0 adds power-ups, three lives, new car bodies and original lofi music.
 image: /games/flicklane/news-cover.jpg
 ---
 [Flicklane](/games/flicklane/) is now on iPhone: [download it on the App Store](https://apps.apple.com/app/flicklane/id6828988521). We sent the first iOS version (1.0.0) to Apple for review on 31 October, and the game went live on the App Store on 7 December. The current version is 1.1.0.
-
-*This post was updated on 17 December 2026.*
 
 ## What’s new in 1.1.0
 

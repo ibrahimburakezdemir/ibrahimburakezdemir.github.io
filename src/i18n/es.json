@@ -251,6 +251,8 @@
   "writing_original": "Este artículo se publicó primero en {link}.",
   "home_writing_title": "Lo último del taller.",
   "writing_date_format": "d 'de' MMMM 'de' yyyy",
+  "writing_published": "Publicado el {date}",
+  "writing_updated": "Actualizado el {date}",
   "sw_card_text": "Compara los precios de carga de coches eléctricos en Turquía: 117 operadores, un mapa de estaciones y planificador de viajes.",
   "sw_card_alt": "ŞarjWatch: un marcador de estación de carga con un rayo junto a barras de precios",
   "sw_soon": "Próximamente · App Store",

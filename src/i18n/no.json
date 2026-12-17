@@ -251,6 +251,8 @@
   "writing_original": "Denne artikkelen ble først publisert på {link}.",
   "home_writing_title": "Siste nytt fra verkstedet.",
   "writing_date_format": "d. MMMM yyyy",
+  "writing_published": "Publisert {date}",
+  "writing_updated": "Oppdatert {date}",
   "sw_card_text": "Sammenlign ladepriser for elbil i Tyrkia: 117 operatører, kart over ladestasjoner og reiseplanlegging.",
   "sw_card_alt": "ŞarjWatch: en ladestasjonsnål med lyn ved siden av prisstolper",
   "sw_soon": "Kommer snart · App Store",

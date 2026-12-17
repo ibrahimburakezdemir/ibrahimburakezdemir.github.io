@@ -251,6 +251,8 @@
   "writing_original": "Den här artikeln publicerades först på {link}.",
   "home_writing_title": "Senaste nytt från verkstaden.",
   "writing_date_format": "d MMMM yyyy",
+  "writing_published": "Publicerad {date}",
+  "writing_updated": "Uppdaterad {date}",
   "sw_card_text": "Jämför laddpriser för elbilar i Turkiet: 117 operatörer, en karta över laddstationer och reseplanering.",
   "sw_card_alt": "ŞarjWatch: en laddstationsnål med en blixt bredvid prisstaplar",
   "sw_soon": "Kommer snart · App Store",

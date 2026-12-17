@@ -252,6 +252,8 @@
   "writing_original": "This article was first published on {link}.",
   "home_writing_title": "Latest from the workshop.",
   "writing_date_format": "d MMMM yyyy",
+  "writing_published": "Published {date}",
+  "writing_updated": "Updated {date}",
   "sw_card_text": "Compare EV charging prices in Turkey: 117 operators, a station map and trip planning.",
   "sw_card_alt": "ŞarjWatch: a charging station pin with a lightning bolt next to price bars",
   "sw_soon": "Coming soon · App Store",

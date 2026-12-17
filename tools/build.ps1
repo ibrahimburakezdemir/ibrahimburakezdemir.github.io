@@ -8,6 +8,7 @@
 #   title: Başlık
 #   type: article                    (article = makale, news = haber; yazılmazsa article)
 #   date: 2026-10-30
+#   updated: 2026-12-17             (isteğe bağlı; son güncelleme. Tarih satırında iki tarih görünür, sıralama buna göre)
 #   summary: Başlığın altında, listede ve arama sonuçlarında görünen bir-iki cümle
 #   author: Ad Soyad                 (isteğe bağlı; yazılmazsa stüdyo adına)
 #   image: /writing/<adres>/cover.jpg   (isteğe bağlı kapak; 1024×500 önerilir)
@@ -205,10 +206,18 @@ if (Test-Path $writingDir) {
       if ($meta.canonical -and $meta.canonical -notmatch '^https?://[^\s"<>]+$') { throw "${where}: canonical tam bir adres olmalı (https://...)" }
       $date = [datetime]::MinValue
       if (-not [datetime]::TryParseExact($meta.date, 'yyyy-MM-dd', [cultureinfo]::InvariantCulture, 'None', [ref]$date)) { throw "${where}: tarih YYYY-AA-GG biçiminde olmalı" }
+      $updated = $null
+      if ($meta.updated) {
+        $u = [datetime]::MinValue
+        if (-not [datetime]::TryParseExact($meta.updated, 'yyyy-MM-dd', [cultureinfo]::InvariantCulture, 'None', [ref]$u)) { throw "${where}: updated YYYY-AA-GG biçiminde olmalı" }
+        if ($u -lt $date) { throw "${where}: updated, date'ten önce olamaz" }
+        if ($u -gt $date) { $updated = $u }
+      }
       $body = (ConvertFrom-Markdown -InputObject $m.Groups[2].Value).Html.Trim()
       $words = @(($body -replace '<[^>]+>', ' ') -split '\s+' | Where-Object { $_ }).Count
       $versions[$f.BaseName] = @{
-        code = $f.BaseName; title = $meta.title; summary = $meta.summary; type = $type; date = $date
+        code = $f.BaseName; title = $meta.title; summary = $meta.summary; type = $type; date = $date; updated = $updated
+        sort = $(if ($updated) { $updated } else { $date })  # sıralama: son güncelleme, yoksa yayım tarihi
         author = $meta.author; image = $meta.image; canonical = $meta.canonical
         body = $body; minutes = [math]::Max(1, [math]::Round($words / 220))  # dakikada ~220 kelime
       }
@@ -216,7 +225,7 @@ if (Test-Path $writingDir) {
     if ($versions.Count) {
       $types = @($versions.Values | ForEach-Object { $_.type } | Select-Object -Unique)
       if ($types.Count -gt 1) { throw "writing/$($dir.Name): type her dilde aynı olmalı" }
-      $Posts += @{ slug = $dir.Name; versions = $versions; type = $types[0]; date = ($versions.Values | ForEach-Object { $_.date } | Sort-Object -Descending | Select-Object -First 1) }
+      $Posts += @{ slug = $dir.Name; versions = $versions; type = $types[0]; date = ($versions.Values | ForEach-Object { $_.sort } | Sort-Object -Descending | Select-Object -First 1) }
     }
   }
   $Posts = @($Posts | Sort-Object @{ e = { $_.date }; Descending = $true }, @{ e = { $_.slug } })
@@ -234,6 +243,14 @@ $Arrow = '<svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="no
 
 # Tarih ve okuma süresi, sayfanın dilinde (biçimler çeviri dosyasında)
 function PostDate($date, $l) { $date.ToString($Dicts[$l.code]['writing_date_format'], [cultureinfo]::GetCultureInfo($l.tag)) }
+# Yayım tarihi; güncellendiyse "Yayımlandı: … · Güncellendi: …"
+function DateLine($v, $l) {
+  $pub = "<time datetime=`"$($v.date.ToString('yyyy-MM-dd'))`">$(PostDate $v.date $l)</time>"
+  if (-not $v.updated) { return $pub }
+  $d = $Dicts[$l.code]
+  $upd = "<time datetime=`"$($v.updated.ToString('yyyy-MM-dd'))`">$(PostDate $v.updated $l)</time>"
+  "<span class=`"pub`">$($d['writing_published'].Replace('{date}', $pub))</span> · <span class=`"upd`">$($d['writing_updated'].Replace('{date}', $upd))</span>"
+}
 function ReadTime($v, $l) { $Dicts[$l.code]['writing_min_read'].Replace('{n}', [string]$v.minutes) }
 
 # Yazı kartları ($type: sadece bu tür); sayfanın dilinde yazı yoksa İngilizcesi, o da yoksa Türkçesi (dil etiketiyle)
@@ -250,7 +267,7 @@ function PostCards($l, [int]$max, [string]$hx, [string]$type) {
     if ($v.image) { $lines += "            <div class=`"thumb`"><img src=`"$(Enc $v.image)`" alt=`"`" width=`"1024`" height=`"500`" loading=`"lazy`"></div>" }
     $lines += @(
       '            <div class="body">',
-      "              <p class=`"meta`"><span class=`"kind`">$($d[$TypeLabels[$post.type]])</span> <time datetime=`"$($v.date.ToString('yyyy-MM-dd'))`">$(PostDate $v.date $l)</time> · <span class=`"read`">$(ReadTime $v $l)</span>$badge</p>",
+      "              <p class=`"meta`"><span class=`"kind`">$($d[$TypeLabels[$post.type]])</span> $(DateLine $v $l) · <span class=`"read`">$(ReadTime $v $l)</span>$badge</p>",
       "              <$hx$lang>$(Enc $v.title)</$hx>",
       "              <p$lang>$(Enc $v.summary)</p>",
       "              <span class=`"go`">$($d['writing_read'])`n                $Arrow</span>",
@@ -350,8 +367,7 @@ foreach ($page in $Pages) {
       $vars.post_tab = $d[$TabLabels[$v.type]]
       $vars.post_tab_path = $TabPaths[$v.type]
       $vars.post_byline = $(if ($v.author) { "<span class=`"author`">$(Enc $v.author)</span> · " } else { '' })
-      $vars.post_iso = $v.date.ToString('yyyy-MM-dd')
-      $vars.post_date = PostDate $v.date $l
+      $vars.post_dates = DateLine $v $l
       $vars.post_read = ReadTime $v $l
       $vars.post_body = $v.body
       $vars.post_cover = $(if ($v.image) { "    <img class=`"post-cover`" src=`"$(Enc $v.image)`" alt=`"`" width=`"1024`" height=`"500`">" } else { '' })

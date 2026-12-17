@@ -2,12 +2,11 @@
 title: Flicklane artık iPhone’da
 type: news
 date: 2026-10-31
+updated: 2026-12-17
 summary: Flicklane App Store’da. 1.1.0 güncellemesiyle güçlendiriciler, üç can, yeni araba gövdeleri ve özgün lofi müzik geldi.
 image: /games/flicklane/news-cover.jpg
 ---
 [Flicklane](/tr/games/flicklane/) artık iPhone’da: [App Store’dan indirebilirsin](https://apps.apple.com/app/flicklane/id6828988521). İlk iOS sürümünü (1.0.0) 31 Ekim’de Apple’ın incelemesine göndermiştik; oyun 7 Aralık’ta App Store’a çıktı. Şu anki sürüm 1.1.0.
-
-*Bu haber 17 Aralık 2026’da güncellendi.*
 
 ## 1.1.0 ile gelenler
 
