@@ -34,7 +34,7 @@
   <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/BricolageGrotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css?v=0f4cdd5f">
+  <link rel="stylesheet" href="/assets/site.css?v=223c327a">
   <link rel="stylesheet" href="/assets/stage-hourwell.css?v=016454cb">
   <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('hw-pending');</script>
   <script src="/assets/stage-hourwell.js?v=a70edece" defer></script>
@@ -144,12 +144,11 @@
           </div>
         </div>
         <ul class="shots" tabindex="0" role="region" aria-label="Schermate di Hourwell, scorri di lato">
-          <li><img src="/apps/hourwell/shots/en/01.jpg" alt="Schermata principale con due timer che girano fianco a fianco" width="540" height="960"></li>
-          <li><img src="/apps/hourwell/shots/en/02.jpg" alt="Statistiche: un grafico a barre settimanale del tempo registrato" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/03.jpg" alt="Riepiloghi con contatore di serie e una mappa di calore di 12 settimane" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/04.jpg" alt="Temi foresta, mare e cielo" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/05.jpg" alt="Un'attività con obiettivo giornaliero, limite e durata Pomodoro" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/06.jpg" alt="Impostazioni su dati e privacy: niente pubblicità, niente tracciamento" width="540" height="960" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/home.jpg" alt="Schermata principale con due timer che girano fianco a fianco" width="540" height="1174"></li>
+          <li><img src="/apps/hourwell/shots/en/lock-screen.jpg" alt="Schermata di blocco con due timer in corso e i pulsanti per fermarli" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/timeline.jpg" alt="Statistiche: la linea del tempo del giorno con le voci su una scala oraria" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/stats.jpg" alt="Statistiche: un grafico a barre settimanale del tempo registrato" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/themes.jpg" alt="Schermata dei temi con nove temi e la scelta dell’animaletto" width="540" height="1174" loading="lazy"></li>
         </ul>
       </div>
     </section>
@@ -164,11 +163,11 @@
         </div>
         <ul class="facts facts-3">
           <li><b>Tanti timer insieme</b>Studio, lavoro, sport, lettura: ognuno ha il suo colore e la sua emoji, e continua a girare anche a schermo bloccato.</li>
-          <li><b>Uno schermo che respira</b>Cinque temi animati, da un'oasi nel deserto a un laboratorio pieno di bolle, e un piccolo animaletto che schiaccia un pisolino mentre il timer gira.</li>
+          <li><b>Uno schermo che respira</b>Nove temi animati, da un'oasi nel deserto a un laboratorio pieno di bolle, e un piccolo animaletto che schiaccia un pisolino mentre il timer gira.</li>
           <li><b>Obiettivi e concentrazione</b>Imposta per ogni attività un obiettivo o un limite giornaliero e una durata Pomodoro che suona quando il tempo è scaduto.</li>
-          <li><b>Statistiche chiare</b>Viste per giorno, settimana e mese, grafici a barre e a torta, un contatore di serie e una mappa di calore delle ultime 12 settimane.</li>
-          <li><b>I tuoi dati restano tuoi</b>Niente pubblicità, niente tracciamento, niente account. I dati restano sul tuo telefono; esportali in CSV o sincronizzali tramite una cartella cloud a tua scelta.</li>
-          <li><b>Sempre a portata di mano</b>Un widget per la schermata Home, un riquadro nelle impostazioni rapide, un promemoria giornaliero, tema chiaro e scuro e 24 lingue.</li>
+          <li><b>Statistiche chiare</b>Viste per giorno, settimana e mese, grafici a barre e a torta, la giornata ora per ora, un contatore di serie e una mappa di calore delle ultime 12 settimane.</li>
+          <li><b>I tuoi dati restano tuoi</b>Niente pubblicità, niente tracciamento, niente account. I dati restano sul tuo telefono; esportali in CSV o salvane un backup sul telefono o nel tuo iCloud Drive.</li>
+          <li><b>Sempre a portata di mano</b>Su iPhone: attività in tempo reale nella schermata di blocco e nella Dynamic Island, widget, un pulsante nel Centro di Controllo e Siri. In più un promemoria giornaliero, tema chiaro e scuro e 24 lingue.</li>
         </ul>
       </div>
     </section>
@@ -178,7 +177,7 @@
         <div class="section-head">
           <div>
             <div class="label">Gratis e Pro</div>
-            <h2 id="plans-h">Gratis davvero. Pro se vuoi di più.</h2>
+            <h2 id="plans-h">Gratis per iniziare. Pro se vuoi di più.</h2>
           </div>
         </div>
         <div class="plans">
@@ -186,19 +185,20 @@
             <h3>Gratis</h3>
             <ul class="checks">
               <li>Mai pubblicità</li>
-              <li>Tutto per un massimo di 5 attività</li>
-              <li>Il ripristino da backup è sempre gratis</li>
+              <li>Fino a 5 attività in corso fianco a fianco</li>
+              <li>Il tema Clessidra, due colori e il cammello</li>
+              <li>Esportazione CSV e ripristino da backup, sempre</li>
             </ul>
           </div>
           <div class="plan plan-pro">
             <h3>Pro</h3>
             <ul class="checks">
               <li>Attività illimitate</li>
-              <li>Tutti i temi e gli animaletti</li>
-              <li>Obiettivi settimanali e mensili, approfondimenti e mappa di calore</li>
-              <li>Backup e sincronizzazione cloud</li>
+              <li>Tutti e nove i temi, tutti gli animaletti e tutti i colori</li>
+              <li>Statistiche, obiettivi, Pomodoro, approfondimenti e mappa di calore</li>
+              <li>Backup, anche automatici</li>
             </ul>
-            <p class="plan-note">Abbonamento mensile, annuale o acquisto unico a vita. Il piano annuale parte con 7 giorni di prova gratuita.</p>
+            <p class="plan-note">Abbonamento mensile, annuale o acquisto unico a vita. Il piano annuale parte con 14 giorni di prova gratuita.</p>
           </div>
         </div>
       </div>

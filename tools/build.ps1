@@ -333,6 +333,7 @@ foreach ($page in $Pages) {
       desc       = Enc $(if ($page.descText) { PerLang $page.descText $l.code } else { $d[$page.desc] })
       root       = $prefix
       shots      = $(if ($l.code -eq 'tr') { 'tr' } else { 'en' })  # Hourwell ekran görüntüleri: Türkçe ya da İngilizce
+      kz_shots   = $(if (@('ar','de','es','fr','it','ja','pt','tr','zh') -contains $l.code) { $l.code } else { 'en' })  # Kanıt Zinciri: oyunun dillerinden sitede olanlar
       sp         =$(if ($l.code -in @('zh', 'ja')) { '' } else { ' ' })  # Çince/Japoncada kelime arası boşluk yok
       alternates = $alt -join "`n"
       langmenu   = $menu -join "`n"

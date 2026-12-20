@@ -34,7 +34,7 @@
   <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/BricolageGrotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css?v=0f4cdd5f">
+  <link rel="stylesheet" href="/assets/site.css?v=223c327a">
   <link rel="stylesheet" href="/assets/stage-hourwell.css?v=016454cb">
   <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('hw-pending');</script>
   <script src="/assets/stage-hourwell.js?v=a70edece" defer></script>
@@ -144,12 +144,11 @@
           </div>
         </div>
         <ul class="shots" tabindex="0" role="region" aria-label="Hourwell のスクリーンショット（横にスクロールできます）">
-          <li><img src="/apps/hourwell/shots/en/01.jpg" alt="2つのタイマーが並んで動いているホーム画面" width="540" height="960"></li>
-          <li><img src="/apps/hourwell/shots/en/02.jpg" alt="統計：記録した時間の週間棒グラフ" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/03.jpg" alt="連続記録カウンターと12週間のヒートマップがあるサマリー" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/04.jpg" alt="森、海辺、空のテーマ" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/05.jpg" alt="1日の目標、上限、ポモドーロの長さを設定したアクティビティ" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/06.jpg" alt="データとプライバシーの設定：広告なし、トラッキングなし" width="540" height="960" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/home.jpg" alt="2つのタイマーが並んで動いているホーム画面" width="540" height="1174"></li>
+          <li><img src="/apps/hourwell/shots/en/lock-screen.jpg" alt="動作中の2つのタイマーと停止ボタンが表示されたロック画面" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/timeline.jpg" alt="統計：1日の記録を時間の目盛りに並べたタイムライン" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/stats.jpg" alt="統計：記録した時間の週間棒グラフ" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/themes.jpg" alt="9つのテーマとペットを選べるテーマ画面" width="540" height="1174" loading="lazy"></li>
         </ul>
       </div>
     </section>
@@ -164,11 +163,11 @@
         </div>
         <ul class="facts facts-3">
           <li><b>複数のタイマーを同時に</b>勉強、仕事、運動、読書。それぞれに専用の色と絵文字があり、画面をロックしても動き続けます。</li>
-          <li><b>呼吸する画面</b>砂漠のオアシスから泡立つ実験室まで、生きているように動く5つのテーマ。タイマーが動いている間は、小さなペットがお昼寝しています。</li>
+          <li><b>呼吸する画面</b>砂漠のオアシスから泡立つ実験室まで、生きているように動く9つのテーマ。タイマーが動いている間は、小さなペットがお昼寝しています。</li>
           <li><b>目標と集中</b>アクティビティごとに1日の目標や上限を設定。ポモドーロの長さを決めておけば、時間になるとチャイムでお知らせします。</li>
-          <li><b>わかりやすい統計</b>日・週・月の表示、棒グラフと円グラフ、連続記録カウンター、そして直近12週間のヒートマップ。</li>
-          <li><b>データはあなたのもの</b>広告なし、トラッキングなし、アカウント不要。記録はスマホの中に保存され、CSV への書き出しや、お好きなクラウドフォルダ経由での同期もできます。</li>
-          <li><b>必要なときに、すぐそこに</b>ホーム画面ウィジェット、クイック設定タイル、毎日のリマインダー、ライト／ダークテーマ、そして24言語に対応。</li>
+          <li><b>わかりやすい統計</b>日・週・月の表示、棒グラフと円グラフ、1時間ごとの1日のタイムライン、連続記録カウンター、そして直近12週間のヒートマップ。</li>
+          <li><b>データはあなたのもの</b>広告なし、トラッキングなし、アカウント不要。記録はスマホの中に保存され、CSV への書き出しや、スマホ本体・自分の iCloud Drive へのバックアップができます。</li>
+          <li><b>必要なときに、すぐそこに</b>iPhone では、ロック画面と Dynamic Island のライブアクティビティ、ウィジェット、コントロールセンターのボタン、Siri に対応。毎日のリマインダー、ライト／ダークテーマ、24言語もそろっています。</li>
         </ul>
       </div>
     </section>
@@ -178,7 +177,7 @@
         <div class="section-head">
           <div>
             <div class="label">無料版と Pro</div>
-            <h2 id="plans-h">無料でもしっかり使える。もっと欲しいなら Pro。</h2>
+            <h2 id="plans-h">無料で始められる。もっと欲しいなら Pro。</h2>
           </div>
         </div>
         <div class="plans">
@@ -186,19 +185,20 @@
             <h3>無料</h3>
             <ul class="checks">
               <li>広告は一切なし</li>
-              <li>アクティビティ5つまで、すべての機能を利用可能</li>
-              <li>バックアップからの復元はいつでも無料</li>
+              <li>アクティビティ5つまで、同時に計測</li>
+              <li>砂時計テーマ、2色、ラクダ</li>
+              <li>CSV への書き出しとバックアップからの復元は、いつでも</li>
             </ul>
           </div>
           <div class="plan plan-pro">
             <h3>Pro</h3>
             <ul class="checks">
               <li>アクティビティ数が無制限</li>
-              <li>すべてのテーマとペット</li>
-              <li>週間・月間の目標、インサイト、ヒートマップ</li>
-              <li>バックアップとクラウド同期</li>
+              <li>9つのテーマ、すべてのペットとカラー</li>
+              <li>統計、目標、ポモドーロ、インサイト、ヒートマップ</li>
+              <li>バックアップ（自動バックアップも）</li>
             </ul>
-            <p class="plan-note">月額、年額、または買い切りの永久ライセンスから選べます。年額プランは7日間の無料トライアル付きです。</p>
+            <p class="plan-note">月額、年額、または買い切りの永久ライセンスから選べます。年額プランは14日間の無料トライアル付きです。</p>
           </div>
         </div>
       </div>

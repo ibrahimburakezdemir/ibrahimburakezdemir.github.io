@@ -34,7 +34,7 @@
   <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/BricolageGrotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css?v=0f4cdd5f">
+  <link rel="stylesheet" href="/assets/site.css?v=223c327a">
   <link rel="stylesheet" href="/assets/stage-hourwell.css?v=016454cb">
   <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('hw-pending');</script>
   <script src="/assets/stage-hourwell.js?v=a70edece" defer></script>
@@ -144,12 +144,11 @@
           </div>
         </div>
         <ul class="shots" tabindex="0" role="region" aria-label="Hourwell 截图，可左右滑动">
-          <li><img src="/apps/hourwell/shots/en/01.jpg" alt="主屏幕上两个计时器并排运行" width="540" height="960"></li>
-          <li><img src="/apps/hourwell/shots/en/02.jpg" alt="统计：已记录时间的每周柱状图" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/03.jpg" alt="汇总页，带连续天数计数和 12 周热力图" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/04.jpg" alt="森林、海边和天空主题" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/05.jpg" alt="一项设有每日目标、上限和番茄钟时长的活动" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/06.jpg" alt="数据与隐私设置：无广告，无追踪" width="540" height="960" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/home.jpg" alt="主屏幕上两个计时器并排运行" width="540" height="1174"></li>
+          <li><img src="/apps/hourwell/shots/en/lock-screen.jpg" alt="锁定屏幕上两个正在运行的计时器和停止按钮" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/timeline.jpg" alt="统计：按小时刻度排列记录的当日时间线" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/stats.jpg" alt="统计：已记录时间的每周柱状图" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/themes.jpg" alt="主题界面：九款主题和宠物选择" width="540" height="1174" loading="lazy"></li>
         </ul>
       </div>
     </section>
@@ -164,11 +163,11 @@
         </div>
         <ul class="facts facts-3">
           <li><b>多个计时器同时运行</b>学习、工作、运动、阅读：每项都有自己的颜色和表情符号，锁屏后也会继续计时。</li>
-          <li><b>会呼吸的屏幕</b>五款灵动主题，从沙漠绿洲到咕嘟冒泡的实验室；计时的时候，还有一只小宠物在旁边打盹。</li>
+          <li><b>会呼吸的屏幕</b>九款灵动主题，从沙漠绿洲到咕嘟冒泡的实验室；计时的时候，还有一只小宠物在旁边打盹。</li>
           <li><b>目标与专注</b>为每项活动设置每日目标或上限，再设一个番茄钟时长，时间一到就响铃提醒。</li>
-          <li><b>清晰的统计</b>日、周、月视图，柱状图和饼图，连续天数计数，以及最近 12 周的热力图。</li>
-          <li><b>你的数据只属于你</b>无广告，无追踪，无需账号。记录保存在你的手机上；可导出为 CSV，或通过你自选的云端文件夹同步。</li>
-          <li><b>随手可用</b>桌面小组件、快捷设置磁贴、每日提醒、浅色和深色主题，还支持 24 种语言。</li>
+          <li><b>清晰的统计</b>日、周、月视图，柱状图和饼图，逐小时的当日时间线，连续天数计数，以及最近 12 周的热力图。</li>
+          <li><b>你的数据只属于你</b>无广告，无追踪，无需账号。记录保存在你的手机上；可导出为 CSV，也可备份到手机或你自己的 iCloud 云盘。</li>
+          <li><b>随手可用</b>在 iPhone 上：锁定屏幕和灵动岛的实时活动、小组件、控制中心按钮和 Siri。此外还有每日提醒、浅色和深色主题，支持 24 种语言。</li>
         </ul>
       </div>
     </section>
@@ -178,7 +177,7 @@
         <div class="section-head">
           <div>
             <div class="label">免费版与 Pro</div>
-            <h2 id="plans-h">免费就是真免费。想要更多，就选 Pro。</h2>
+            <h2 id="plans-h">免费开始。想要更多，就选 Pro。</h2>
           </div>
         </div>
         <div class="plans">
@@ -186,19 +185,20 @@
             <h3>免费版</h3>
             <ul class="checks">
               <li>永远没有广告</li>
-              <li>最多 5 项活动，全部功能可用</li>
-              <li>从备份恢复始终免费</li>
+              <li>最多 5 项活动同时计时</li>
+              <li>沙漏主题、两种颜色和骆驼</li>
+              <li>CSV 导出和备份恢复，始终可用</li>
             </ul>
           </div>
           <div class="plan plan-pro">
             <h3>Pro</h3>
             <ul class="checks">
               <li>活动数量不限</li>
-              <li>全部主题和宠物</li>
-              <li>每周和每月目标、数据洞察和热力图</li>
-              <li>备份和云同步</li>
+              <li>全部九款主题、所有宠物和颜色</li>
+              <li>统计、目标、番茄钟、数据洞察和热力图</li>
+              <li>备份，包括自动备份</li>
             </ul>
-            <p class="plan-note">可按月或按年订阅，也可一次性买断终身使用。年度方案含 7 天免费试用。</p>
+            <p class="plan-note">可按月或按年订阅，也可一次性买断终身使用。年度方案含 14 天免费试用。</p>
           </div>
         </div>
       </div>

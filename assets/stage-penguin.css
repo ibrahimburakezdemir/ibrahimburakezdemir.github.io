@@ -51,7 +51,8 @@ body.stage-penguin {
 }
 .lp-new:hover { border-color: var(--lp-ice); }
 .lp-new.is-next { background: var(--lp-gold); border-color: var(--lp-gold); color: var(--lp-deep); }
-.lp-board { position: relative; direction: ltr; width: 100%; aspect-ratio: 5.128 / 4.72; container-type: inline-size; }
+/* isolation: karoların z-index'i tahtanın içinde kalır, dil menüsünün üstüne çıkmaz */
+.lp-board { position: relative; isolation: isolate; direction: ltr; width: 100%; aspect-ratio: 5.128 / 4.72; container-type: inline-size; }
 .lp-board noscript img { width: 100%; height: auto; border-radius: 16px; }
 .lp-tile {
   position: absolute; padding: 0; border: 0; background: none; color: inherit; cursor: default;

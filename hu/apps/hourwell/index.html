@@ -34,7 +34,7 @@
   <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/BricolageGrotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css?v=0f4cdd5f">
+  <link rel="stylesheet" href="/assets/site.css?v=223c327a">
   <link rel="stylesheet" href="/assets/stage-hourwell.css?v=016454cb">
   <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('hw-pending');</script>
   <script src="/assets/stage-hourwell.js?v=a70edece" defer></script>
@@ -144,12 +144,11 @@
           </div>
         </div>
         <ul class="shots" tabindex="0" role="region" aria-label="Hourwell képernyőképek, görgess oldalra">
-          <li><img src="/apps/hourwell/shots/en/01.jpg" alt="Kezdőképernyő két, egymás mellett futó időzítővel" width="540" height="960"></li>
-          <li><img src="/apps/hourwell/shots/en/02.jpg" alt="Statisztika: a mért idő heti oszlopdiagramja" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/03.jpg" alt="Összesítők sorozatszámlálóval és 12 hetes hőtérképpel" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/04.jpg" alt="Erdei, tengerparti és égi témák" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/05.jpg" alt="Tevékenység napi céllal, korláttal és Pomodoro-hosszal" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/06.jpg" alt="Adat- és adatvédelmi beállítások: nincs reklám, nincs nyomkövetés" width="540" height="960" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/home.jpg" alt="Kezdőképernyő két, egymás mellett futó időzítővel" width="540" height="1174"></li>
+          <li><img src="/apps/hourwell/shots/en/lock-screen.jpg" alt="Zárolási képernyő két futó időzítővel és a leállító gombjaikkal" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/timeline.jpg" alt="Statisztika: napi idővonal a bejegyzésekkel egy órabeosztáson" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/stats.jpg" alt="Statisztika: a mért idő heti oszlopdiagramja" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/themes.jpg" alt="Témaképernyő kilenc témával és a kedvenc kiválasztásával" width="540" height="1174" loading="lazy"></li>
         </ul>
       </div>
     </section>
@@ -164,11 +163,11 @@
         </div>
         <ul class="facts facts-3">
           <li><b>Több időzítő egyszerre</b>Tanulás, munka, edzés, olvasás: mindegyiknek saját színe és emojija van, és lezárt képernyőnél is fut tovább.</li>
-          <li><b>Egy képernyő, ami lélegzik</b>Öt élő téma a sivatagi oázistól a bugyogó laborig, és egy kis kedvenc, amely szundikál, amíg az időzítő fut.</li>
+          <li><b>Egy képernyő, ami lélegzik</b>Kilenc élő téma a sivatagi oázistól a bugyogó laborig, és egy kis kedvenc, amely szundikál, amíg az időzítő fut.</li>
           <li><b>Célok és fókusz</b>Állíts be tevékenységenként napi célt vagy korlátot, és egy Pomodoro-hosszt, amely csilingel, ha lejárt az idő.</li>
-          <li><b>Átlátható statisztikák</b>Napi, heti és havi nézet, oszlop- és kördiagramok, sorozatszámláló és az elmúlt 12 hét hőtérképe.</li>
-          <li><b>Az adataid a tieid maradnak</b>Nincs reklám, nincs nyomkövetés, nincs fiók. A bejegyzések a telefonodon maradnak; exportáld őket CSV-be, vagy szinkronizálj egy általad választott felhőmappán keresztül.</li>
-          <li><b>Mindig kéznél</b>Kezdőképernyő-widget, gyorsbeállítás-csempe, napi emlékeztető, világos és sötét téma, valamint 24 nyelv.</li>
+          <li><b>Átlátható statisztikák</b>Napi, heti és havi nézet, oszlop- és kördiagramok, óráról órára haladó napi idővonal, sorozatszámláló és az elmúlt 12 hét hőtérképe.</li>
+          <li><b>Az adataid a tieid maradnak</b>Nincs reklám, nincs nyomkövetés, nincs fiók. A bejegyzések a telefonodon maradnak; exportáld őket CSV-be, vagy ments róluk másolatot a telefonra vagy a saját iCloud Drive-odra.</li>
+          <li><b>Mindig kéznél</b>iPhone-on: élő tevékenység a zárolási képernyőn és a Dynamic Islanden, widgetek, gomb a Vezérlőközpontban és Siri. Emellett napi emlékeztető, világos és sötét téma, valamint 24 nyelv.</li>
         </ul>
       </div>
     </section>
@@ -178,7 +177,7 @@
         <div class="section-head">
           <div>
             <div class="label">Ingyenes és Pro</div>
-            <h2 id="plans-h">Tényleg ingyenes. Pro, ha többet szeretnél.</h2>
+            <h2 id="plans-h">Kezdd ingyen. Pro, ha többet szeretnél.</h2>
           </div>
         </div>
         <div class="plans">
@@ -186,19 +185,20 @@
             <h3>Ingyenes</h3>
             <ul class="checks">
               <li>Soha semmi reklám</li>
-              <li>Minden funkció legfeljebb 5 tevékenységhez</li>
-              <li>A visszaállítás biztonsági mentésből mindig ingyenes</li>
+              <li>Legfeljebb 5, egymás mellett futó tevékenység</li>
+              <li>A Homokóra téma, két szín és a teve</li>
+              <li>CSV-exportálás és visszaállítás biztonsági mentésből, mindig</li>
             </ul>
           </div>
           <div class="plan plan-pro">
             <h3>Pro</h3>
             <ul class="checks">
               <li>Korlátlan számú tevékenység</li>
-              <li>Minden téma és kedvenc</li>
-              <li>Heti és havi célok, elemzések és a hőtérkép</li>
-              <li>Biztonsági mentés és felhőszinkron</li>
+              <li>Mind a kilenc téma, minden kedvenc és minden szín</li>
+              <li>Statisztika, célok, Pomodoro, elemzések és a hőtérkép</li>
+              <li>Biztonsági mentés, automatikusan is</li>
             </ul>
-            <p class="plan-note">Havi vagy éves előfizetés, vagy egyszeri, örökös vásárlás. Az éves csomag 7 napos ingyenes próbaidőszakkal indul.</p>
+            <p class="plan-note">Havi vagy éves előfizetés, vagy egyszeri, örökös vásárlás. Az éves csomag 14 napos ingyenes próbaidőszakkal indul.</p>
           </div>
         </div>
       </div>

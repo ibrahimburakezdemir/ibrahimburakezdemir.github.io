@@ -34,7 +34,7 @@
   <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/BricolageGrotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css?v=0f4cdd5f">
+  <link rel="stylesheet" href="/assets/site.css?v=223c327a">
   <link rel="stylesheet" href="/assets/stage-hourwell.css?v=016454cb">
   <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('hw-pending');</script>
   <script src="/assets/stage-hourwell.js?v=a70edece" defer></script>
@@ -144,12 +144,11 @@
           </div>
         </div>
         <ul class="shots" tabindex="0" role="region" aria-label="Skärmbilder från Hourwell, scrolla i sidled">
-          <li><img src="/apps/hourwell/shots/en/01.jpg" alt="Hemskärm med två timrar som går sida vid sida" width="540" height="960"></li>
-          <li><img src="/apps/hourwell/shots/en/02.jpg" alt="Statistik: ett stapeldiagram per vecka över loggad tid" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/03.jpg" alt="Sammanfattningar med en räknare för dagar i rad och en värmekarta över 12 veckor" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/04.jpg" alt="Teman med skog, hav och himmel" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/05.jpg" alt="En aktivitet med ett dagsmål, en gräns och en Pomodoro-längd" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/06.jpg" alt="Inställningar för data och integritet: inga annonser, ingen spårning" width="540" height="960" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/home.jpg" alt="Hemskärm med två timrar som går sida vid sida" width="540" height="1174"></li>
+          <li><img src="/apps/hourwell/shots/en/lock-screen.jpg" alt="Låsskärm med två timrar som går och deras stoppknappar" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/timeline.jpg" alt="Statistik: dagens tidslinje med posterna längs en timskala" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/stats.jpg" alt="Statistik: ett stapeldiagram per vecka över loggad tid" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/themes.jpg" alt="Temaskärm med nio teman och val av husdjur" width="540" height="1174" loading="lazy"></li>
         </ul>
       </div>
     </section>
@@ -164,11 +163,11 @@
         </div>
         <ul class="facts facts-3">
           <li><b>Många timrar samtidigt</b>Plugg, jobb, träning, läsning: var och en får sin egen färg och emoji och fortsätter gå medan skärmen är låst.</li>
-          <li><b>En skärm som andas</b>Fem levande teman, från en ökenoas till ett bubblande labb, och ett litet husdjur som tar en tupplur medan timern går.</li>
+          <li><b>En skärm som andas</b>Nio levande teman, från en ökenoas till ett bubblande labb, och ett litet husdjur som tar en tupplur medan timern går.</li>
           <li><b>Mål och fokus</b>Sätt ett dagsmål eller en gräns per aktivitet, och en Pomodoro-längd som plingar när tiden är ute.</li>
-          <li><b>Tydlig statistik</b>Vyer för dag, vecka och månad, stapel- och cirkeldiagram, en räknare för dagar i rad och en värmekarta över de senaste 12 veckorna.</li>
-          <li><b>Din data förblir din</b>Inga annonser, ingen spårning, inget konto. Allt du loggar stannar i telefonen; exportera till CSV eller synka via en molnmapp du själv väljer.</li>
-          <li><b>Precis där du behöver den</b>En widget på hemskärmen, en ruta i snabbinställningarna, en daglig påminnelse, ljust och mörkt tema och 24 språk.</li>
+          <li><b>Tydlig statistik</b>Vyer för dag, vecka och månad, stapel- och cirkeldiagram, en tidslinje timme för timme, en räknare för dagar i rad och en värmekarta över de senaste 12 veckorna.</li>
+          <li><b>Din data förblir din</b>Inga annonser, ingen spårning, inget konto. Allt du loggar stannar i telefonen; exportera till CSV eller säkerhetskopiera till telefonen eller din egen iCloud Drive.</li>
+          <li><b>Precis där du behöver den</b>På iPhone: Liveaktivitet på låsskärmen och i Dynamic Island, widgetar, en knapp i Kontrollcenter och Siri. Dessutom en daglig påminnelse, ljust och mörkt tema och 24 språk.</li>
         </ul>
       </div>
     </section>
@@ -178,7 +177,7 @@
         <div class="section-head">
           <div>
             <div class="label">Gratis och Pro</div>
-            <h2 id="plans-h">Gratis på riktigt. Pro om du vill ha mer.</h2>
+            <h2 id="plans-h">Gratis att börja. Pro om du vill ha mer.</h2>
           </div>
         </div>
         <div class="plans">
@@ -186,19 +185,20 @@
             <h3>Gratis</h3>
             <ul class="checks">
               <li>Aldrig några annonser</li>
-              <li>Allt för upp till 5 aktiviteter</li>
-              <li>Återställning från säkerhetskopia är alltid gratis</li>
+              <li>Upp till 5 aktiviteter som går sida vid sida</li>
+              <li>Temat Timglas, två färger och kamelen</li>
+              <li>CSV-export och återställning från säkerhetskopia, alltid</li>
             </ul>
           </div>
           <div class="plan plan-pro">
             <h3>Pro</h3>
             <ul class="checks">
               <li>Obegränsat antal aktiviteter</li>
-              <li>Alla teman och husdjur</li>
-              <li>Vecko- och månadsmål, insikter och värmekartan</li>
-              <li>Säkerhetskopior och molnsynk</li>
+              <li>Alla nio teman, alla husdjur och alla färger</li>
+              <li>Statistik, mål, Pomodoro, insikter och värmekartan</li>
+              <li>Säkerhetskopior, även automatiska</li>
             </ul>
-            <p class="plan-note">Per månad, per år eller ett engångsköp för alltid. Årsplanen börjar med 7 dagars gratis provperiod.</p>
+            <p class="plan-note">Per månad, per år eller ett engångsköp för alltid. Årsplanen börjar med 14 dagars gratis provperiod.</p>
           </div>
         </div>
       </div>

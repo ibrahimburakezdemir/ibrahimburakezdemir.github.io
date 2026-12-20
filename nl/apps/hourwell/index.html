@@ -34,7 +34,7 @@
   <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/BricolageGrotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css?v=0f4cdd5f">
+  <link rel="stylesheet" href="/assets/site.css?v=223c327a">
   <link rel="stylesheet" href="/assets/stage-hourwell.css?v=016454cb">
   <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('hw-pending');</script>
   <script src="/assets/stage-hourwell.js?v=a70edece" defer></script>
@@ -144,12 +144,11 @@
           </div>
         </div>
         <ul class="shots" tabindex="0" role="region" aria-label="Screenshots van Hourwell, scroll opzij">
-          <li><img src="/apps/hourwell/shots/en/01.jpg" alt="Startscherm met twee timers die naast elkaar lopen" width="540" height="960"></li>
-          <li><img src="/apps/hourwell/shots/en/02.jpg" alt="Statistieken: een staafdiagram per week van de bijgehouden tijd" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/03.jpg" alt="Overzichten met een reeksteller en een heatmap van 12 weken" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/04.jpg" alt="Thema’s met bos, zee en lucht" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/05.jpg" alt="Een activiteit met een dagdoel, een limiet en een Pomodoro-duur" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/06.jpg" alt="Instellingen voor gegevens en privacy: geen advertenties, geen tracking" width="540" height="960" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/home.jpg" alt="Startscherm met twee timers die naast elkaar lopen" width="540" height="1174"></li>
+          <li><img src="/apps/hourwell/shots/en/lock-screen.jpg" alt="Toegangsscherm met twee lopende timers en hun stopknoppen" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/timeline.jpg" alt="Statistieken: een dagtijdlijn met de registraties langs een urenbalk" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/stats.jpg" alt="Statistieken: een staafdiagram per week van de bijgehouden tijd" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/themes.jpg" alt="Themascherm met negen thema’s en de keuze van een huisdier" width="540" height="1174" loading="lazy"></li>
         </ul>
       </div>
     </section>
@@ -164,11 +163,11 @@
         </div>
         <ul class="facts facts-3">
           <li><b>Veel timers tegelijk</b>Studeren, werken, sporten, lezen: elke activiteit heeft een eigen kleur en emoji en loopt gewoon door als je scherm vergrendeld is.</li>
-          <li><b>Een scherm dat ademt</b>Vijf levende thema’s, van een woestijnoase tot een borrelend lab, en een klein huisdiertje dat een dutje doet terwijl je timer loopt.</li>
+          <li><b>Een scherm dat ademt</b>Negen levende thema’s, van een woestijnoase tot een borrelend lab, en een klein huisdiertje dat een dutje doet terwijl je timer loopt.</li>
           <li><b>Doelen en focus</b>Stel per activiteit een dagdoel of limiet in, en een Pomodoro-duur met een belletje als de tijd om is.</li>
-          <li><b>Heldere statistieken</b>Dag-, week- en maandoverzichten, staaf- en taartdiagrammen, een reeksteller en een heatmap van de afgelopen 12 weken.</li>
-          <li><b>Jouw gegevens blijven van jou</b>Geen advertenties, geen tracking, geen account. Je gegevens blijven op je telefoon; exporteer naar CSV of synchroniseer via een cloudmap naar keuze.</li>
-          <li><b>Precies waar je het nodig hebt</b>Een widget voor je startscherm, een tegel in de snelle instellingen, een dagelijkse herinnering, lichte en donkere thema’s en 24 talen.</li>
+          <li><b>Heldere statistieken</b>Dag-, week- en maandoverzichten, staaf- en taartdiagrammen, een dagtijdlijn per uur, een reeksteller en een heatmap van de afgelopen 12 weken.</li>
+          <li><b>Jouw gegevens blijven van jou</b>Geen advertenties, geen tracking, geen account. Je gegevens blijven op je telefoon; exporteer naar CSV of maak een back-up op je telefoon of in je eigen iCloud Drive.</li>
+          <li><b>Precies waar je het nodig hebt</b>Op iPhone: een live-activiteit op het toegangsscherm en in het Dynamic Island, widgets, een knop in het bedieningspaneel en Siri. Plus een dagelijkse herinnering, lichte en donkere thema’s en 24 talen.</li>
         </ul>
       </div>
     </section>
@@ -178,7 +177,7 @@
         <div class="section-head">
           <div>
             <div class="label">Gratis en Pro</div>
-            <h2 id="plans-h">Echt gratis. Pro als je meer wilt.</h2>
+            <h2 id="plans-h">Gratis beginnen. Pro als je meer wilt.</h2>
           </div>
         </div>
         <div class="plans">
@@ -186,19 +185,20 @@
             <h3>Gratis</h3>
             <ul class="checks">
               <li>Nooit advertenties</li>
-              <li>Alles voor maximaal 5 activiteiten</li>
-              <li>Herstellen vanuit een back-up is altijd gratis</li>
+              <li>Tot 5 activiteiten die naast elkaar lopen</li>
+              <li>Het thema Zandloper, twee kleuren en de kameel</li>
+              <li>CSV-export en herstellen vanuit een back-up, altijd</li>
             </ul>
           </div>
           <div class="plan plan-pro">
             <h3>Pro</h3>
             <ul class="checks">
               <li>Onbeperkt activiteiten</li>
-              <li>Alle thema’s en huisdieren</li>
-              <li>Week- en maanddoelen, inzichten en de heatmap</li>
-              <li>Back-ups en cloudsynchronisatie</li>
+              <li>Alle negen thema’s, alle huisdieren en alle kleuren</li>
+              <li>Statistieken, doelen, Pomodoro, inzichten en de heatmap</li>
+              <li>Back-ups, ook automatisch</li>
             </ul>
-            <p class="plan-note">Per maand, per jaar of eenmalig voor altijd. Het jaarabonnement begint met 7 dagen gratis proberen.</p>
+            <p class="plan-note">Per maand, per jaar of eenmalig voor altijd. Het jaarabonnement begint met 14 dagen gratis proberen.</p>
           </div>
         </div>
       </div>

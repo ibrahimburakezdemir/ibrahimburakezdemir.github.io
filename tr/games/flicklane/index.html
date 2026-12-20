@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Flicklane · The Happy Smash Iron</title>
-  <meta name="description" content="Flicklane: iki araba, tek akıl. Android ve iPhone için hızlı, tek dokunuşlu bir refleks arcade oyunu.">
+  <meta name="description" content="Flicklane: iki araba, tek akıl. iPhone için hızlı, tek dokunuşlu bir refleks arcade oyunu.">
   <meta name="theme-color" content="#F3F3F0">
   <meta property="og:title" content="Flicklane · The Happy Smash Iron">
-  <meta property="og:description" content="Flicklane: iki araba, tek akıl. Android ve iPhone için hızlı, tek dokunuşlu bir refleks arcade oyunu.">
+  <meta property="og:description" content="Flicklane: iki araba, tek akıl. iPhone için hızlı, tek dokunuşlu bir refleks arcade oyunu.">
   <meta property="og:image" content="https://thehappysmashiron.com/games/flicklane/og.jpg">
   <link rel="canonical" href="https://thehappysmashiron.com/tr/games/flicklane/">
   <link rel="alternate" hreflang="en" href="https://thehappysmashiron.com/games/flicklane/">
@@ -34,8 +34,8 @@
   <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/BricolageGrotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css?v=0f4cdd5f">
-  <link rel="stylesheet" href="/assets/stage-flicklane.css?v=dcb71d98">
+  <link rel="stylesheet" href="/assets/site.css?v=223c327a">
+  <link rel="stylesheet" href="/assets/stage-flicklane.css?v=fa7b53e8">
   <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('fl-pending');</script>
   <script src="/assets/stage-flicklane.js?v=1e35338a" defer></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5ed62dc142234a77a6056293c34a8912"}'></script><!-- End Cloudflare Web Analytics -->
@@ -88,7 +88,7 @@
             <img src="/games/flicklane/icon-192.png" alt="Flicklane uygulama simgesi" width="88" height="88">
             <div>
               <h1>Flicklane</h1>
-              <p class="muted" style="font-weight: 600">Refleks / Arcade · Android · iOS</p>
+              <p class="muted" style="font-weight: 600">Refleks / Arcade · iPhone</p>
             </div>
           </div>
           <p class="lead">İki araba, tek akıl. Her arabanın şeridini değiştirmek için ekranın sol ya da sağ yarısına dokun. Her ışığı yakala, her kırmızı kıymıktan kaç ve hız arttıkça iki arabayı da hayatta tut.</p>
@@ -112,13 +112,41 @@
             <h2 id="shots-h">Oyundan kareler</h2>
           </div>
         </div>
-        <ul class="fl-shots">
-          <li><figure><img src="/games/flicklane/shots/01-menu.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>Menü</figcaption></figure></li>
-          <li><figure><img src="/games/flicklane/shots/02-gameplay.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>Oyun sırasında</figcaption></figure></li>
-          <li><figure><img src="/games/flicklane/shots/03-game-over.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>Tur sonu</figcaption></figure></li>
-          <li><figure><img src="/games/flicklane/shots/04-how-to-play.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>Nasıl oynanır</figcaption></figure></li>
-          <li><figure><img src="/games/flicklane/shots/05-customize.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>Araba renkleri</figcaption></figure></li>
+        <ul class="fl-shots" tabindex="0" role="region" aria-label="Ekran görüntüleri">
+          <li><figure><img src="/games/flicklane/shots/menu.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>Menü</figcaption></figure></li>
+          <li><figure><img src="/games/flicklane/shots/power-ups.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>Bonuslar</figcaption></figure></li>
+          <li><figure><img src="/games/flicklane/shots/zones.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>Yeni bölgeler</figcaption></figure></li>
+          <li><figure><img src="/games/flicklane/shots/twists.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>Sürprizler</figcaption></figure></li>
+          <li><figure><img src="/games/flicklane/shots/car-bodies.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>Araba gövdeleri</figcaption></figure></li>
+          <li><figure><img src="/games/flicklane/shots/game-over.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>Tur sonu</figcaption></figure></li>
         </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="road-h" style="padding-top: 0">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="label">Yolda neler var</div>
+            <h2 id="road-h">Dört bonus, üç sürpriz.</h2>
+          </div>
+        </div>
+        <div class="fl-road">
+          <h3>Bonuslar</h3>
+          <ul class="fl-fx">
+            <li class="slow"><img src="/games/flicklane/fx/slow.png" alt="" width="64" height="64" loading="lazy"><div><b lang="en">Slow</b>Bütün yol birkaç saniyeliğine yavaşlar.</div></li>
+            <li class="shield"><img src="/games/flicklane/fx/shield.png" alt="" width="64" height="64" loading="lazy"><div><b lang="en">Shield</b>Kırmızı kıymıklar arabana çarpınca kırılır, kaçan ışık can götürmez.</div></li>
+            <li class="double"><img src="/games/flicklane/fx/double.png" alt="" width="64" height="64" loading="lazy"><div><b lang="en">Double</b>Kazandığın her puan ikiye katlanır.</div></li>
+            <li class="magnet"><img src="/games/flicklane/fx/magnet.png" alt="" width="64" height="64" loading="lazy"><div><b lang="en">Magnet</b>Yolun o tarafındaki ışıkları arabaya çeker.</div></li>
+          </ul>
+          <h3>Sürprizler</h3>
+          <ul class="fl-fx">
+            <li class="flip"><img src="/games/flicklane/fx/flip.png" alt="" width="64" height="64" loading="lazy"><div><b lang="en">Flip</b>Işıklar kıymığa, kıymıklar ışığa döner.</div></li>
+            <li class="rush"><img src="/games/flicklane/fx/rush.png" alt="" width="64" height="64" loading="lazy"><div><b lang="en">Rush</b>Yol hızlanır.</div></li>
+            <li class="fog"><img src="/games/flicklane/fx/fog.png" alt="" width="64" height="64" loading="lazy"><div><b lang="en">Fog</b>Yolun üst kısmı kararır.</div></li>
+          </ul>
+          <p class="fl-road-note">Sürprizler ikinci dakikadan sonra gelir ve çarpan bonusu getirir.</p>
+        </div>
       </div>
     </section>
 
@@ -130,9 +158,11 @@
             <h2 id="facts-h">Öğrenmesi kolay, bırakması zor.</h2>
           </div>
         </div>
-        <ul class="facts">
+        <ul class="facts facts-3">
           <li><b>Tek dokunuşla kontrol</b>Saniyeler içinde aç ve oyna.</li>
           <li><b>Zincir kur</b>Son anda kaçışlar ve eş zamanlı yakalayışlar puanını katlar.</li>
+          <li><b>Üç can</b>Bir hata bütün turu değil, tek bir canı götürür. İlk iki dakika da rahat geçer.</li>
+          <li><b>Arabaların, sesin</b>Her araba için 12 renk, beş gövde ve dört iz; yanında üç özgün lofi parça.</li>
           <li><b>Çevrimdışı oynanır</b>Oynamak için ne hesap ne de internet gerekir.</li>
           <li><b>Adil gelir modeli</b>İsteğe bağlı, tek seferlik reklam kaldırma; bir turu video izleyerek ya da oynayarak kazandığın ışıklarla sürdür.</li>
         </ul>
@@ -144,6 +174,23 @@
       <div class="wrap fl-band-body">
         <p class="fl-band-text">İki araba, tek akıl. Tek dokunuşlu bir refleks arcade oyunu.</p>
         <a class="btn btn-store" href="https://apps.apple.com/app/flicklane/id6828988521"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.15 6.9c-.95 0-2.42-1.08-3.96-1.04-2.04.03-3.91 1.18-4.96 3.01-2.12 3.68-.55 9.1 1.52 12.09 1.01 1.45 2.2 3.09 3.79 3.04 1.52-.07 2.09-.99 3.93-.99 1.83 0 2.35.99 3.96.95 1.64-.03 2.68-1.48 3.68-2.95 1.16-1.69 1.64-3.33 1.66-3.42-.04-.01-3.18-1.22-3.22-4.86-.03-3.04 2.48-4.49 2.6-4.56-1.43-2.09-3.62-2.32-4.39-2.38-2-.16-3.68 1.09-4.61 1.09zM15.53 3.83c.84-1.01 1.4-2.43 1.25-3.83-1.21.05-2.66.8-3.53 1.82-.78.9-1.46 2.34-1.27 3.71 1.34.1 2.71-.69 3.55-1.7z"/></svg>App Store’dan indir</a>
+      </div>
+    </section>
+
+    <section class="section fl-next" aria-labelledby="next-h" style="padding-top: 0">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="label">Geliştiriliyor</div>
+            <h2 id="next-h">Üç yeni dünya yolda.</h2>
+          </div>
+        </div>
+        <p class="lead">Her dünyanın gündüz ve gece görünümü, kendi sesleri ve kendi müziği var. Görseller geliştirme sürümünden.</p>
+        <ul class="fl-worlds">
+          <li><figure><img src="/games/flicklane/worlds/paper.jpg" alt="" width="1000" height="782" loading="lazy"><figcaption>Kağıt</figcaption></figure></li>
+          <li><figure><img src="/games/flicklane/worlds/reef.jpg" alt="" width="1000" height="764" loading="lazy"><figcaption>Mercan Resifi</figcaption></figure></li>
+          <li><figure><img src="/games/flicklane/worlds/tile.jpg" alt="" width="1000" height="764" loading="lazy"><figcaption>Çini Bahçe</figcaption></figure></li>
+        </ul>
       </div>
     </section>
 

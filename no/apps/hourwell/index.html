@@ -34,7 +34,7 @@
   <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/BricolageGrotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css?v=0f4cdd5f">
+  <link rel="stylesheet" href="/assets/site.css?v=223c327a">
   <link rel="stylesheet" href="/assets/stage-hourwell.css?v=016454cb">
   <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('hw-pending');</script>
   <script src="/assets/stage-hourwell.js?v=a70edece" defer></script>
@@ -144,12 +144,11 @@
           </div>
         </div>
         <ul class="shots" tabindex="0" role="region" aria-label="Skjermbilder av Hourwell, bla sidelengs">
-          <li><img src="/apps/hourwell/shots/en/01.jpg" alt="Startskjerm med to tidtakere som går side om side" width="540" height="960"></li>
-          <li><img src="/apps/hourwell/shots/en/02.jpg" alt="Statistikk: et ukentlig stolpediagram over registrert tid" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/03.jpg" alt="Oppsummeringer med en teller for dager på rad og et varmekart over 12 uker" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/04.jpg" alt="Temaene skog, kyst og himmel" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/05.jpg" alt="En aktivitet med et dagsmål, en grense og en Pomodoro-lengde" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/06.jpg" alt="Innstillinger for data og personvern: ingen reklame, ingen sporing" width="540" height="960" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/home.jpg" alt="Startskjerm med to tidtakere som går side om side" width="540" height="1174"></li>
+          <li><img src="/apps/hourwell/shots/en/lock-screen.jpg" alt="Låseskjerm med to tidtakere som går, og stoppknappene deres" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/timeline.jpg" alt="Statistikk: dagens tidslinje med registreringene langs en timeskala" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/stats.jpg" alt="Statistikk: et ukentlig stolpediagram over registrert tid" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/themes.jpg" alt="Temaskjerm med ni temaer og valg av kjæledyr" width="540" height="1174" loading="lazy"></li>
         </ul>
       </div>
     </section>
@@ -164,11 +163,11 @@
         </div>
         <ul class="facts facts-3">
           <li><b>Mange tidtakere samtidig</b>Studier, jobb, trening, lesing: hver aktivitet får sin egen farge og emoji, og fortsetter å gå mens skjermen er låst.</li>
-          <li><b>En skjerm som puster</b>Fem levende temaer, fra en ørkenoase til et boblende laboratorium, og et lite kjæledyr som tar seg en lur mens tidtakeren går.</li>
+          <li><b>En skjerm som puster</b>Ni levende temaer, fra en ørkenoase til et boblende laboratorium, og et lite kjæledyr som tar seg en lur mens tidtakeren går.</li>
           <li><b>Mål og fokus</b>Sett et dagsmål eller en grense per aktivitet, og en Pomodoro-lengde som plinger når tiden er ute.</li>
-          <li><b>Tydelig statistikk</b>Visning per dag, uke og måned, stolpe- og kakediagrammer, en teller for dager på rad og et varmekart over de siste 12 ukene.</li>
-          <li><b>Dataene dine er dine</b>Ingen reklame, ingen sporing, ingen konto. Registreringene blir på telefonen; eksporter til CSV eller synkroniser via en skymappe du velger selv.</li>
-          <li><b>Akkurat der du trenger den</b>En widget på startskjermen, en hurtiginnstillingsbrikke, en daglig påminnelse, lyst og mørkt tema og 24 språk.</li>
+          <li><b>Tydelig statistikk</b>Visning per dag, uke og måned, stolpe- og kakediagrammer, en tidslinje time for time, en teller for dager på rad og et varmekart over de siste 12 ukene.</li>
+          <li><b>Dataene dine er dine</b>Ingen reklame, ingen sporing, ingen konto. Registreringene blir på telefonen; eksporter til CSV eller ta sikkerhetskopi til telefonen eller din egen iCloud Drive.</li>
+          <li><b>Akkurat der du trenger den</b>På iPhone: Live-aktivitet på låseskjermen og i Dynamic Island, widgeter, en knapp i Kontrollsenter og Siri. I tillegg en daglig påminnelse, lyst og mørkt tema og 24 språk.</li>
         </ul>
       </div>
     </section>
@@ -178,7 +177,7 @@
         <div class="section-head">
           <div>
             <div class="label">Gratis og Pro</div>
-            <h2 id="plans-h">Gratis på ordentlig. Pro hvis du vil ha mer.</h2>
+            <h2 id="plans-h">Gratis å starte. Pro hvis du vil ha mer.</h2>
           </div>
         </div>
         <div class="plans">
@@ -186,19 +185,20 @@
             <h3>Gratis</h3>
             <ul class="checks">
               <li>Aldri reklame</li>
-              <li>Alt for opptil 5 aktiviteter</li>
-              <li>Gjenoppretting fra sikkerhetskopi er alltid gratis</li>
+              <li>Opptil 5 aktiviteter som går side om side</li>
+              <li>Temaet Timeglass, to farger og kamelen</li>
+              <li>CSV-eksport og gjenoppretting fra sikkerhetskopi, alltid</li>
             </ul>
           </div>
           <div class="plan plan-pro">
             <h3>Pro</h3>
             <ul class="checks">
               <li>Ubegrenset antall aktiviteter</li>
-              <li>Alle temaer og kjæledyr</li>
-              <li>Ukes- og månedsmål, innsikt og varmekartet</li>
-              <li>Sikkerhetskopier og skysynkronisering</li>
+              <li>Alle ni temaer, alle kjæledyr og alle farger</li>
+              <li>Statistikk, mål, Pomodoro, innsikt og varmekartet</li>
+              <li>Sikkerhetskopier, også automatiske</li>
             </ul>
-            <p class="plan-note">Månedlig, årlig eller et engangskjøp for alltid. Årsabonnementet starter med 7 dagers gratis prøveperiode.</p>
+            <p class="plan-note">Månedlig, årlig eller et engangskjøp for alltid. Årsabonnementet starter med 14 dagers gratis prøveperiode.</p>
           </div>
         </div>
       </div>

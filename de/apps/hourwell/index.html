@@ -34,7 +34,7 @@
   <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/BricolageGrotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css?v=0f4cdd5f">
+  <link rel="stylesheet" href="/assets/site.css?v=223c327a">
   <link rel="stylesheet" href="/assets/stage-hourwell.css?v=016454cb">
   <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('hw-pending');</script>
   <script src="/assets/stage-hourwell.js?v=a70edece" defer></script>
@@ -144,12 +144,11 @@
           </div>
         </div>
         <ul class="shots" tabindex="0" role="region" aria-label="Hourwell-Screenshots, seitlich scrollen">
-          <li><img src="/apps/hourwell/shots/en/01.jpg" alt="Startbildschirm mit zwei Timern, die nebeneinander laufen" width="540" height="960"></li>
-          <li><img src="/apps/hourwell/shots/en/02.jpg" alt="Statistik: ein wöchentliches Balkendiagramm der erfassten Zeit" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/03.jpg" alt="Übersichten mit Serienzähler und einer Heatmap über 12 Wochen" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/04.jpg" alt="Die Themes Wald, Meer und Himmel" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/05.jpg" alt="Eine Aktivität mit Tagesziel, Limit und Pomodoro-Länge" width="540" height="960" loading="lazy"></li>
-          <li><img src="/apps/hourwell/shots/en/06.jpg" alt="Einstellungen zu Daten und Datenschutz: keine Werbung, kein Tracking" width="540" height="960" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/home.jpg" alt="Startbildschirm mit zwei Timern, die nebeneinander laufen" width="540" height="1174"></li>
+          <li><img src="/apps/hourwell/shots/en/lock-screen.jpg" alt="Sperrbildschirm mit zwei laufenden Timern und ihren Stopptasten" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/timeline.jpg" alt="Statistik: Tagesverlauf mit den Einträgen auf einer Stundenskala" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/stats.jpg" alt="Statistik: ein wöchentliches Balkendiagramm der erfassten Zeit" width="540" height="1174" loading="lazy"></li>
+          <li><img src="/apps/hourwell/shots/en/themes.jpg" alt="Theme-Ansicht mit neun Themes und der Auswahl eines Haustiers" width="540" height="1174" loading="lazy"></li>
         </ul>
       </div>
     </section>
@@ -164,11 +163,11 @@
         </div>
         <ul class="facts facts-3">
           <li><b>Viele Timer gleichzeitig</b>Lernen, Arbeit, Sport, Lesen: Jede Aktivität hat ihre eigene Farbe und ihr eigenes Emoji und läuft auch bei gesperrtem Bildschirm weiter.</li>
-          <li><b>Ein Bildschirm, der atmet</b>Fünf lebendige Themes, von der Wüstenoase bis zum blubbernden Labor, und ein kleines Haustier, das ein Nickerchen macht, während dein Timer läuft.</li>
+          <li><b>Ein Bildschirm, der atmet</b>Neun lebendige Themes, von der Wüstenoase bis zum blubbernden Labor, und ein kleines Haustier, das ein Nickerchen macht, während dein Timer läuft.</li>
           <li><b>Ziele und Fokus</b>Setz pro Aktivität ein Tagesziel oder Limit und eine Pomodoro-Länge, die sich mit einem Ton meldet, wenn die Zeit um ist.</li>
-          <li><b>Klare Statistiken</b>Tages-, Wochen- und Monatsansicht, Balken- und Kreisdiagramme, ein Serienzähler und eine Heatmap der letzten 12 Wochen.</li>
-          <li><b>Deine Daten bleiben deine</b>Keine Werbung, kein Tracking, kein Konto. Deine Einträge bleiben auf deinem Handy; exportiere sie als CSV oder synchronisiere sie über einen Cloud-Ordner deiner Wahl.</li>
-          <li><b>Genau da, wo du sie brauchst</b>Ein Widget für den Startbildschirm, eine Kachel in den Schnelleinstellungen, eine tägliche Erinnerung, helles und dunkles Design und 24 Sprachen.</li>
+          <li><b>Klare Statistiken</b>Tages-, Wochen- und Monatsansicht, Balken- und Kreisdiagramme, ein Tagesverlauf Stunde für Stunde, ein Serienzähler und eine Heatmap der letzten 12 Wochen.</li>
+          <li><b>Deine Daten bleiben deine</b>Keine Werbung, kein Tracking, kein Konto. Deine Einträge bleiben auf deinem Handy; exportiere sie als CSV oder sichere sie auf dem Handy oder in deinem eigenen iCloud Drive.</li>
+          <li><b>Genau da, wo du sie brauchst</b>Auf dem iPhone: Live-Aktivität auf dem Sperrbildschirm und in der Dynamic Island, Widgets, eine Taste im Kontrollzentrum und Siri. Dazu eine tägliche Erinnerung, helles und dunkles Design und 24 Sprachen.</li>
         </ul>
       </div>
     </section>
@@ -178,7 +177,7 @@
         <div class="section-head">
           <div>
             <div class="label">Kostenlos und Pro</div>
-            <h2 id="plans-h">Wirklich kostenlos. Pro, wenn du mehr willst.</h2>
+            <h2 id="plans-h">Kostenlos starten. Pro, wenn du mehr willst.</h2>
           </div>
         </div>
         <div class="plans">
@@ -186,19 +185,20 @@
             <h3>Kostenlos</h3>
             <ul class="checks">
               <li>Niemals Werbung</li>
-              <li>Alles für bis zu 5 Aktivitäten</li>
-              <li>Wiederherstellen aus einem Backup ist immer kostenlos</li>
+              <li>Bis zu 5 Aktivitäten, die nebeneinander laufen</li>
+              <li>Das Sanduhr-Theme, zwei Farben und das Kamel</li>
+              <li>CSV-Export und Wiederherstellen aus einem Backup, immer</li>
             </ul>
           </div>
           <div class="plan plan-pro">
             <h3>Pro</h3>
             <ul class="checks">
               <li>Unbegrenzt viele Aktivitäten</li>
-              <li>Alle Themes und Haustiere</li>
-              <li>Wochen- und Monatsziele, Auswertungen und die Heatmap</li>
-              <li>Backups und Cloud-Sync</li>
+              <li>Alle neun Themes, alle Haustiere und alle Farben</li>
+              <li>Statistik, Ziele, Pomodoro, Auswertungen und die Heatmap</li>
+              <li>Backups, auch automatisch</li>
             </ul>
-            <p class="plan-note">Monatlich, jährlich oder als einmaliger Kauf auf Lebenszeit. Das Jahresabo beginnt mit einer 7-tägigen kostenlosen Testphase.</p>
+            <p class="plan-note">Monatlich, jährlich oder als einmaliger Kauf auf Lebenszeit. Das Jahresabo beginnt mit einer 14-tägigen kostenlosen Testphase.</p>
           </div>
         </div>
       </div>
