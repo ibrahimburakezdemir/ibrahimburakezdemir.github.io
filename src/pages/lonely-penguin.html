@@ -1,0 +1,105 @@
+  <main id="main">
+    <section class="product-hero">
+      <div class="wrap">
+        <div>
+          <p class="crumbs"><a href="{{@root}}/games/">{{nav_games}}</a> / {{lp_name}}</p>
+          <div class="app-title">
+            <img src="/games/lonely-penguin/icon-192.png" alt="{{attr:lp_icon_alt}}" width="88" height="88">
+            <div>
+              <h1>{{lp_name}} <span class="lp-sub">{{lp_sub}}</span></h1>
+              <p class="muted" style="font-weight: 600">{{lp_genre}} · iPhone</p>
+            </div>
+          </div>
+          <p class="lead">{{lp_lead}}</p>
+          <div class="actions"><span class="sticker">{{kz_soon_long}}</span></div>
+          <p class="muted store-note">{{lp_store_note}}</p>
+        </div>
+        <!-- Oynanabilir örnek tahta: stage-penguin.js kurar. Tahtalar oyunun kendi üreticisinden. -->
+        <div class="lp-game" data-tile="{{attr:lp_b_tile}}" data-start="{{attr:lp_b_start}}" data-num="{{attr:lp_b_num}}" data-zero="{{attr:lp_b_zero}}" data-ice="{{attr:lp_b_ice}}" data-bear="{{attr:lp_b_bear}}" data-win="{{attr:lp_b_win}}" data-over="{{attr:lp_b_over}}" data-lives="{{attr:lp_b_lives}}">
+          <div class="lp-hud">
+            <span class="lp-lives" role="img"></span>
+            <button class="lp-new" type="button">{{lp_b_new}}</button>
+          </div>
+          <div class="lp-board" role="group" aria-label="{{attr:lp_b_label}}"><noscript><img src="/games/lonely-penguin/card.jpg" alt="{{attr:lp_card_alt}}" width="1024" height="500"></noscript></div>
+          <p class="lp-msg" role="status">{{lp_b_start}}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="lp-how-h" style="padding-top: 0">
+      <div class="wrap">
+        <h2 id="lp-how-h">{{lp_how_h}}</h2>
+        <ul class="lp-rules">
+          <li>
+            <div class="lp-demo" aria-hidden="true"><img src="/games/lonely-penguin/board/stepped.webp" alt="" width="256" height="194"><img class="on" src="/games/lonely-penguin/board/kito.webp" alt="" width="336" height="384"></div>
+            <h3>{{lp_s1_t}}</h3><p>{{lp_s1}}</p>
+          </li>
+          <li>
+            <div class="lp-demo" aria-hidden="true"><img src="/games/lonely-penguin/board/stepped.webp" alt="" width="256" height="194"><b class="lp-n n2">2</b></div>
+            <h3>{{lp_s2_t}}</h3><p>{{lp_s2}}</p>
+          </li>
+          <li>
+            <div class="lp-demo" aria-hidden="true"><img src="/games/lonely-penguin/board/trap.webp" alt="" width="256" height="217"></div>
+            <h3>{{lp_s3_t}}</h3><p>{{lp_s3}}</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="lp-story-h" style="padding-top: 0">
+      <div class="wrap">
+        <h2 id="lp-story-h">{{lp_story_h}}</h2>
+        <ol class="lp-comic">
+          <li><figure><figcaption>{{lp_p1}}</figcaption><img src="/games/lonely-penguin/story/p1.jpg" alt="" width="600" height="900" loading="lazy"></figure></li>
+          <li><figure><figcaption>{{lp_p2}}</figcaption><img src="/games/lonely-penguin/story/p2.jpg" alt="" width="600" height="900" loading="lazy"></figure></li>
+          <li><figure><figcaption>{{lp_p3}}</figcaption><img src="/games/lonely-penguin/story/p3.jpg" alt="" width="600" height="900" loading="lazy"></figure></li>
+          <li><figure><figcaption>{{lp_p4}}</figcaption><img src="/games/lonely-penguin/story/p4.jpg" alt="" width="600" height="900" loading="lazy"></figure></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="lp-way-h" style="padding-top: 0">
+      <div class="wrap">
+        <h2 id="lp-way-h">{{lp_way_h}}</h2>
+        <p class="lead lp-way-p">{{lp_way_p}}</p>
+        <ol class="lp-way">
+          <li style="background-image: url(/games/lonely-penguin/regions/polar.jpg)"><img src="/games/lonely-penguin/board/bear.webp" alt="" width="320" height="316" loading="lazy"><div><h3>{{lp_r1}}</h3><p>{{lp_g1}}</p></div></li>
+          <li style="background-image: url(/games/lonely-penguin/regions/mountain.jpg)"><img src="/games/lonely-penguin/regions/mountain.webp" alt="" width="320" height="288" loading="lazy"><div><h3>{{lp_r2}}</h3><p>{{lp_g2}}</p></div></li>
+          <li style="background-image: url(/games/lonely-penguin/regions/volcano.jpg)"><img src="/games/lonely-penguin/regions/volcano.webp" alt="" width="320" height="278" loading="lazy"><div><h3>{{lp_r3}}</h3><p>{{lp_g3}}</p></div></li>
+          <li style="background-image: url(/games/lonely-penguin/regions/coral.jpg)"><img src="/games/lonely-penguin/regions/coral.webp" alt="" width="320" height="320" loading="lazy"><div><h3>{{lp_r4}}</h3><p>{{lp_g4}}</p></div></li>
+          <li style="background-image: url(/games/lonely-penguin/regions/cyber.jpg)"><img src="/games/lonely-penguin/regions/cyber.webp" alt="" width="320" height="317" loading="lazy"><div><h3>{{lp_r5}}</h3><p>{{lp_g5}}</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="lp-facts-h" style="padding-top: 0">
+      <div class="wrap">
+        <h2 id="lp-facts-h">{{lp_facts_h}}</h2>
+        <ul class="facts lp-facts">
+          <li><b>{{lp_f1_t}}</b>{{lp_f1}}</li>
+          <li><b>{{lp_f2_t}}</b>{{lp_f2}}</li>
+          <li><b>{{lp_f3_t}}</b>{{lp_f3}}</li>
+          <li><b>{{lp_f4_t}}</b>{{lp_f4}}</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0">
+      <div class="wrap lp-close">
+        <img src="/games/lonely-penguin/band.jpg" alt="" width="900" height="1350" loading="lazy">
+        <p>{{lp_band}}</p>
+      </div>
+    </section>
+
+    <section class="section" id="support" aria-labelledby="help-h" style="padding-top: 0">
+      <div class="wrap">
+        <div class="contact-card">
+          <div>
+            <h2 id="help-h">{{g99_help_title}}</h2>
+            <p>{{g99_help_text}}</p>
+          </div>
+          <a class="btn btn-plain" href="mailto:support@thehappysmashiron.com">support@thehappysmashiron.com</a>
+        </div>
+      </div>
+    </section>
+  </main>

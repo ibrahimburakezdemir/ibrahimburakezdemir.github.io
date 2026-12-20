@@ -109,6 +109,9 @@ $Pages = @(
   @{ src = 'kanit-zinciri-privacy-{code}.html'; path = '/games/kanit-zinciri/privacy/'; nav = 'games'; only = @('en', 'tr'); fallback = '/games/kanit-zinciri/';
      titleText = @{ en = 'Chain of Evidence Privacy Policy · The Happy Smash Iron'; tr = 'Kanıt Zinciri Gizlilik Politikası · The Happy Smash Iron' };
      descText = @{ en = 'How the Chain of Evidence: Black Port game handles your information.'; tr = 'Kanıt Zinciri: Karaliman oyununun bilgilerinizi nasıl ele aldığı.' } },
+  @{ src = 'lonely-penguin.html'; path = '/games/lonely-penguin/'; title = 'lp_title'; desc = 'lp_desc'; nav = 'games'; bodyClass = 'stage-penguin';
+     image = '/games/lonely-penguin/og.jpg';
+     extraHead = "`n  <link rel=`"stylesheet`" href=`"/assets/stage-penguin.css`">`n  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('lp-pending');</script>`n  <script src=`"/assets/stage-penguin.js`" defer></script>" },
   # Gizlilik merkezi: sitenin kendi gizliliği ve tüm ürünlerin gizlilik politikalarının listesi (19 dil).
   @{ src = 'privacy-center.html'; path = '/privacy/'; title = 'pv_title'; desc = 'pv_desc'; nav = '' },
   @{ src = '404.html';      path = '/404.html';                 nav = ''; only = 'en'; fallback = '/'; noindex = $true;
