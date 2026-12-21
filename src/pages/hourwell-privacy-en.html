@@ -1,12 +1,13 @@
   <main id="main" class="wrap doc">
     <p class="crumbs"><a href="{{@root}}/apps/">{{nav_apps}}</a> / <a href="{{@root}}/apps/hourwell/">Hourwell</a> / Privacy</p>
     <h1>Privacy policy</h1>
-    <p class="updated">Last updated: 4 November 2026</p>
+    <p class="updated">Last updated: 22 December 2026</p>
 
     <p>This Privacy Policy describes how the <strong>Hourwell</strong> time tracking app for iPhone and Android (“the App”, “we”, “us”), published by The Happy Smash Iron, handles your information.</p>
 
     <div class="summary">
-      <p><strong>Hourwell does not collect any data, does not send it to a server, and does not share it with third parties.</strong> The App contains no analytics, no advertising ID, no crash reporting service and no tracking. The records you keep stay on your phone and, if you turn on automatic backup to iCloud Drive, in your own iCloud account.</p>
+      <p><strong>Your time-tracking records never leave your phone unless you send them somewhere yourself, and we (the developer) collect no data about you.</strong> Hourwell has no account, no server of its own, no analytics and no crash reporting service. The records you keep stay on your phone and, if you turn on automatic backup to iCloud Drive, in your own iCloud account.</p>
+      <p>The free version has <strong>one optional ad</strong>: a rewarded video from <strong>Google AdMob</strong> that you can choose to watch to unlock statistics for 2 hours. Google may collect device identifiers and other data for that ad, as described under <a href="#ads">Advertising</a>. Hourwell Pro has no ads.</p>
     </div>
 
     <h2>Where your data is stored</h2>
@@ -19,14 +20,15 @@
         <tr><td>Preferences (theme, pet, language, goals, and your profile name if you set one)</td><td data-label="Stored">A settings file on your phone</td><td data-label="Visible to">Only you</td></tr>
         <tr><td>Profile photo (if you add one)</td><td data-label="Stored">A small copy in the app’s own folder on your phone. It is not included in backup files.</td><td data-label="Visible to">Only you</td></tr>
         <tr><td>Automatic backups (if you turn them on)</td><td data-label="Stored">Depending on your choice, in the app’s folder on your phone or in the Hourwell folder of your own iCloud Drive. The 7 newest backups and the largest backup are kept; older ones are deleted. The profile photo is not included.</td><td data-label="Visible to">Only you. We have no access to the files in your iCloud Drive.</td></tr>
+        <tr><td>Your ad consent choices (free version, if you were asked)</td><td data-label="Stored">On your phone, saved by Google’s consent tool so you are not asked again every time</td><td data-label="Visible to">You, and Google’s ad software in the App, which reads it before requesting an ad</td></tr>
         <tr><td>Pro membership status</td><td data-label="Stored">A separate settings file on your phone</td><td data-label="Visible to">Only you</td></tr>
         <tr><td>Error log (the last 40 errors)</td><td data-label="Stored">On your phone. It contains error codes and messages, never your activity names or notes.</td><td data-label="Visible to">Only you. It is shared only if you copy it yourself with <strong>Settings → About → Copy error log</strong> and send it to someone.</td></tr>
       </tbody>
     </table>
-    <p>The App itself does not connect to the internet. The only network traffic is the purchase check done by the App Store (iPhone) or Google Play (Android). Nothing about your records, your settings or how you use the App is sent.</p>
+    <p>Hourwell’s own code does not connect to the internet. Network traffic comes only from the purchase check done by the App Store (iPhone) or Google Play (Android) and, in the free version, from Google’s ad software (see <a href="#ads">Advertising</a>). Your activities, time entries, notes and settings are never sent to us, to Google or to anyone else.</p>
 
     <h2>When data leaves your phone</h2>
-    <p>Data leaves your phone only in these cases. <strong>You start</strong> the first ones yourself; the backups depend on your phone’s own settings:</p>
+    <p>Data leaves your phone only in these cases. <strong>You start</strong> most of them yourself; the backups depend on your phone’s own settings, and the ad applies only to the free version:</p>
     <ol>
       <li><strong>CSV export.</strong> You send the file to the app you choose.</li>
       <li><strong>Backup file.</strong> It is saved where you choose (for example the Files app).</li>
@@ -35,11 +37,30 @@
       <li><strong>Cloud sync (Android).</strong> When you choose a folder, a single JSON file is written to it. If that folder belongs to a provider such as Google Drive, Dropbox or OneDrive, the file is stored on that provider’s servers and is subject to <strong>that provider’s privacy policy</strong>. Hourwell has no servers; we never have access to your data. You can stop syncing with <strong>Settings → Cloud sync → Disconnect</strong>. Cloud sync is not yet available on iPhone.</li>
       <li><strong>Siri and Shortcuts (iPhone).</strong> If you use Hourwell with Siri, Siri sees the activity names you say or pick and the answer it reads to you (for example today’s total). Siri requests are handled by Apple under <strong>Apple’s privacy policy</strong>. Nothing is sent to us.</li>
       <li><strong>iPhone backup.</strong> If iCloud Backup is on, or you back up your iPhone to a computer, the App’s data is included in that backup, managed by Apple; Hourwell cannot access it. You can turn it off in <strong>Settings → [your name] → iCloud → iCloud Backup</strong>.</li>
+      <li><strong>Ad (free version only).</strong> When you open Statistics in the free version, Google’s ad software asks Google whether consent is needed in your region and, where allowed, loads a rewarded video in the background so it is ready if you want it. This sends device and ad data to Google, never your records. Details are under <a href="#ads">Advertising</a>.</li>
       <li><strong>Android backup.</strong> If Google backup is turned on for your phone, Android backs up the App’s data (your records and settings) to your Google account and restores it when you move to a new phone. This backup is managed by Google and, on Android 9 and later, is encrypted with your screen lock if you have one set; Hourwell cannot access it. You can turn it off in your phone’s <strong>Settings → System → Backup</strong>.</li>
     </ol>
 
+    <h2 id="ads">Advertising (Google AdMob)</h2>
+    <p>The free version shows <strong>one optional rewarded video ad</strong>: on the Statistics screen you can choose to watch a short video, and when it plays to the end, statistics are unlocked for 2 hours. There are no banners, no interstitial ads and no ads you have to watch. <strong>Hourwell Pro has no ads.</strong></p>
+    <p>The ad is provided by <strong>Google AdMob</strong>, an advertising service operated by Google. To show, measure and, where you allow it, personalise ads, Google’s software in the App may collect:</p>
+    <ul>
+      <li>Device identifiers: on iPhone, the advertising identifier (IDFA) <strong>only if you allow tracking</strong> in Apple’s prompt, otherwise identifiers limited to the app or developer; on Android, the Android advertising ID</li>
+      <li>Approximate (coarse) location derived from your IP address</li>
+      <li>Ad interaction data, such as which ads were shown, watched to the end or tapped</li>
+      <li>Diagnostic data about the ad software, such as crashes and performance</li>
+    </ul>
+    <p>Google uses this data to deliver ads, to measure them, to prevent fraud and, if you consent or allow tracking, to personalise ads and link this activity with data from other companies’ apps and websites (tracking). This data is collected and processed by Google under its own policies; we do not receive it and see only totals in AdMob’s reports, such as the number of ads shown. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites or apps that use its services</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
+    <h3>Your choices</h3>
+    <ul>
+      <li><strong>Europe, UK and Switzerland.</strong> If you are in the European Economic Area, the United Kingdom or Switzerland, Google’s consent form (User Messaging Platform) asks for your choice before any ad is requested. You can give consent or manage your options.</li>
+      <li><strong>iPhone.</strong> Before the advertising identifier can be used, iOS shows Apple’s App Tracking Transparency prompt. You can change your answer at any time in <strong>Settings → Privacy &amp; Security → Tracking</strong>.</li>
+      <li><strong>Android.</strong> You can reset or delete your advertising ID in your phone’s settings (on most phones <strong>Settings → Google → Ads</strong> or <strong>Settings → Privacy → Ads</strong>).</li>
+    </ul>
+    <p>Both forms appear the first time you open Statistics in the free version, not when the App starts. <strong>Declining limits nothing in Hourwell:</strong> every feature works the same, and the ad you can watch is then non-personalised or limited. Where your region requires it, you can change your consent at any time from <strong>Settings → Membership → Ad privacy options</strong> in the App.</p>
+
     <h2>Purchases</h2>
-    <p>Subscriptions and one-time purchases are handled by the <strong>App Store</strong> on iPhone and by <strong>Google Play</strong> on Android. The App does not see, store or process your payment details; those are between you and Apple or Google. The only thing the App reads from the store is whether you have Pro access.</p>
+    <p>Subscriptions and one-time purchases are handled by the <strong>App Store</strong> on iPhone and by <strong>Google Play</strong> on Android. The App does not see, store or process your payment details; those are between you and Apple or Google. The only thing the App reads from the store is whether you have Pro access. Pro removes the ad.</p>
 
     <h2>Permissions on iPhone</h2>
     <table>
@@ -48,6 +69,7 @@
       </thead>
       <tbody>
         <tr><td>Notifications</td><td>The end of a Pomodoro, the daily reminder, the weekly summary and the forgotten-timer alert</td></tr>
+        <tr><td>Tracking (App Tracking Transparency, free version only)</td><td>Asked the first time you open Statistics, so the optional ad can use the advertising identifier. Hourwell works the same whatever you answer. You can change it in <strong>Settings → Privacy &amp; Security → Tracking</strong>.</td></tr>
         <tr><td>Live Activities</td><td>Running timers on the Lock Screen and in the Dynamic Island, with a Stop button. You can turn them off in <strong>Settings → Hourwell</strong>.</td></tr>
       </tbody>
     </table>
@@ -63,18 +85,20 @@
         <tr><td>Run at startup</td><td>Brings back the running timer notification and the reminder after the phone restarts</td></tr>
         <tr><td>Vibration</td><td>The Pomodoro end notification</td></tr>
         <tr><td>Keep awake</td><td>Lets the reminder and the forgotten-timer alert arrive even while the phone is asleep</td></tr>
-        <tr><td>Internet, network state, billing</td><td>Only to verify purchases with Google Play</td></tr>
+        <tr><td>Internet, network state, billing</td><td>To verify purchases with Google Play and, in the free version, to load the optional ad</td></tr>
+        <tr><td>Advertising ID</td><td>Added by Google’s ad software, for the optional ad in the free version (see <a href="#ads">Advertising</a>)</td></tr>
         <tr><td>File picker (Storage Access Framework)</td><td>Access only to the files and folders you choose</td></tr>
       </tbody>
     </table>
     <p>On Android the App does not ask for the exact alarm permission: the reminder and alerts use normal alarms, which may arrive a few minutes late.</p>
-    <p>On either platform the App does not ask for access to your location, contacts, photo library, camera, microphone, health data or device identifiers. If you add a profile photo you pick it in the system’s own picker; the App receives only that one photo.</p>
+    <p>On either platform the App does not ask for access to your precise location, contacts, photo library, camera, microphone or health data. The only device identifier is the advertising identifier used by the optional ad, as described above. If you add a profile photo you pick it in the system’s own picker; the App receives only that one photo.</p>
 
     <h2>Children</h2>
     <p>The App is not directed at children and does not knowingly collect data from children.</p>
 
     <h2>Deleting your data</h2>
     <p>Deleting the App deletes all of its data on your phone, including the data its widgets use. You can delete the <code>hourwell-sync.json</code> file written to your cloud folder from that folder yourself. Backups in iCloud Drive are not deleted with the App; you can delete them from the App’s backup list or from the <strong>Files → iCloud Drive → Hourwell</strong> folder.</p>
+    <p>We hold no data about you to delete. Data that Google collected for ads is handled by Google; you can manage it as described in <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>, and you can reset your advertising identifier or turn off tracking in your phone’s settings.</p>
 
     <h2>Changes to this policy</h2>
     <p>If this policy changes, this page will be updated and the date at the top will change.</p>
