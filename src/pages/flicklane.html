@@ -23,6 +23,59 @@
       </div>
     </section>
 
+    <section class="section" aria-labelledby="worlds-h" style="padding-top: 0">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="label">{{fl_j_label}}</div>
+            <h2 id="worlds-h">{{fl_j_h}}</h2>
+          </div>
+        </div>
+        <p class="lead fl-j-lead">{{fl_j_p}}</p>
+        <ol class="fl-worlds">
+          <li class="neon">
+            <img src="/games/flicklane/story/neon.jpg" alt="" width="720" height="650" loading="lazy">
+            <div class="fl-w-body">
+              <h3>Neon</h3>
+              <p>{{fl_w0_t}}</p>
+              <div class="fl-w-medals" aria-hidden="true"><img src="/games/flicklane/medals/neon-0.png" alt="" width="112" height="112" loading="lazy"><img src="/games/flicklane/medals/neon-1.png" alt="" width="112" height="112" loading="lazy"></div>
+            </div>
+          </li>
+          <li class="paper">
+            <img src="/games/flicklane/story/paper.jpg" alt="" width="720" height="650" loading="lazy">
+            <div class="fl-w-body">
+              <h3>{{fl_w1}}</h3>
+              <p>{{fl_w1_t}}</p>
+              <div class="fl-w-medals" aria-hidden="true"><img src="/games/flicklane/medals/paper-0.png" alt="" width="112" height="112" loading="lazy"><img src="/games/flicklane/medals/paper-1.png" alt="" width="112" height="112" loading="lazy"></div>
+            </div>
+          </li>
+          <li class="reef">
+            <img src="/games/flicklane/story/reef.jpg" alt="" width="720" height="650" loading="lazy">
+            <div class="fl-w-body">
+              <h3>{{fl_w2}}</h3>
+              <p>{{fl_w2_t}}</p>
+              <div class="fl-w-medals" aria-hidden="true"><img src="/games/flicklane/medals/reef-0.png" alt="" width="112" height="112" loading="lazy"><img src="/games/flicklane/medals/reef-1.png" alt="" width="112" height="112" loading="lazy"></div>
+            </div>
+          </li>
+          <li class="tile">
+            <img src="/games/flicklane/story/tile.jpg" alt="" width="720" height="650" loading="lazy">
+            <div class="fl-w-body">
+              <h3>{{fl_w3}}</h3>
+              <p>{{fl_w3_t}}</p>
+              <div class="fl-w-medals" aria-hidden="true"><img src="/games/flicklane/medals/tile-0.png" alt="" width="112" height="112" loading="lazy"><img src="/games/flicklane/medals/tile-1.png" alt="" width="112" height="112" loading="lazy"></div>
+            </div>
+          </li>
+        </ol>
+        <p class="lead fl-look">{{fl_look}}</p>
+        <ul class="fl-looks" aria-hidden="true">
+          <li><img src="/games/flicklane/worlds/neon.jpg" alt="" width="1000" height="764" loading="lazy"></li>
+          <li><img src="/games/flicklane/worlds/paper.jpg" alt="" width="1000" height="764" loading="lazy"></li>
+          <li><img src="/games/flicklane/worlds/reef.jpg" alt="" width="1000" height="764" loading="lazy"></li>
+          <li><img src="/games/flicklane/worlds/tile.jpg" alt="" width="1000" height="764" loading="lazy"></li>
+        </ul>
+      </div>
+    </section>
+
     <section class="section" aria-labelledby="shots-h" style="padding-top: 0">
       <div class="wrap">
         <div class="section-head">
@@ -32,12 +85,12 @@
           </div>
         </div>
         <ul class="fl-shots" tabindex="0" role="region" aria-label="{{attr:fl_shots_label}}">
-          <li><figure><img src="/games/flicklane/shots/menu.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>{{fl_shot1}}</figcaption></figure></li>
-          <li><figure><img src="/games/flicklane/shots/power-ups.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>{{fl_shot2}}</figcaption></figure></li>
-          <li><figure><img src="/games/flicklane/shots/zones.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>{{fl_shot6}}</figcaption></figure></li>
-          <li><figure><img src="/games/flicklane/shots/twists.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>{{fl_shot4}}</figcaption></figure></li>
-          <li><figure><img src="/games/flicklane/shots/car-bodies.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>{{fl_shot5}}</figcaption></figure></li>
-          <li><figure><img src="/games/flicklane/shots/game-over.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>{{fl_shot3}}</figcaption></figure></li>
+          <li><figure><img src="/games/flicklane/shots/{{@shots}}/neon.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>Neon</figcaption></figure></li>
+          <li><figure><img src="/games/flicklane/shots/{{@shots}}/path.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>{{fl_s_path}}</figcaption></figure></li>
+          <li><figure><img src="/games/flicklane/shots/{{@shots}}/reef.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>{{fl_w2}}</figcaption></figure></li>
+          <li><figure><img src="/games/flicklane/shots/{{@shots}}/tile.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>{{fl_w3}}</figcaption></figure></li>
+          <li><figure><img src="/games/flicklane/shots/{{@shots}}/scene.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>{{fl_s_scene}}</figcaption></figure></li>
+          <li><figure><img src="/games/flicklane/shots/{{@shots}}/medals.jpg" alt="" width="460" height="1000" loading="lazy"><figcaption>{{fl_s_medals}}</figcaption></figure></li>
         </ul>
       </div>
     </section>
@@ -53,16 +106,16 @@
         <div class="fl-road">
           <h3>{{fl_shot2}}</h3>
           <ul class="fl-fx">
-            <li class="slow"><img src="/games/flicklane/fx/slow.png" alt="" width="64" height="64" loading="lazy"><div><b lang="en">Slow</b>{{fl_pw_slow}}</div></li>
-            <li class="shield"><img src="/games/flicklane/fx/shield.png" alt="" width="64" height="64" loading="lazy"><div><b lang="en">Shield</b>{{fl_pw_shield}}</div></li>
-            <li class="double"><img src="/games/flicklane/fx/double.png" alt="" width="64" height="64" loading="lazy"><div><b lang="en">Double</b>{{fl_pw_double}}</div></li>
-            <li class="magnet"><img src="/games/flicklane/fx/magnet.png" alt="" width="64" height="64" loading="lazy"><div><b lang="en">Magnet</b>{{fl_pw_magnet}}</div></li>
+            <li class="slow"><img src="/games/flicklane/fx/slow.png" alt="" width="64" height="64" loading="lazy"><div><b>{{fl_n_slow}}</b>{{fl_pw_slow}}</div></li>
+            <li class="shield"><img src="/games/flicklane/fx/shield.png" alt="" width="64" height="64" loading="lazy"><div><b>{{fl_n_shield}}</b>{{fl_pw_shield}}</div></li>
+            <li class="double"><img src="/games/flicklane/fx/double.png" alt="" width="64" height="64" loading="lazy"><div><b>{{fl_n_double}}</b>{{fl_pw_double}}</div></li>
+            <li class="magnet"><img src="/games/flicklane/fx/magnet.png" alt="" width="64" height="64" loading="lazy"><div><b>{{fl_n_magnet}}</b>{{fl_pw_magnet}}</div></li>
           </ul>
           <h3>{{fl_shot4}}</h3>
           <ul class="fl-fx">
-            <li class="flip"><img src="/games/flicklane/fx/flip.png" alt="" width="64" height="64" loading="lazy"><div><b lang="en">Flip</b>{{fl_tw_flip}}</div></li>
-            <li class="rush"><img src="/games/flicklane/fx/rush.png" alt="" width="64" height="64" loading="lazy"><div><b lang="en">Rush</b>{{fl_tw_rush}}</div></li>
-            <li class="fog"><img src="/games/flicklane/fx/fog.png" alt="" width="64" height="64" loading="lazy"><div><b lang="en">Fog</b>{{fl_tw_fog}}</div></li>
+            <li class="flip"><img src="/games/flicklane/fx/flip.png" alt="" width="64" height="64" loading="lazy"><div><b>{{fl_n_flip}}</b>{{fl_tw_flip}}</div></li>
+            <li class="rush"><img src="/games/flicklane/fx/rush.png" alt="" width="64" height="64" loading="lazy"><div><b>{{fl_n_rush}}</b>{{fl_tw_rush}}</div></li>
+            <li class="fog"><img src="/games/flicklane/fx/fog.png" alt="" width="64" height="64" loading="lazy"><div><b>{{fl_n_fog}}</b>{{fl_tw_fog}}</div></li>
           </ul>
           <p class="fl-road-note">{{fl_tw_note}}</p>
         </div>
@@ -77,11 +130,13 @@
             <h2 id="facts-h">{{facts_title}}</h2>
           </div>
         </div>
-        <ul class="facts facts-3">
+        <ul class="facts">
           <li><b>{{fact1_title}}</b>{{fact1_text}}</li>
           <li><b>{{fact2_title}}</b>{{fact2_text}}</li>
           <li><b>{{fl_f5_t}}</b>{{fl_f5}}</li>
           <li><b>{{fl_f6_t}}</b>{{fl_f6}}</li>
+          <li><b>{{fl_f7_t}}</b>{{fl_f7}}</li>
+          <li><b>{{fl_f8_t}}</b>{{fl_f8}}</li>
           <li><b>{{fact3_title}}</b>{{fact3_text}}</li>
           <li><b>{{fact4_title}}</b>{{fact4_text}}</li>
         </ul>
@@ -93,23 +148,6 @@
       <div class="wrap fl-band-body">
         <p class="fl-band-text">{{fl_card_text}}</p>
         <a class="btn btn-store" href="https://apps.apple.com/app/flicklane/id6828988521"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.15 6.9c-.95 0-2.42-1.08-3.96-1.04-2.04.03-3.91 1.18-4.96 3.01-2.12 3.68-.55 9.1 1.52 12.09 1.01 1.45 2.2 3.09 3.79 3.04 1.52-.07 2.09-.99 3.93-.99 1.83 0 2.35.99 3.96.95 1.64-.03 2.68-1.48 3.68-2.95 1.16-1.69 1.64-3.33 1.66-3.42-.04-.01-3.18-1.22-3.22-4.86-.03-3.04 2.48-4.49 2.6-4.56-1.43-2.09-3.62-2.32-4.39-2.38-2-.16-3.68 1.09-4.61 1.09zM15.53 3.83c.84-1.01 1.4-2.43 1.25-3.83-1.21.05-2.66.8-3.53 1.82-.78.9-1.46 2.34-1.27 3.71 1.34.1 2.71-.69 3.55-1.7z"/></svg>{{fl_appstore_btn}}</a>
-      </div>
-    </section>
-
-    <section class="section fl-next" aria-labelledby="next-h" style="padding-top: 0">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <div class="label">{{fl_next_label}}</div>
-            <h2 id="next-h">{{fl_next_h}}</h2>
-          </div>
-        </div>
-        <p class="lead">{{fl_next_p}}</p>
-        <ul class="fl-worlds">
-          <li><figure><img src="/games/flicklane/worlds/paper.jpg" alt="" width="1000" height="782" loading="lazy"><figcaption>{{fl_w1}}</figcaption></figure></li>
-          <li><figure><img src="/games/flicklane/worlds/reef.jpg" alt="" width="1000" height="764" loading="lazy"><figcaption>{{fl_w2}}</figcaption></figure></li>
-          <li><figure><img src="/games/flicklane/worlds/tile.jpg" alt="" width="1000" height="764" loading="lazy"><figcaption>{{fl_w3}}</figcaption></figure></li>
-        </ul>
       </div>
     </section>
 
