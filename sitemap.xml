@@ -4182,6 +4182,13 @@
   </url>
   <url>
     <loc>https://thehappysmashiron.com/games/flicklane/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thehappysmashiron.com/games/flicklane/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://thehappysmashiron.com/tr/games/flicklane/privacy/"/>
+  </url>
+  <url>
+    <loc>https://thehappysmashiron.com/tr/games/flicklane/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thehappysmashiron.com/games/flicklane/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://thehappysmashiron.com/tr/games/flicklane/privacy/"/>
   </url>
   <url>
     <loc>https://thehappysmashiron.com/apps/hourwell/privacy/</loc>

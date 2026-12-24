@@ -88,8 +88,9 @@ $Pages = @(
   @{ src = 'writing.html';   path = '/writing/';                 title = 'writing_title'; desc = 'writing_desc'; nav = 'writing'; tab = '' },
   @{ src = 'writing.html';   path = '/writing/news/';            title = 'writing_title'; desc = 'writing_desc'; nav = 'writing'; tab = 'news' },
   @{ src = 'writing.html';   path = '/writing/articles/';        title = 'writing_title'; desc = 'writing_desc'; nav = 'writing'; tab = 'article' },
-  @{ src = 'privacy.html';   path = '/games/flicklane/privacy/'; nav = 'games'; only = 'en'; fallback = '/games/flicklane/';
-     titleText = 'Flicklane Privacy Policy · The Happy Smash Iron'; descText = 'How the Flicklane mobile game handles your information.' },
+  @{ src = 'flicklane-privacy-{code}.html'; path = '/games/flicklane/privacy/'; nav = 'games'; only = @('en', 'tr'); fallback = '/games/flicklane/';
+     titleText = @{ en = 'Flicklane Privacy Policy · The Happy Smash Iron'; tr = 'Flicklane Gizlilik Politikası · The Happy Smash Iron' };
+     descText = @{ en = 'How the Flicklane mobile game handles your information.'; tr = 'Flicklane mobil oyununun bilgilerinizi nasıl ele aldığı.' } },
   @{ src = 'hourwell-privacy-{code}.html'; path = '/apps/hourwell/privacy/'; nav = 'apps'; only = @('en', 'tr'); fallback = '/apps/hourwell/';
      titleText = @{ en = 'Hourwell Privacy Policy · The Happy Smash Iron'; tr = 'Hourwell Gizlilik Politikası · The Happy Smash Iron' };
      descText = @{ en = 'How the Hourwell time tracker handles your information.'; tr = 'Hourwell zaman takipçisinin bilgilerinizi nasıl ele aldığı.' } },
@@ -288,6 +289,7 @@ $count = 0
 function PerLang($v, $code) { if ($v -is [hashtable]) { $v[$code] } else { $v } }
 
 # Hourwell gizlilik politikası İngilizce ve Türkçe; diğer diller İngilizcesine gider.
+$FlPrivacyLangs = ($Pages | Where-Object { $_.path -eq '/games/flicklane/privacy/' }).only
 $HwPrivacyLangs = ($Pages | Where-Object { $_.path -eq '/apps/hourwell/privacy/' }).only
 # ŞarjWatch sayfaları da öyle: Türkçe sayfadan Türkçesine, diğerlerinden İngilizcesine.
 $SwLangs = ($Pages | Where-Object { $_.path -eq '/apps/sarjwatch/' }).only
@@ -310,6 +312,7 @@ foreach ($page in $Pages) {
     $prefix = Prefix $l.code
     $body = (Read-Text (Join-Path $Src "pages/$($page.src.Replace('{code}', $l.code))")).Replace('{{@rules}}', $Rules.TrimEnd("`n"))
     $tpl = $Head + "`n" + $body.TrimEnd("`n") + "`n`n" + $Footer
+    $flp = if ($FlPrivacyLangs -contains $l.code) { $l } else { @{ code = 'en'; tag = 'en' } }
     $hwp = if ($HwPrivacyLangs -contains $l.code) { $l } else { @{ code = 'en'; tag = 'en' } }
     $swl = if ($SwLangs -contains $l.code) { $l } else { @{ code = 'en'; tag = 'en' } }
     $swTag = $(if ($swl.code -eq $l.code) { '' } else { ' <span class="en-tag" lang="en">EN</span>' })
@@ -344,6 +347,8 @@ foreach ($page in $Pages) {
       canonical  = "$Site$prefix$($page.path)"
       og_image   = $(if ($page.image) { "$Site$($page.image)" } else { "$Site/assets/brand/icon-512.png" })  # sayfaya özel paylaşım görseli
       en_only    = $(if ($l.code -eq 'en') { '' } else { ' <span class="en-tag" lang="en">EN</span>' })
+      fl_privacy = "href=`"$(Prefix $flp.code)/games/flicklane/privacy/`" hreflang=`"$($flp.tag)`""
+      fl_privacy_tag = $(if ($flp.code -eq $l.code) { '' } else { ' <span class="en-tag" lang="en">EN</span>' })
       hw_privacy = "href=`"$(Prefix $hwp.code)/apps/hourwell/privacy/`" hreflang=`"$($hwp.tag)`""
       hw_privacy_tag = $(if ($hwp.code -eq $l.code) { '' } else { ' <span class="en-tag" lang="en">EN</span>' })
       sw_page    = "href=`"$(Prefix $swl.code)/apps/sarjwatch/`" hreflang=`"$($swl.tag)`""

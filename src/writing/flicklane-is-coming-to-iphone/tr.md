@@ -46,4 +46,4 @@ Flicklane 147 ülkede indirilebiliyor; Avrupa Birliği ülkeleri şimdilik bu li
 
 ## Gizlilik
 
-Oyunun kendisi hiçbir kişisel veri toplamıyor; reklamları Google AdMob gösteriyor. Ayrıntılar [Flicklane gizlilik politikasında](/games/flicklane/privacy/), tüm ürünlerimizin özeti [gizlilik sayfamızda](/tr/privacy/).
+Oyunun kendisi hiçbir kişisel veri toplamıyor; reklamları Google AdMob gösteriyor. Ayrıntılar [Flicklane gizlilik politikasında](/tr/games/flicklane/privacy/), tüm ürünlerimizin özeti [gizlilik sayfamızda](/tr/privacy/).
