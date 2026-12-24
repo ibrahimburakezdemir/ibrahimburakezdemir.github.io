@@ -306,6 +306,21 @@ p { margin: 0; }
 .note-card dt { font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
 .note-card dd { margin: 2px 0 0; font-weight: 600; }
 
+/* Stüdyo sayfası: ürünlerin son durumu */
+.now-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.now-list li { display: flex; }
+.now-card { flex: 1; display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 16px; padding: 22px; color: inherit; text-decoration: none; background: var(--paper); border: var(--line); border-radius: var(--radius); box-shadow: var(--shadow); transition: transform 0.15s, box-shadow 0.15s; }
+.now-card:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--iron); }
+.now-card img { width: 64px; height: 64px; border-radius: 16px; border: var(--line); object-fit: cover; }
+.now-card div { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.now-card h3 { margin: 0; font-size: 24px; line-height: 1.15; overflow-wrap: anywhere; }
+.now-card p { margin: 0; color: var(--ink-2); font-size: 16px; }
+.now-card .sticker { align-self: flex-start; margin-top: auto; }
+.now-card:not(.now-live) .sticker { background: transparent; }
+@media (max-width: 1000px) { .now-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .now-list { grid-template-columns: minmax(0, 1fr); gap: 18px; } .now-card { padding: 18px; } }
+@media (prefers-reduced-motion: reduce) { .now-card { transition: none; } }
+
 /* ---- Alt bilgi ---- */
 .site-footer { background: var(--iron); color: #C9C6BE; padding-block: 56px 40px; }
 .site-footer .wrap { display: grid; grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr)); gap: 40px; }

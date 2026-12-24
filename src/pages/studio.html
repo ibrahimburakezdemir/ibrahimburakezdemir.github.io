@@ -6,7 +6,7 @@
       </div>
     </section>
 
-    <section class="studio-intro" style="padding-bottom: 88px">
+    <section class="studio-intro" style="padding-bottom: 24px">
       <div class="wrap">
         <div class="prose">
           <p>{{studio_p1}}</p>
@@ -16,10 +16,84 @@
         <aside class="note-card" aria-label="{{attr:glance_label}}">
           <dl>
             <div><dt>{{glance_make_dt}}</dt><dd>{{glance_make_dd}}</dd></div>
-            <div><dt>{{glance_bench_dt}}</dt><dd><a href="{{@root}}/games/flicklane/">Flicklane</a> · <a href="{{@root}}/apps/hourwell/">Hourwell</a><br><span class="muted">{{glance_bench_note}}</span></dd></div>
+            <div><dt>{{fl_live_short}}</dt><dd><a href="{{@root}}/games/flicklane/">Flicklane</a></dd></div>
+            <div><dt>{{glance_bench_dt}}</dt><dd><a {{@kz_page}}>{{kz_name}}</a> · <a href="{{@root}}/games/lonely-penguin/">{{lp_name}}</a> · <a href="{{@root}}/apps/hourwell/">Hourwell</a> · <a {{@sw_page}}>ŞarjWatch</a> · <a href="{{@root}}/games/1899/"><bdi>{{g99_name}}</bdi></a></dd></div>
             <div><dt>{{glance_hello_dt}}</dt><dd><a href="mailto:support@thehappysmashiron.com">support@thehappysmashiron.com</a></dd></div>
           </dl>
         </aside>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="now-h">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="label">{{studio_now_label}}</div>
+            <h2 id="now-h">{{studio_now_h}}</h2>
+          </div>
+        </div>
+        <ul class="now-list">
+          <li>
+            <a class="now-card now-live" href="{{@root}}/games/flicklane/">
+              <img src="/games/flicklane/icon-192.png" alt="" width="192" height="192" loading="lazy">
+              <div>
+                <h3>Flicklane</h3>
+                <p>{{fl_card_text}}</p>
+                <span class="sticker">{{fl_live_short}}</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a class="now-card" {{@kz_page}}>
+              <img src="/games/kanit-zinciri/icon-192.png" alt="" width="192" height="192" loading="lazy">
+              <div>
+                <h3>{{kz_name}}</h3>
+                <p>{{kz_card_text}}</p>
+                <span class="sticker">{{sw_soon}}</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a class="now-card" href="{{@root}}/games/lonely-penguin/">
+              <img src="/games/lonely-penguin/icon-192.png" alt="" width="192" height="192" loading="lazy">
+              <div>
+                <h3>{{lp_name}}</h3>
+                <p>{{lp_card_text}}</p>
+                <span class="sticker">{{sw_soon}}</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a class="now-card" href="{{@root}}/apps/hourwell/">
+              <img src="/apps/hourwell/icon-192.png" alt="" width="192" height="192" loading="lazy">
+              <div>
+                <h3>Hourwell</h3>
+                <p>{{hw_card_text}}</p>
+                <span class="sticker">{{fl_soon_android}}</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a class="now-card" {{@sw_page}}>
+              <img src="/apps/sarjwatch/icon-192.png" alt="" width="192" height="192" loading="lazy">
+              <div>
+                <h3>ŞarjWatch{{@sw_tag}}</h3>
+                <p>{{sw_card_text}}</p>
+                <span class="sticker">{{sw_soon}}</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a class="now-card" href="{{@root}}/games/1899/">
+              <img src="/games/1899/emblem-160.jpg" alt="" width="160" height="160" loading="lazy">
+              <div>
+                <h3><bdi>{{g99_name}}</bdi></h3>
+                <p>{{g99_card_text}}</p>
+                <span class="sticker">{{g99_soon}}</span>
+              </div>
+            </a>
+          </li>
+        </ul>
       </div>
     </section>
 
